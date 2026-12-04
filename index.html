@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Aulabrava · Oficina</title>
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><title>Aulabrava · Oficina</title>
 <style>
 :root{--bg:#120c24;--neon:#ff4fd8;--cy:#35e0ff;--ok:#43e08a;--rev:#ffd23f;--blk:#ff5a5a;--esp:#9a96b8;--tx:#f3eeff;--mut:#b3a9da}
 *{box-sizing:border-box}
@@ -45,8 +45,8 @@ textarea{width:100%;max-width:520px;display:none;background:#000;color:var(--tx)
 textarea.o{display:block}
 button{font:inherit;background:var(--neon);color:#000;border:2px solid #000;box-shadow:2px 2px 0 #000;padding:3px 9px;cursor:pointer;font-weight:700;margin-top:4px}
 a{color:var(--cy)}#x{position:absolute;right:10px;top:8px;margin:0}
-#est:empty{display:none}#est{margin:6px 8px 0;padding:8px 10px;border:2px solid var(--neon);background:#26123f;font-size:14px;line-height:1.3}#est b{color:var(--neon);display:block}</style></head><body>
-<header><h1>▮ AULABRAVA · OFICINA</h1><div class="clock" id="clock">--:--:--</div></header>
+#bc{font-size:15px;padding:6px 12px}#est:empty{display:none}#est{margin:6px 8px 0;padding:8px 10px;border:2px solid var(--neon);background:#26123f;font-size:14px;line-height:1.3}#est b{color:var(--neon);display:block}</style></head><body>
+<header><h1>▮ AULABRAVA · OFICINA</h1><div class="clock" id="clock">--:--:--</div><button id="bc" onclick="askCarmen()">✉ Preguntar a Carmen</button></header>
 <div id="fresh">Cargando…</div>
 <div id="est"></div>
 <div class="kpis" id="kpis"></div>
@@ -88,6 +88,7 @@ function desk(d,t,cx,cy){const e=d,st=e.estado,f=Math.floor(t/180),h=hash(e.id),
  fr("#999",cx+35,cy+13,3,1);fr("#d8d4ee",cx+10,cy+13,12,3);fr("#fff",cx+7,cy+7,3,3);fr("#c0392b",cx+7,cy+7,3,1);
  if(st==="revision"){fr("#fff",cx+22,cy+5,7,9);fr("#aaa",cx+23,cy+7,5,1);fr("#aaa",cx+23,cy+9,4,1);fr("#aaa",cx+23,cy+11,5,1)}
  fr("#26233f",cx+12,cy+21,14,10);
+ if(e.id==="carmen"){fr("#ffd23f",cx+19,cy+16,2,2);fr("#ffd23f",cx+17,cy+18,6,1);fr("#ffd23f",cx+18,cy+19,4,1)}
  if(st==="bloqueado"){const px=cx+22+Math.round(Math.sin(t/320)*9),w=f%2;
   fr(hr,px+2,cy+21,7,7);fr(sk,px+1,cy+24,1,2);fr(sk,px+9,cy+24,1,2);fr(sh,px,cy+27,11,5);fr("#222",px+1,cy+32+w,3,2);fr("#222",px+7,cy+32+(1-w),3,2);
   if(f%4<3){fr("#ff5a5a",px+3,cy+12,5,8);fr("#fff",px+5,cy+13,1,3);fr("#fff",px+5,cy+17,1,1)}}
@@ -103,13 +104,14 @@ function drawRoom(r,t){const c=r.cv;ctx=c.getContext("2d");ctx.drawImage(bgFor(r
  r.dp.equipos.forEach((e,j)=>desk(e,t,4+(j%2)*CW,TOP+Math.floor(j/2)*CH))}
 function frame(t){if(!document.hidden){rooms.forEach(r=>drawRoom(r,still?0:t));if(sheetCv)drawRoom(sheetCv,still?0:t)}setTimeout(()=>requestAnimationFrame(frame),still?600:110)}
 function hm(s){const d=new Date(s);return isNaN(d)?"":d.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Madrid"})}
+function askCarmen(){const i=D.departamentos.findIndex(x=>x.equipos.some(e=>e.id==="carmen"));if(i<0)return;document.getElementById("sheet").dataset.room="";openSheet(i,"carmen");const t=document.querySelector('#sheet textarea[data-id="carmen"]');if(t){t.classList.add("o");t.focus()}}
 function worst(dp){return dp.equipos.slice().sort((a,b)=>ORD[a.estado]-ORD[b.estado])[0]}
 function labelsHtml(dp){const H=roomH(dp.equipos.length);return dp.equipos.map((e,j)=>{const cx=4+(j%2)*CW,cy=TOP+Math.floor(j/2)*CH;
  return `<div class="lb" style="left:${(cx+1)/RW*100}%;top:${(cy+41)/H*100}%;width:${(CW-2)/RW*100}%;height:${27/H*100}%"><b>${esc(e.nombre)}</b><em style="color:${lblColor(e)}">${lblState(e)} · ${hm(e.actualizado)}</em><span>${esc(e.corta||e.tarea)}</span></div>`}).join("")}
 function render(){
  const all=D.departamentos.flatMap(x=>x.equipos),act=all.filter(e=>e.estado!=="espera").length,c=D.cifras||{};
- const kp=(o,l,fu)=>{const v=o&&typeof o==="object"?o.valor:o,f=o&&typeof o==="object"?o.fuente:fu;return `<div class="kpi ${v==null?"nd":""}"><b>${v==null?"—":esc(v)}</b><span>${l}</span><small>${esc(f||"")}</small></div>`};
- document.getElementById("est").innerHTML=D.estrategia?`<b>${esc(D.estrategia.titulo)}</b>${esc(D.estrategia.texto)}`:"";document.getElementById("kpis").innerHTML=kp(c.publicados,"Publicados")+kp(c.en_cola,"En cola")+kp(c.ventas,"Ventas")+kp(act,"Tareas activas","Equipos que no están en espera");
+ const cnt=k=>all.filter(e=>e.estado===k).length,kp=(v,l,f)=>`<div class="kpi"><b>${v}</b><span>${l}</span><small>${f}</small></div>`;
+ document.getElementById("est").innerHTML="";document.getElementById("kpis").innerHTML=kp(all.length,"Equipos","En la oficina")+kp(cnt("trabajando"),"Trabajando","Con tarea en marcha")+kp(cnt("revision"),"En revisión","Pasando control")+kp(cnt("espera"),"En espera","Sin tarea ahora");
  document.getElementById("floor").innerHTML=D.departamentos.map((dp,i)=>{const w=worst(dp),k=K[w.estado];
   return `<section class="rc ${k}" data-i="${i}"><div class="rh">${icoHtml(dp.id)}<b>${esc(dp.nombre)}</b><span class="pill" style="background:${SC[w.estado]}">${L[w.estado].toUpperCase()}</span></div>
   <div class="rd">${esc(dp.descripcion||"")}</div><div class="rt">${w.estado==="espera"?"Todo el equipo en espera":esc(w.nombre+": "+(w.corta||w.tarea))}</div>
