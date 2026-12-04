@@ -11,8 +11,8 @@
      "id": "carmen",
      "nombre": "Carmen",
      "estado": "trabajando",
-     "tarea": "Coordina los equipos esta noche",
-     "corta": "Coordina equipos",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -21,15 +21,15 @@
      "acciones": [
       {
        "hora": "22:09",
-       "texto": "Publica pines de cocina y Navidad tras Calidad"
+       "texto": "Actividad en Dirección"
       },
       {
        "hora": "21:29",
-       "texto": "Entrega recomendaciones de juegos familiares"
+       "texto": "Actividad en Dirección"
       },
       {
        "hora": "21:24",
-       "texto": "Amplía la agenda con dos clubes"
+       "texto": "Actividad en Dirección"
       }
      ]
     },
@@ -37,8 +37,8 @@
      "id": "manager",
      "nombre": "Manager",
      "estado": "trabajando",
-     "tarea": "Define ventaja real",
-     "corta": "Define ventaja real",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -47,11 +47,11 @@
      "acciones": [
       {
        "hora": "21:53",
-       "texto": "Decide cambios en dos fichas de producto"
+       "texto": "Actividad en Dirección"
       },
       {
        "hora": "21:53",
-       "texto": "Cruza una nota de Radar con la ficha"
+       "texto": "Actividad en Dirección"
       }
      ]
     },
@@ -59,8 +59,8 @@
      "id": "evaluador",
      "nombre": "Evaluador",
      "estado": "trabajando",
-     "tarea": "Ranking de la ronda 3",
-     "corta": "Ranking ronda 3",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -69,7 +69,7 @@
      "acciones": [
       {
        "hora": "21:40",
-       "texto": "Avanza el ranking de la ronda 3"
+       "texto": "Actividad en Dirección"
       }
      ]
     },
@@ -77,8 +77,8 @@
      "id": "panel-notion",
      "nombre": "Panel Notion",
      "estado": "trabajando",
-     "tarea": "Actualiza el panel privado",
-     "corta": "Panel privado al día",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -87,11 +87,11 @@
      "acciones": [
       {
        "hora": "22:23",
-       "texto": "Añade las novedades del día al panel"
+       "texto": "Actividad en Dirección"
       },
       {
        "hora": "22:23",
-       "texto": "Mantiene todo privado salvo una plantilla"
+       "texto": "Actividad en Dirección"
       }
      ]
     },
@@ -99,8 +99,8 @@
      "id": "oficina",
      "nombre": "Oficina",
      "estado": "trabajando",
-     "tarea": "Rediseña la oficina en isométrico",
-     "corta": "Rediseño isométrico",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -109,11 +109,11 @@
      "acciones": [
       {
        "hora": "23:18",
-       "texto": "Analiza referencias de oficina isométrica"
+       "texto": "Actividad en Dirección"
       },
       {
        "hora": "23:15",
-       "texto": "Empieza un rediseño con salas y paneles"
+       "texto": "Actividad en Dirección"
       }
      ]
     }
@@ -128,8 +128,8 @@
      "id": "negocio",
      "nombre": "Negocio",
      "estado": "trabajando",
-     "tarea": "Prepara guía y amplía cuaderno",
-     "corta": "Guía y cuaderno",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -138,11 +138,11 @@
      "acciones": [
       {
        "hora": "23:14",
-       "texto": "Prepara una guía nueva sobre agentes de IA"
+       "texto": "Actividad en Producto"
       },
       {
        "hora": "23:16",
-       "texto": "Amplía el cuaderno con prompts nuevos"
+       "texto": "Actividad en Producto"
       }
      ]
     },
@@ -150,8 +150,8 @@
      "id": "contestalo",
      "nombre": "Contéstalo",
      "estado": "espera",
-     "tarea": "Mantiene su servicio al día",
-     "corta": "Servicio al día",
+     "tarea": "En espera de nueva tarea",
+     "corta": "En espera de nueva tarea",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -160,11 +160,11 @@
      "acciones": [
       {
        "hora": "18:01",
-       "texto": "Actualiza su servicio"
+       "texto": "Actividad en Producto"
       },
       {
        "hora": "16:18",
-       "texto": "Pasa revisión de Calidad"
+       "texto": "Actividad en Producto"
       }
      ]
     },
@@ -172,8 +172,8 @@
      "id": "plantillas-notion",
      "nombre": "Plantillas Notion",
      "estado": "trabajando",
-     "tarea": "Prepara plantillas para publicar",
-     "corta": "Prepara plantillas",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -182,11 +182,11 @@
      "acciones": [
       {
        "hora": "18:01",
-       "texto": "Revisa una plantilla"
+       "texto": "Actividad en Producto"
       },
       {
        "hora": "18:01",
-       "texto": "Prepara su publicación"
+       "texto": "Actividad en Producto"
       }
      ]
     }
@@ -201,8 +201,8 @@
      "id": "imprimibles",
      "nombre": "Imprimibles",
      "estado": "trabajando",
-     "tarea": "Prepara packs para publicar",
-     "corta": "Prepara packs",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -211,7 +211,7 @@
      "acciones": [
       {
        "hora": "17:31",
-       "texto": "Prepara una publicación"
+       "texto": "Actividad en Fábrica"
       }
      ]
     },
@@ -219,8 +219,8 @@
      "id": "radar",
      "nombre": "Radar",
      "estado": "trabajando",
-     "tarea": "Barre y mide demanda",
-     "corta": "Barre y mide demanda",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -229,11 +229,11 @@
      "acciones": [
       {
        "hora": "21:52",
-       "texto": "Entrega nota de tendencias al Manager"
+       "texto": "Actividad en Fábrica"
       },
       {
        "hora": "21:52",
-       "texto": "Barre oportunidades nuevas"
+       "texto": "Actividad en Fábrica"
       }
      ]
     },
@@ -241,8 +241,8 @@
      "id": "minis-webs",
      "nombre": "Mini webs",
      "estado": "espera",
-     "tarea": "Sin informe reciente",
-     "corta": "Sin informe reciente",
+     "tarea": "En espera de nueva tarea",
+     "corta": "En espera de nueva tarea",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -251,7 +251,7 @@
      "acciones": [
       {
        "hora": "18:01",
-       "texto": "Sin informe reciente"
+       "texto": "Actividad en Fábrica"
       }
      ]
     }
@@ -266,8 +266,8 @@
      "id": "calidad",
      "nombre": "Calidad",
      "estado": "trabajando",
-     "tarea": "Revisa guías y cuaderno",
-     "corta": "Revisa guías y cuaderno",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -276,11 +276,11 @@
      "acciones": [
       {
        "hora": "22:55",
-       "texto": "Da PASS a dos guías gratis"
+       "texto": "Actividad en Calidad"
       },
       {
        "hora": "22:53",
-       "texto": "Da PASS al cuaderno de prompts"
+       "texto": "Actividad en Calidad"
       }
      ]
     }
@@ -295,8 +295,8 @@
      "id": "pinterest",
      "nombre": "Marketing",
      "estado": "trabajando",
-     "tarea": "Retira pines antiguos",
-     "corta": "Retira pines antiguos",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -305,15 +305,15 @@
      "acciones": [
       {
        "hora": "22:06",
-       "texto": "Retira los pines antiguos"
+       "texto": "Actividad en Marketing"
       },
       {
        "hora": "22:09",
-       "texto": "Publica dos pines aprobados"
+       "texto": "Actividad en Marketing"
       },
       {
        "hora": "21:59",
-       "texto": "Recibe PASS de Calidad en dos pines"
+       "texto": "Actividad en Marketing"
       }
      ]
     },
@@ -321,8 +321,8 @@
      "id": "seo",
      "nombre": "SEO",
      "estado": "trabajando",
-     "tarea": "Revisa SEO de pines",
-     "corta": "Revisa SEO de pines",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -331,11 +331,11 @@
      "acciones": [
       {
        "hora": "22:54",
-       "texto": "Chequeo nocturno de la web: todo correcto"
+       "texto": "Actividad en Marketing"
       },
       {
        "hora": "21:35",
-       "texto": "Revisa título y descripción de un pin"
+       "texto": "Actividad en Marketing"
       }
      ]
     }
@@ -350,8 +350,8 @@
      "id": "amazon",
      "nombre": "Amazon",
      "estado": "trabajando",
-     "tarea": "Vigila oportunidades periódicamente",
-     "corta": "Vigilancia periódica",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -360,11 +360,11 @@
      "acciones": [
       {
        "hora": "22:17",
-       "texto": "Hace una ronda de vigilancia"
+       "texto": "Actividad en Datos"
       },
       {
        "hora": "20:27",
-       "texto": "Vigila periódicamente"
+       "texto": "Actividad en Datos"
       }
      ]
     },
@@ -372,8 +372,8 @@
      "id": "quiniela",
      "nombre": "Quiniela",
      "estado": "trabajando",
-     "tarea": "Envía avisos periódicos",
-     "corta": "Avisos periódicos",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -382,7 +382,7 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Envía avisos"
+       "texto": "Actividad en Datos"
       }
      ]
     },
@@ -390,8 +390,8 @@
      "id": "osint",
      "nombre": "OSINT",
      "estado": "espera",
-     "tarea": "Prepara el parte diario",
-     "corta": "Parte diario",
+     "tarea": "En espera de nueva tarea",
+     "corta": "En espera de nueva tarea",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -400,7 +400,7 @@
      "acciones": [
       {
        "hora": "21:47",
-       "texto": "Trabaja en el parte diario"
+       "texto": "Actividad en Datos"
       }
      ]
     },
@@ -408,8 +408,8 @@
      "id": "iccs",
      "nombre": "ICCS",
      "estado": "espera",
-     "tarea": "A la espera de acceso",
-     "corta": "Espera de acceso",
+     "tarea": "En espera de nueva tarea",
+     "corta": "En espera de nueva tarea",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -418,23 +418,23 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Espera acceso para continuar"
+       "texto": "Actividad en Datos"
       }
      ]
     },
     {
      "id": "agenda",
      "nombre": "Agenda 50 km",
-     "tarea": "Investiga eventos pedidos",
-     "corta": "Investiga eventos",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "acciones": [
       {
        "hora": "23:00",
-       "texto": "Lee un programa oficial de Navidad"
+       "texto": "Actividad en Datos"
       },
       {
        "hora": "22:58",
-       "texto": "Prepara fichas de dos actividades"
+       "texto": "Actividad en Datos"
       }
      ],
      "estado": "trabajando",
@@ -447,16 +447,16 @@
     {
      "id": "switch",
      "nombre": "Switch",
-     "tarea": "Entrega recomendaciones familiares",
-     "corta": "Recomendaciones familiares",
+     "tarea": "Trabajando en una tarea del equipo",
+     "corta": "Trabajando en una tarea del equipo",
      "acciones": [
       {
        "hora": "21:29",
-       "texto": "Entrega recomendaciones de juegos"
+       "texto": "Actividad en Datos"
       },
       {
        "hora": "21:28",
-       "texto": "Compara reseñas y precios"
+       "texto": "Actividad en Datos"
       }
      ],
      "estado": "trabajando",
