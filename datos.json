@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T21:34:00+01:00",
+ "actualizado": "2026-12-04T21:48:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -122,15 +122,15 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:34:00+01:00",
+     "actualizado": "2026-12-04T21:48:00+01:00",
      "acciones": [
       {
-       "hora": "21:25",
-       "texto": "Publica y verifica un pack nuevo"
+       "hora": "21:44",
+       "texto": "Publica y verifica otro kit"
       },
       {
        "hora": "21:25",
-       "texto": "Reintenta publicar más productos"
+       "texto": "Publica y verifica un pack nuevo"
       }
      ]
     },
@@ -254,21 +254,21 @@
      "id": "calidad",
      "nombre": "Calidad",
      "estado": "trabajando",
-     "tarea": "Revisa todo antes de publicar",
-     "corta": "Revisa antes de publicar",
+     "tarea": "Revisa pines nuevos",
+     "corta": "Revisa pines",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T21:48:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
-       "texto": "Revisa antes de publicar"
+       "hora": "21:42",
+       "texto": "Pide corregir dos pines antes de publicar"
       },
       {
-       "hora": "18:01",
-       "texto": "Aprueba entregas"
+       "hora": "21:42",
+       "texto": "Revisa fotos, texto y pies"
       }
      ]
     }
@@ -283,25 +283,25 @@
      "id": "pinterest",
      "nombre": "Marketing",
      "estado": "trabajando",
-     "tarea": "Pin de Navidad a Calidad",
-     "corta": "Pin Navidad a Calidad",
+     "tarea": "Corrige pines tras Calidad",
+     "corta": "Corrige pines",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:34:00+01:00",
+     "actualizado": "2026-12-04T21:48:00+01:00",
      "acciones": [
+      {
+       "hora": "21:42",
+       "texto": "Recibe correcciones de Calidad en dos pines"
+      },
+      {
+       "hora": "21:41",
+       "texto": "Deja un pin en borrador con SEO"
+      },
       {
        "hora": "21:32",
        "texto": "Envía el pin de Navidad a Calidad"
-      },
-      {
-       "hora": "21:23",
-       "texto": "Prepara el pin de cocina para publicar"
-      },
-      {
-       "hora": "21:25",
-       "texto": "Añade otro pack a la cola de pines"
       }
      ]
     },
@@ -309,21 +309,21 @@
      "id": "seo",
      "nombre": "SEO",
      "estado": "trabajando",
-     "tarea": "Revisa SEO de los pines",
+     "tarea": "Revisa SEO de pines",
      "corta": "Revisa SEO de pines",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:34:00+01:00",
+     "actualizado": "2026-12-04T21:48:00+01:00",
      "acciones": [
       {
-       "hora": "21:24",
-       "texto": "Audita títulos y descripciones de los pines"
+       "hora": "21:35",
+       "texto": "Revisa título y descripción de un pin"
       },
       {
-       "hora": "21:24",
-       "texto": "Aplica mejoras a los pines vivos"
+       "hora": "21:38",
+       "texto": "Vigila una página oficial sin novedad"
       }
      ]
     }
