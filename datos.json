@@ -1,0 +1,212 @@
+{
+ "version": 1,
+ "actualizado": "2026-12-04T16:05:00+01:00",
+ "whatsapp": "+16507537943",
+ "resumen": "Oficina de Aulabrava: equipos trabajando en paralelo.",
+ "departamentos": [
+  {
+   "id": "direccion",
+   "nombre": "Dirección",
+   "equipos": [
+    {
+     "id": "manager",
+     "nombre": "Manager",
+     "icono": "🧭",
+     "estado": "trabajando",
+     "tarea": "Coordina equipos y prioridades del día",
+     "fin_previsto": "continuo",
+     "progreso": null,
+     "ultimo_resultado": "Reparto de tareas de la tarde",
+     "actualizado": "2026-12-04T16:00:00+01:00",
+     "informe_url": ""
+    },
+    {
+     "id": "evaluador",
+     "nombre": "Evaluador",
+     "icono": "📊",
+     "estado": "trabajando",
+     "tarea": "Ranking de agentes con evidencia",
+     "fin_previsto": "cada 3,5 h",
+     "progreso": null,
+     "ultimo_resultado": "Ranking de 19 agentes",
+     "actualizado": "2026-12-04T16:10:00+01:00",
+     "informe_url": ""
+    }
+   ]
+  },
+  {
+   "id": "producto",
+   "nombre": "Producto",
+   "equipos": [
+    {
+     "id": "negocio",
+     "nombre": "Negocio",
+     "icono": "💼",
+     "estado": "trabajando",
+     "tarea": "Ventas a empresas y marca propia",
+     "fin_previsto": "2026-12-04T19:00:00+01:00",
+     "progreso": 30,
+     "ultimo_resultado": "Paquete respuestas con IA",
+     "actualizado": "2026-12-04T15:58:00+01:00",
+     "informe_url": ""
+    },
+    {
+     "id": "producto-ia",
+     "nombre": "Producto IA empresas",
+     "icono": "🤖",
+     "estado": "revision",
+     "tarea": "Corrige kit de respuestas a reseñas y WhatsApp",
+     "fin_previsto": "2026-12-04T17:00:00+01:00",
+     "progreso": 60,
+     "ultimo_resultado": "Kit + pack restaurantes + propuesta",
+     "actualizado": "2026-12-04T15:59:00+01:00",
+     "informe_url": ""
+    },
+    {
+     "id": "plantillas-notion",
+     "nombre": "Plantillas Notion",
+     "icono": "🗂️",
+     "estado": "trabajando",
+     "tarea": "Construye las 5 primeras plantillas",
+     "fin_previsto": "2026-12-05T12:00:00+01:00",
+     "progreso": 10,
+     "ultimo_resultado": "Estudio de mercado (PDF)",
+     "actualizado": "2026-12-04T16:00:00+01:00",
+     "informe_url": ""
+    }
+   ]
+  },
+  {
+   "id": "fabrica",
+   "nombre": "Fábrica",
+   "equipos": [
+    {
+     "id": "constructores",
+     "nombre": "Constructores",
+     "icono": "🛠️",
+     "estado": "revision",
+     "tarea": "Packs B, C y D de imprimibles",
+     "fin_previsto": "2026-12-04T17:00:00+01:00",
+     "progreso": 80,
+     "ultimo_resultado": "Packs B, C y D en Calidad",
+     "actualizado": "2026-12-04T15:59:00+01:00",
+     "informe_url": ""
+    },
+    {
+     "id": "radar",
+     "nombre": "Radar",
+     "icono": "📡",
+     "estado": "bloqueado",
+     "tarea": "Rehace el pack cocina tras el rechazo",
+     "fin_previsto": "2026-12-04T18:30:00+01:00",
+     "progreso": 15,
+     "ultimo_resultado": "Lote 1 rechazado por Calidad",
+     "actualizado": "2026-12-04T15:58:00+01:00",
+     "informe_url": ""
+    },
+    {
+     "id": "optimizador",
+     "nombre": "Optimizador",
+     "icono": "⚙️",
+     "estado": "espera",
+     "tarea": "Sin tarea asignada ahora",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "actualizado": "2026-12-04T15:00:00+01:00",
+     "informe_url": ""
+    }
+   ]
+  },
+  {
+   "id": "calidad",
+   "nombre": "Calidad",
+   "equipos": [
+    {
+     "id": "calidad",
+     "nombre": "Revisores de calidad",
+     "icono": "✅",
+     "estado": "trabajando",
+     "tarea": "Revisa packs B, C, D y kit de IA",
+     "fin_previsto": "2026-12-04T16:15:00+01:00",
+     "progreso": 50,
+     "ultimo_resultado": "Lote 1 Radar: no pasa",
+     "actualizado": "2026-12-04T15:59:00+01:00",
+     "informe_url": ""
+    },
+    {
+     "id": "exigente",
+     "nombre": "Exigente",
+     "icono": "🔎",
+     "estado": "espera",
+     "tarea": "Auditoría aleatoria pendiente",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "actualizado": "2026-12-04T15:00:00+01:00",
+     "informe_url": ""
+    }
+   ]
+  },
+  {
+   "id": "marketing",
+   "nombre": "Marketing",
+   "equipos": [
+    {
+     "id": "pinterest",
+     "nombre": "Marketing / Pinterest",
+     "icono": "📌",
+     "estado": "trabajando",
+     "tarea": "Tráfico gratuito a la tienda",
+     "fin_previsto": "continuo",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "actualizado": "2026-12-04T15:30:00+01:00",
+     "informe_url": ""
+    }
+   ]
+  },
+  {
+   "id": "datos",
+   "nombre": "Datos y encargos",
+   "equipos": [
+    {
+     "id": "quiniela",
+     "nombre": "Quiniela",
+     "icono": "⚽",
+     "estado": "espera",
+     "tarea": "Próxima jornada",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "actualizado": "2026-12-04T15:00:00+01:00",
+     "informe_url": ""
+    },
+    {
+     "id": "osint",
+     "nombre": "OSINT",
+     "icono": "🛰️",
+     "estado": "espera",
+     "tarea": "Parte diario 9:00",
+     "fin_previsto": "2026-12-05T09:00:00+01:00",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "actualizado": "2026-12-04T09:00:00+01:00",
+     "informe_url": ""
+    },
+    {
+     "id": "iccs",
+     "nombre": "ICCS",
+     "icono": "🎓",
+     "estado": "espera",
+     "tarea": "Curso en pausa",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "actualizado": "2026-12-04T12:00:00+01:00",
+     "informe_url": ""
+    }
+   ]
+  }
+ ]
+}
