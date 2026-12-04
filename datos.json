@@ -5,7 +5,7 @@
   {
    "id": "direccion",
    "nombre": "Dirección",
-   "descripcion": "Organiza y coordina a todos los equipos",
+   "descripcion": "Coordina a los equipos",
    "equipos": [
     {
      "id": "carmen",
@@ -34,8 +34,8 @@
      ]
     },
     {
-     "id": "manager",
-     "nombre": "Manager",
+     "id": "direccion-1",
+     "nombre": "Dirección 1",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -56,8 +56,8 @@
      ]
     },
     {
-     "id": "evaluador",
-     "nombre": "Evaluador",
+     "id": "direccion-2",
+     "nombre": "Dirección 2",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -74,8 +74,8 @@
      ]
     },
     {
-     "id": "panel-notion",
-     "nombre": "Panel Notion",
+     "id": "direccion-3",
+     "nombre": "Dirección 3",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -96,8 +96,8 @@
      ]
     },
     {
-     "id": "oficina",
-     "nombre": "Oficina",
+     "id": "direccion-4",
+     "nombre": "Dirección 4",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -122,11 +122,11 @@
   {
    "id": "producto",
    "nombre": "Producto",
-   "descripcion": "Prepara productos para vender",
+   "descripcion": "Prepara contenidos",
    "equipos": [
     {
-     "id": "negocio",
-     "nombre": "Negocio",
+     "id": "producto-1",
+     "nombre": "Producto 1",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -147,8 +147,8 @@
      ]
     },
     {
-     "id": "contestalo",
-     "nombre": "Contéstalo",
+     "id": "producto-2",
+     "nombre": "Producto 2",
      "estado": "espera",
      "tarea": "En espera de nueva tarea",
      "corta": "En espera de nueva tarea",
@@ -169,8 +169,8 @@
      ]
     },
     {
-     "id": "plantillas-notion",
-     "nombre": "Plantillas Notion",
+     "id": "producto-3",
+     "nombre": "Producto 3",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -195,11 +195,11 @@
   {
    "id": "fabrica",
    "nombre": "Fábrica",
-   "descripcion": "Fabrica packs imprimibles y webs",
+   "descripcion": "Produce materiales",
    "equipos": [
     {
-     "id": "imprimibles",
-     "nombre": "Imprimibles",
+     "id": "fabrica-1",
+     "nombre": "Fábrica 1",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -216,8 +216,8 @@
      ]
     },
     {
-     "id": "radar",
-     "nombre": "Radar",
+     "id": "fabrica-2",
+     "nombre": "Fábrica 2",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -238,8 +238,8 @@
      ]
     },
     {
-     "id": "minis-webs",
-     "nombre": "Mini webs",
+     "id": "fabrica-3",
+     "nombre": "Fábrica 3",
      "estado": "espera",
      "tarea": "En espera de nueva tarea",
      "corta": "En espera de nueva tarea",
@@ -260,11 +260,11 @@
   {
    "id": "calidad",
    "nombre": "Calidad",
-   "descripcion": "Revisa todo antes de publicar",
+   "descripcion": "Revisa antes de publicar",
    "equipos": [
     {
-     "id": "calidad",
-     "nombre": "Calidad",
+     "id": "calidad-1",
+     "nombre": "Calidad 1",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -289,11 +289,11 @@
   {
    "id": "marketing",
    "nombre": "Marketing",
-   "descripcion": "Atrae visitas gratis",
+   "descripcion": "Difusión",
    "equipos": [
     {
-     "id": "pinterest",
-     "nombre": "Marketing",
+     "id": "marketing-1",
+     "nombre": "Marketing 1",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -318,8 +318,8 @@
      ]
     },
     {
-     "id": "seo",
-     "nombre": "SEO",
+     "id": "marketing-2",
+     "nombre": "Marketing 2",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -344,11 +344,11 @@
   {
    "id": "datos",
    "nombre": "Datos",
-   "descripcion": "Vigilancia, avisos y curso",
+   "descripcion": "Datos y avisos",
    "equipos": [
     {
-     "id": "amazon",
-     "nombre": "Amazon",
+     "id": "datos-1",
+     "nombre": "Datos 1",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -369,8 +369,8 @@
      ]
     },
     {
-     "id": "quiniela",
-     "nombre": "Quiniela",
+     "id": "datos-2",
+     "nombre": "Datos 2",
      "estado": "trabajando",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
@@ -387,8 +387,8 @@
      ]
     },
     {
-     "id": "osint",
-     "nombre": "OSINT",
+     "id": "datos-3",
+     "nombre": "Datos 3",
      "estado": "espera",
      "tarea": "En espera de nueva tarea",
      "corta": "En espera de nueva tarea",
@@ -405,8 +405,8 @@
      ]
     },
     {
-     "id": "iccs",
-     "nombre": "ICCS",
+     "id": "datos-4",
+     "nombre": "Datos 4",
      "estado": "espera",
      "tarea": "En espera de nueva tarea",
      "corta": "En espera de nueva tarea",
@@ -423,8 +423,8 @@
      ]
     },
     {
-     "id": "agenda",
-     "nombre": "Agenda 50 km",
+     "id": "datos-5",
+     "nombre": "Datos 5",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
      "acciones": [
@@ -445,8 +445,8 @@
      "actualizado": "2026-12-04T23:00:00+01:00"
     },
     {
-     "id": "switch",
-     "nombre": "Switch",
+     "id": "datos-6",
+     "nombre": "Datos 6",
      "tarea": "Trabajando en una tarea del equipo",
      "corta": "Trabajando en una tarea del equipo",
      "acciones": [
