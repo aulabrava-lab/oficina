@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T20:57:00+01:00",
+ "actualizado": "2026-12-04T21:11:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -283,17 +283,21 @@
      "id": "pinterest",
      "nombre": "Marketing",
      "estado": "trabajando",
-     "tarea": "Rediseña imágenes",
-     "corta": "Rediseña imágenes",
+     "tarea": "Prepara propuestas de imágenes",
+     "corta": "Prepara propuestas",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T21:07:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
-       "texto": "Rediseña imágenes"
+       "hora": "21:07",
+       "texto": "Prepara otra propuesta de imagen"
+      },
+      {
+       "hora": "21:02",
+       "texto": "Entrega propuestas para elegir"
       }
      ]
     },
