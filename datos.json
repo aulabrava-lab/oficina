@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T20:27:00+01:00",
+ "actualizado": "2026-12-04T20:36:00+01:00",
  "whatsapp": "+16507537943",
  "departamentos": [
   {
@@ -18,7 +18,17 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Actualiza los estados de la oficina"
+      },
+      {
+       "hora": "17:57",
+       "texto": "Aprueba la estrategia v2"
+      }
+     ]
     },
     {
      "id": "manager",
@@ -30,7 +40,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Define la línea de ventaja real y competencia"
+      }
+     ]
     },
     {
      "id": "evaluador",
@@ -42,7 +58,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T16:10:00+01:00"
+     "actualizado": "2026-12-04T16:10:00+01:00",
+     "acciones": [
+      {
+       "hora": "16:10",
+       "texto": "Puntúa a los agentes con evidencia"
+      }
+     ]
     },
     {
      "id": "panel-notion",
@@ -54,7 +76,17 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Pasa el panel de proyectos a privado"
+      },
+      {
+       "hora": "16:10",
+       "texto": "Publica el panel de proyectos"
+      }
+     ]
     },
     {
      "id": "oficina",
@@ -66,7 +98,17 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T17:31:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:33",
+       "texto": "Mejora diseño y rapidez de la oficina"
+      },
+      {
+       "hora": "18:01",
+       "texto": "Añade cuadro de estrategia"
+      }
+     ]
     }
    ]
   },
@@ -85,7 +127,21 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Prepara la publicación de la cola a las 21:16"
+      },
+      {
+       "hora": "18:01",
+       "texto": "Pack hostelería en revisión final"
+      },
+      {
+       "hora": "18:01",
+       "texto": "Plantilla Notion 1 aprobada"
+      }
+     ]
     },
     {
      "id": "contestalo",
@@ -97,7 +153,17 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T18:01:00+01:00"
+     "actualizado": "2026-12-04T18:01:00+01:00",
+     "acciones": [
+      {
+       "hora": "18:01",
+       "texto": "Publica Contéstalo v6 y servicios"
+      },
+      {
+       "hora": "16:18",
+       "texto": "Calidad aprueba el kit"
+      }
+     ]
     },
     {
      "id": "plantillas-notion",
@@ -109,7 +175,17 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T18:01:00+01:00"
+     "actualizado": "2026-12-04T18:01:00+01:00",
+     "acciones": [
+      {
+       "hora": "18:01",
+       "texto": "Plantilla 1 aprobada por Calidad"
+      },
+      {
+       "hora": "18:01",
+       "texto": "Prepara su publicación ~18:48"
+      }
+     ]
     }
    ]
   },
@@ -128,7 +204,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T17:31:00+01:00",
+     "acciones": [
+      {
+       "hora": "17:31",
+       "texto": "Prepara la publicación del Pack D"
+      }
+     ]
     },
     {
      "id": "radar",
@@ -140,7 +222,21 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Barrido continuo; próximo a las 21:52"
+      },
+      {
+       "hora": "18:01",
+       "texto": "Valida demanda de experimentos E6 a E8"
+      },
+      {
+       "hora": "17:31",
+       "texto": "Entrega la investigación de pymes"
+      }
+     ]
     },
     {
      "id": "minis-webs",
@@ -152,7 +248,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T18:01:00+01:00"
+     "actualizado": "2026-12-04T18:01:00+01:00",
+     "acciones": [
+      {
+       "hora": "18:01",
+       "texto": "Sin informe reciente"
+      }
+     ]
     }
    ]
   },
@@ -171,7 +273,17 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Revisa todo antes de publicar"
+      },
+      {
+       "hora": "18:01",
+       "texto": "Aprueba Contéstalo v6 y servicios"
+      }
+     ]
     }
    ]
   },
@@ -190,7 +302,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Rediseña pines en Canva con estándar alto"
+      }
+     ]
     },
     {
      "id": "seo",
@@ -202,7 +320,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Trabajo de buscadores activo"
+      }
+     ]
     }
    ]
   },
@@ -221,7 +345,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Vigila errores de precio cada 10 min"
+      }
+     ]
     },
     {
      "id": "quiniela",
@@ -233,7 +363,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Envía avisos por partido"
+      }
+     ]
     },
     {
      "id": "osint",
@@ -245,7 +381,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "09:00",
+       "texto": "Parte diario"
+      }
+     ]
     },
     {
      "id": "iccs",
@@ -257,7 +399,13 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00",
+     "acciones": [
+      {
+       "hora": "20:27",
+       "texto": "Espera acceso para continuar"
+      }
+     ]
     }
    ]
   }
