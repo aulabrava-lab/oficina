@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T21:48:00+01:00",
+ "actualizado": "2026-12-04T22:03:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -33,17 +33,21 @@
      "id": "manager",
      "nombre": "Manager",
      "estado": "trabajando",
-     "tarea": "Define la Replicación mejorada",
-     "corta": "Replicación mejorada",
+     "tarea": "Define ventaja real",
+     "corta": "Define ventaja real",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:24:00+01:00",
+     "actualizado": "2026-12-04T22:03:00+01:00",
      "acciones": [
       {
-       "hora": "21:24",
-       "texto": "Define el plan de Replicación mejorada"
+       "hora": "21:53",
+       "texto": "Decide cambios en dos fichas de producto"
+      },
+      {
+       "hora": "21:53",
+       "texto": "Cruza una nota de Radar con la ficha"
       }
      ]
     },
@@ -207,20 +211,20 @@
      "id": "radar",
      "nombre": "Radar",
      "estado": "trabajando",
-     "tarea": "Mide demanda de candidatos",
-     "corta": "Mide demanda candidatos",
+     "tarea": "Barre y mide demanda",
+     "corta": "Barre y mide demanda",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:24:00+01:00",
+     "actualizado": "2026-12-04T22:03:00+01:00",
      "acciones": [
       {
-       "hora": "21:24",
-       "texto": "Mide demanda de varios candidatos"
+       "hora": "21:52",
+       "texto": "Entrega nota de tendencias al Manager"
       },
       {
-       "hora": "21:20",
+       "hora": "21:52",
        "texto": "Barre oportunidades nuevas"
       }
      ]
@@ -254,21 +258,21 @@
      "id": "calidad",
      "nombre": "Calidad",
      "estado": "trabajando",
-     "tarea": "Revisa pines nuevos",
-     "corta": "Revisa pines",
+     "tarea": "Revisa pines y fichas",
+     "corta": "Revisa pines y fichas",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:48:00+01:00",
+     "actualizado": "2026-12-04T22:03:00+01:00",
      "acciones": [
       {
-       "hora": "21:42",
-       "texto": "Pide corregir dos pines antes de publicar"
+       "hora": "21:59",
+       "texto": "Da PASS a dos pines corregidos"
       },
       {
-       "hora": "21:42",
-       "texto": "Revisa fotos, texto y pies"
+       "hora": "21:53",
+       "texto": "Revisa una ficha antes de publicar"
       }
      ]
     }
@@ -283,25 +287,25 @@
      "id": "pinterest",
      "nombre": "Marketing",
      "estado": "trabajando",
-     "tarea": "Corrige pines tras Calidad",
-     "corta": "Corrige pines",
+     "tarea": "Publica pines aprobados",
+     "corta": "Publica pines",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:48:00+01:00",
+     "actualizado": "2026-12-04T22:03:00+01:00",
      "acciones": [
       {
+       "hora": "21:59",
+       "texto": "Recibe PASS de Calidad en dos pines"
+      },
+      {
+       "hora": "22:00",
+       "texto": "Abre borradores para publicarlos"
+      },
+      {
        "hora": "21:42",
-       "texto": "Recibe correcciones de Calidad en dos pines"
-      },
-      {
-       "hora": "21:41",
-       "texto": "Deja un pin en borrador con SEO"
-      },
-      {
-       "hora": "21:32",
-       "texto": "Envía el pin de Navidad a Calidad"
+       "texto": "Corrige pines tras Calidad"
       }
      ]
     },
