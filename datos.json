@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T22:49:00+01:00",
+ "actualizado": "2026-12-04T23:04:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -128,21 +128,21 @@
      "id": "negocio",
      "nombre": "Negocio",
      "estado": "trabajando",
-     "tarea": "Corrige un producto nuevo",
-     "corta": "Corrige producto nuevo",
+     "tarea": "Prepara guías gratis y cuaderno",
+     "corta": "Guías gratis y cuaderno",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:47:00+01:00",
+     "actualizado": "2026-12-04T22:55:00+01:00",
      "acciones": [
       {
-       "hora": "22:47",
-       "texto": "Aplica correcciones de Calidad a un producto"
+       "hora": "22:53",
+       "texto": "Pasa por Calidad un cuaderno de prompts"
       },
       {
-       "hora": "22:45",
-       "texto": "Envía un borrador de producto a Calidad"
+       "hora": "22:55",
+       "texto": "Pasa por Calidad dos guías gratis"
       }
      ]
     },
@@ -266,21 +266,21 @@
      "id": "calidad",
      "nombre": "Calidad",
      "estado": "trabajando",
-     "tarea": "Revisa un borrador de producto",
-     "corta": "Revisa borrador producto",
+     "tarea": "Revisa guías y cuaderno",
+     "corta": "Revisa guías y cuaderno",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:47:00+01:00",
+     "actualizado": "2026-12-04T22:55:00+01:00",
      "acciones": [
       {
-       "hora": "22:47",
-       "texto": "Pide corregir Excel y diseño de un borrador"
+       "hora": "22:55",
+       "texto": "Da PASS a dos guías gratis"
       },
       {
-       "hora": "22:46",
-       "texto": "Revisa PDF, Excel y portada"
+       "hora": "22:53",
+       "texto": "Da PASS al cuaderno de prompts"
       }
      ]
     }
@@ -327,15 +327,15 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:48:00+01:00",
+     "actualizado": "2026-12-04T22:54:00+01:00",
      "acciones": [
+      {
+       "hora": "22:54",
+       "texto": "Chequeo nocturno de la web: todo correcto"
+      },
       {
        "hora": "21:35",
        "texto": "Revisa título y descripción de un pin"
-      },
-      {
-       "hora": "21:38",
-       "texto": "Vigila una página oficial sin novedad"
       }
      ]
     }
@@ -425,16 +425,16 @@
     {
      "id": "agenda",
      "nombre": "Agenda 50 km",
-     "tarea": "Amplía la agenda con eventos",
-     "corta": "Amplía la agenda",
+     "tarea": "Investiga eventos pedidos",
+     "corta": "Investiga eventos",
      "acciones": [
       {
-       "hora": "21:24",
-       "texto": "Publica la agenda con más eventos oficiales"
+       "hora": "23:00",
+       "texto": "Lee un programa oficial de Navidad"
       },
       {
-       "hora": "21:24",
-       "texto": "Añade eventos de dos clubes"
+       "hora": "22:58",
+       "texto": "Prepara fichas de dos actividades"
       }
      ],
      "estado": "trabajando",
@@ -442,7 +442,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:34:00+01:00"
+     "actualizado": "2026-12-04T23:00:00+01:00"
     },
     {
      "id": "switch",
