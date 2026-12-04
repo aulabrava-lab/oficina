@@ -19,7 +19,7 @@ button{font:inherit;background:var(--neon);color:#000;border:2px solid #000;box-
 #plane{position:relative}
 canvas{display:block;image-rendering:pixelated;cursor:pointer}
 .lb{position:absolute;pointer-events:none;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:700;text-align:center;line-height:1.2}
-.room{color:var(--neon);text-transform:uppercase;letter-spacing:.12em;text-align:left;text-shadow:1px 1px 0 #000}
+.room{color:var(--neon);text-transform:uppercase;letter-spacing:.06em;text-align:left;text-shadow:1px 1px 0 #000}
 .tm{text-shadow:1px 1px 0 #000}
 footer{padding:8px 12px 150px;color:var(--mut);font-size:12px;max-width:900px}
 #sheet{position:fixed;left:0;right:0;bottom:0;background:#1a1030;border-top:4px solid var(--neon);padding:10px 12px 14px;transform:translateY(110%);transition:transform .2s;max-height:70vh;overflow:auto;z-index:5;box-shadow:0 -6px 20px #000a}
@@ -98,12 +98,12 @@ function desk(d,t){const {e,cx,cy}=d,st=e.estado,f=Math.floor(t/180),h=hash(e.id
  const p=e.progreso;fr("#000",cx+4,cy+41,44,4);fr("#2c2350",cx+5,cy+42,42,2);if(p!=null)fr(SC[st],cx+5,cy+42,Math.round(42*Math.max(0,Math.min(100,p))/100),2);
  if(sel===e.id&&f%4<3){ctx.strokeStyle="#ff4fd8";ctx.lineWidth=1;ctx.strokeRect(cx+1.5,cy+1.5,CW-1,CH-1)}}
 function frame(t){if(LY){ctx.drawImage(bg,0,0);LY.desks.forEach(d=>desk(d,still?0:t))}if(!document.hidden)setTimeout(()=>requestAnimationFrame(frame),still?500:110);else document.addEventListener("visibilitychange",()=>requestAnimationFrame(frame),{once:true})}
-function labels(){const el=document.getElementById("labels"),z=Z,fs=Math.min(14,4.6*z);let h="";
- LY.rooms.forEach(rm=>{h+=`<div class="lb room" style="left:${(rm.x+3)*z}px;top:${(rm.y+2)*z}px;width:${(RW-6)*z}px;height:${11*z}px;font-size:${Math.min(15,5*z)}px">${esc(rm.dp.nombre)}</div>`});
+function labels(){const el=document.getElementById("labels"),z=Z,fs=Math.max(7.5,Math.min(14,4.6*z));let h="";
+ LY.rooms.forEach(rm=>{h+=`<div class="lb room" style="left:${(rm.x+3)*z}px;top:${(rm.y+2)*z}px;width:${(RW-6)*z}px;height:${11*z}px;font-size:${Math.max(9,Math.min(15,5*z))}px">${esc(rm.dp.nombre)}</div>`});
  LY.desks.forEach(d=>{h+=`<div class="lb tm" style="left:${(d.cx+1)*z}px;top:${(d.cy+32)*z}px;width:${(CW-2)*z}px;height:${9*z}px;font-size:${fs}px;color:${SC[d.e.estado]}">${esc(d.e.nombre)}</div>`});
  el.innerHTML=h;cv.style.width=LY.W*z+"px";cv.style.height=LY.H*z+"px";document.getElementById("plane").style.width=LY.W*z+"px"}
 function fit(){const w=document.getElementById("wrap").clientWidth-2;return D?Math.min(4.5,w/(LY?LY.W:266)):2}
-function autoZ(){const w=document.getElementById("wrap").clientWidth;Z=w>=820?Math.min(4.5,w/LY.W):Math.max(2,w/LY.W)}
+function autoZ(){const w=document.getElementById("wrap").clientWidth;Z=Math.min(4.5,w/LY.W)}
 function zoom(dir){if(!LY)return;if(dir===0){zAuto=true;autoZ()}else{zAuto=false;Z=Math.max(1,Math.min(5,Z*(dir>0?1.25:0.8)))}labels()}
 function relayout(){if(!D)return;layout();if(zAuto)autoZ();labels()}
 cv.addEventListener("click",ev=>{if(!LY)return;const r=cv.getBoundingClientRect(),x=(ev.clientX-r.left)/Z,y=(ev.clientY-r.top)/Z;
