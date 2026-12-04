@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T23:04:00+01:00",
+ "actualizado": "2026-12-04T23:19:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -99,21 +99,21 @@
      "id": "oficina",
      "nombre": "Oficina",
      "estado": "trabajando",
-     "tarea": "Publica rediseño de la página",
-     "corta": "Publica rediseño",
+     "tarea": "Rediseña la oficina en isométrico",
+     "corta": "Rediseño isométrico",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:30:00+01:00",
+     "actualizado": "2026-12-04T23:18:00+01:00",
      "acciones": [
       {
-       "hora": "22:30",
-       "texto": "Publica el rediseño móvil"
+       "hora": "23:18",
+       "texto": "Analiza referencias de oficina isométrica"
       },
       {
-       "hora": "22:24",
-       "texto": "Refresca todas las fichas"
+       "hora": "23:15",
+       "texto": "Empieza un rediseño con salas y paneles"
       }
      ]
     }
@@ -128,21 +128,21 @@
      "id": "negocio",
      "nombre": "Negocio",
      "estado": "trabajando",
-     "tarea": "Prepara guías gratis y cuaderno",
-     "corta": "Guías gratis y cuaderno",
+     "tarea": "Prepara guía y amplía cuaderno",
+     "corta": "Guía y cuaderno",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:55:00+01:00",
+     "actualizado": "2026-12-04T23:16:00+01:00",
      "acciones": [
       {
-       "hora": "22:53",
-       "texto": "Pasa por Calidad un cuaderno de prompts"
+       "hora": "23:14",
+       "texto": "Prepara una guía nueva sobre agentes de IA"
       },
       {
-       "hora": "22:55",
-       "texto": "Pasa por Calidad dos guías gratis"
+       "hora": "23:16",
+       "texto": "Amplía el cuaderno con prompts nuevos"
       }
      ]
     },
