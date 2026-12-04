@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Aulabrava · Oficina</title>
+<style>
+:root{--bg:#10141f;--panel:#1a2133;--line:#2a3550;--tx:#e8ecf5;--mut:#8f9bb5;--ok:#35c27a;--rev:#e6b422;--blk:#ef5b5b;--esp:#6b7794;--acc:#5b8cff}
+*{box-sizing:border-box}body{margin:0;font:15px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+header{padding:18px 16px 8px}h1{margin:0;font-size:22px}.sub{color:var(--mut);font-size:13px;margin-top:4px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;padding:8px 16px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px}
+.dep{margin:14px 12px;padding:12px;border-radius:16px;background:linear-gradient(180deg,#151c2c,#121827);border:1px solid var(--line)}
+.dep h2{margin:0 0 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--esp);border-radius:12px;padding:12px}
+.card.trabajando{border-left-color:var(--ok)}.card.revision{border-left-color:var(--rev)}.card.bloqueado{border-left-color:var(--blk)}
+.top{display:flex;align-items:center;gap:8px}.ic{font-size:22px}.nm{font-weight:650;flex:1}
+.st{font-size:11px;padding:2px 8px;border-radius:999px;background:#0006}
+.trabajando .st{color:var(--ok)}.revision .st{color:var(--rev)}.bloqueado .st{color:var(--blk)}.espera .st{color:var(--esp)}
+.tk{margin:8px 0 6px}.meta{color:var(--mut);font-size:12.5px}.bar{height:6px;border-radius:4px;background:#0007;margin:8px 0;overflow:hidden}.bar i{display:block;height:100%;background:var(--acc)}
+details{margin-top:8px}summary{cursor:pointer;color:var(--acc);font-size:13px}
+textarea{width:100%;margin:6px 0;background:#0b0f19;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;min-height:60px}
+button{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:8px 12px;font:inherit;cursor:pointer}
+footer{padding:16px;color:var(--mut);font-size:12.5px}
+</style></head><body>
+<header><h1>🏢 Aulabrava · Oficina</h1><div class="sub" id="act">Cargando…</div></header>
+<div class="stats" id="stats"></div><main id="main"></main>
+<footer>Las preguntas no se envían desde esta página: el botón abre WhatsApp con el mensaje ya escrito y tú lo envías. Los datos se actualizan a mano desde los informes de los equipos, no en tiempo real.</footer>
+<script>
+const L={trabajando:"Trabajando",revision:"En revisión",bloqueado:"Bloqueado",espera:"En espera"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=s=>{const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString("es-ES",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})};
+let D;
+fetch("datos.json?"+Date.now()).then(r=>r.json()).then(d=>{D=d;
+ document.getElementById("act").textContent="Actualizado: "+fmt(d.actualizado)+" · "+d.resumen;
+ const all=d.departamentos.flatMap(x=>x.equipos),c={};all.forEach(e=>c[e.estado]=(c[e.estado]||0)+1);
+ document.getElementById("stats").innerHTML=Object.keys(L).map(k=>`<span class="chip">${L[k]}: ${c[k]||0}</span>`).join("");
+ document.getElementById("main").innerHTML=d.departamentos.map(dp=>`<section class="dep"><h2>${esc(dp.nombre)}</h2><div class="grid">`+dp.equipos.map(e=>`
+ <div class="card ${esc(e.estado)}"><div class="top"><span class="ic">${esc(e.icono)}</span><span class="nm">${esc(e.nombre)}</span><span class="st">${L[e.estado]||esc(e.estado)}</span></div>
+ <div class="tk">${esc(e.tarea)}</div>
+ ${e.progreso!=null?`<div class="bar"><i style="width:${+e.progreso}%"></i></div>`:""}
+ <div class="meta">${e.fin_previsto?"Fin previsto: "+fmt(e.fin_previsto)+"<br>":""}${e.ultimo_resultado?"Último: "+esc(e.ultimo_resultado)+"<br>":""}Act.: ${fmt(e.actualizado)}</div>
+ ${/^https:\/\//.test(e.informe_url||"")?`<div class="meta"><a style="color:var(--acc)" href="${esc(e.informe_url)}" target="_blank" rel="noopener">📄 Último informe</a></div>`:""}
+ <details><summary>Preguntar a este equipo</summary><textarea id="q-${esc(e.id)}" placeholder="Tu pregunta…"></textarea><button onclick="ask('${esc(e.id)}')">Abrir en WhatsApp</button></details></div>`).join("")+`</div></section>`).join("");
+}).catch(()=>document.getElementById("act").textContent="No se pudieron cargar los datos");
+function ask(id){const e=D.departamentos.flatMap(x=>x.equipos).find(x=>x.id===id),t=document.getElementById("q-"+id).value.trim();if(!t)return;
+ const m="Pregunta a "+e.nombre+": "+t,n=(D.whatsapp||"").replace(/\D/g,"");
+ window.open("https://wa.me/"+n+"?text="+encodeURIComponent(m),"_blank")}
+</script></body></html>
