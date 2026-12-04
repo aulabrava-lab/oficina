@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T22:03:00+01:00",
+ "actualizado": "2026-12-04T22:18:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -287,25 +287,25 @@
      "id": "pinterest",
      "nombre": "Marketing",
      "estado": "trabajando",
-     "tarea": "Publica pines aprobados",
-     "corta": "Publica pines",
+     "tarea": "Retira pines antiguos",
+     "corta": "Retira pines antiguos",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:03:00+01:00",
+     "actualizado": "2026-12-04T22:18:00+01:00",
      "acciones": [
+      {
+       "hora": "22:06",
+       "texto": "Retira los pines antiguos"
+      },
+      {
+       "hora": "22:09",
+       "texto": "Publica dos pines aprobados"
+      },
       {
        "hora": "21:59",
        "texto": "Recibe PASS de Calidad en dos pines"
-      },
-      {
-       "hora": "22:00",
-       "texto": "Abre borradores para publicarlos"
-      },
-      {
-       "hora": "21:42",
-       "texto": "Corrige pines tras Calidad"
       }
      ]
     },
