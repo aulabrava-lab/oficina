@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T21:24:00+01:00",
+ "actualizado": "2026-12-04T21:34:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -116,21 +116,21 @@
      "id": "negocio",
      "nombre": "Negocio",
      "estado": "trabajando",
-     "tarea": "Prepara cola y cena de Navidad",
-     "corta": "Cola y cena Navidad",
+     "tarea": "Publica productos nuevos",
+     "corta": "Publica productos",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:24:00+01:00",
+     "actualizado": "2026-12-04T21:34:00+01:00",
      "acciones": [
       {
-       "hora": "21:24",
-       "texto": "Prepara la publicación de la cola"
+       "hora": "21:25",
+       "texto": "Publica y verifica un pack nuevo"
       },
       {
-       "hora": "21:24",
-       "texto": "Trabaja el producto C1 de cena de Navidad"
+       "hora": "21:25",
+       "texto": "Reintenta publicar más productos"
       }
      ]
     },
@@ -283,25 +283,25 @@
      "id": "pinterest",
      "nombre": "Marketing",
      "estado": "trabajando",
-     "tarea": "Termina propuesta C del pin",
-     "corta": "Propuesta C del pin",
+     "tarea": "Pin de Navidad a Calidad",
+     "corta": "Pin Navidad a Calidad",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:24:00+01:00",
+     "actualizado": "2026-12-04T21:34:00+01:00",
      "acciones": [
       {
-       "hora": "21:24",
-       "texto": "Termina la propuesta C del pin de cocina"
+       "hora": "21:32",
+       "texto": "Envía el pin de Navidad a Calidad"
       },
       {
-       "hora": "21:07",
-       "texto": "Entrega las propuestas A y B"
+       "hora": "21:23",
+       "texto": "Prepara el pin de cocina para publicar"
       },
       {
-       "hora": "21:20",
-       "texto": "Sigue con el rediseño de Navidad"
+       "hora": "21:25",
+       "texto": "Añade otro pack a la cola de pines"
       }
      ]
     },
@@ -309,17 +309,21 @@
      "id": "seo",
      "nombre": "SEO",
      "estado": "trabajando",
-     "tarea": "Trabaja el posicionamiento",
-     "corta": "Trabaja posicionamiento",
+     "tarea": "Revisa SEO de los pines",
+     "corta": "Revisa SEO de pines",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T21:34:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
-       "texto": "Trabaja el posicionamiento"
+       "hora": "21:24",
+       "texto": "Audita títulos y descripciones de los pines"
+      },
+      {
+       "hora": "21:24",
+       "texto": "Aplica mejoras a los pines vivos"
       }
      ]
     }
@@ -405,12 +409,16 @@
     {
      "id": "agenda",
      "nombre": "Agenda 50 km",
-     "tarea": "Integra dos clubes en la agenda",
-     "corta": "Integra dos clubes",
+     "tarea": "Amplía la agenda con eventos",
+     "corta": "Amplía la agenda",
      "acciones": [
       {
        "hora": "21:24",
-       "texto": "Integra dos clubes en la agenda"
+       "texto": "Publica la agenda con más eventos oficiales"
+      },
+      {
+       "hora": "21:24",
+       "texto": "Añade eventos de dos clubes"
       }
      ],
      "estado": "trabajando",
@@ -418,17 +426,21 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:24:00+01:00"
+     "actualizado": "2026-12-04T21:34:00+01:00"
     },
     {
      "id": "switch",
      "nombre": "Switch",
-     "tarea": "Vigila gratis en la tienda",
-     "corta": "Vigila ofertas gratis",
+     "tarea": "Entrega recomendaciones familiares",
+     "corta": "Recomendaciones familiares",
      "acciones": [
       {
-       "hora": "21:24",
-       "texto": "Vigila juegos gratis en la tienda"
+       "hora": "21:29",
+       "texto": "Entrega recomendaciones de juegos"
+      },
+      {
+       "hora": "21:28",
+       "texto": "Compara reseñas y precios"
       }
      ],
      "estado": "trabajando",
@@ -436,7 +448,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:24:00+01:00"
+     "actualizado": "2026-12-04T21:34:00+01:00"
     }
    ]
   }
