@@ -1,45 +1,64 @@
 {
- "version": 1,
- "actualizado": "2026-12-04T18:01:00+01:00",
+ "version": 2,
+ "actualizado": "2026-12-04T20:27:00+01:00",
  "whatsapp": "+16507537943",
- "resumen": "Oficina de Aulabrava: equipos trabajando en paralelo.",
  "departamentos": [
   {
    "id": "direccion",
    "nombre": "Dirección",
-   "icono": "🧭",
-   "descripcion": "Reparte el trabajo y puntúa a los equipos",
+   "descripcion": "Organiza y coordina a todos los equipos",
    "equipos": [
+    {
+     "id": "carmen",
+     "nombre": "Carmen",
+     "estado": "trabajando",
+     "tarea": "Organiza y supervisa a todos los equipos",
+     "corta": "Organizadora de todos",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "informe_url": "",
+     "actualizado": "2026-12-04T20:27:00+01:00"
+    },
     {
      "id": "manager",
      "nombre": "Manager",
-     "icono": "🧭",
      "estado": "trabajando",
-     "tarea": "Ejecuta la estrategia v2 y coordina los equipos",
-     "corta": "Ejecuta estrategia v2",
-     "fin_previsto": "2026-12-18T00:00:00+01:00",
+     "tarea": "Línea de ventaja real y competencia",
+     "corta": "Ventaja real y competencia",
+     "fin_previsto": "",
      "progreso": null,
-     "ultimo_resultado": "Estrategia v2 aprobada (17:57)",
+     "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T18:01:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00"
     },
     {
      "id": "evaluador",
      "nombre": "Evaluador",
-     "icono": "📊",
      "estado": "trabajando",
      "tarea": "Puntúa a los agentes con evidencia",
      "corta": "Puntúa a los agentes",
      "fin_previsto": "",
      "progreso": null,
-     "ultimo_resultado": "Ranking de 19 agentes",
+     "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-04T16:10:00+01:00"
     },
     {
+     "id": "panel-notion",
+     "nombre": "Panel Notion",
+     "estado": "trabajando",
+     "tarea": "Pasa el panel de proyectos a privado",
+     "corta": "Panel a privado",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "informe_url": "",
+     "actualizado": "2026-12-04T20:27:00+01:00"
+    },
+    {
      "id": "oficina",
      "nombre": "Oficina",
-     "icono": "🏢",
      "estado": "trabajando",
      "tarea": "Mejora esta página de la oficina",
      "corta": "Mejora esta página",
@@ -54,45 +73,41 @@
   {
    "id": "producto",
    "nombre": "Producto",
-   "icono": "💼",
-   "descripcion": "Prepara productos para vender a empresas",
+   "descripcion": "Prepara productos para vender",
    "equipos": [
     {
      "id": "negocio",
      "nombre": "Negocio",
-     "icono": "💼",
-     "estado": "revision",
-     "tarea": "Pack hostelería en revisión final; publicación prevista ~18:48",
-     "corta": "Pack hostelería en revisión",
-     "fin_previsto": "2026-12-04T18:48:00+01:00",
+     "estado": "trabajando",
+     "tarea": "Publica la cola de productos a las 21:16 y mejora productos",
+     "corta": "Publica cola 21:16",
+     "fin_previsto": "2026-12-04T21:16:00+01:00",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "informe_url": "",
+     "actualizado": "2026-12-04T20:27:00+01:00"
+    },
+    {
+     "id": "contestalo",
+     "nombre": "Contéstalo",
+     "estado": "espera",
+     "tarea": "v6 y página de servicios publicadas con aprobación de Calidad",
+     "corta": "v6 y servicios publicados",
+     "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-04T18:01:00+01:00"
     },
     {
-     "id": "contestalo",
-     "nombre": "Contéstalo",
-     "icono": "🤖",
-     "estado": "espera",
-     "tarea": "v6 y página de servicios publicadas con aprobación de Calidad",
-     "corta": "v6 y servicios publicados",
-     "fin_previsto": "",
-     "progreso": null,
-     "ultimo_resultado": "Contéstalo v6 y /servicios/ publicados (aprobados por Calidad)",
-     "informe_url": "",
-     "actualizado": "2026-12-04T18:01:00+01:00"
-    },
-    {
      "id": "plantillas-notion",
      "nombre": "Plantillas Notion",
-     "icono": "🗂️",
      "estado": "trabajando",
      "tarea": "Plantilla 1 aprobada; publicación prevista ~18:48",
      "corta": "Publica plantilla 1",
      "fin_previsto": "2026-12-04T18:48:00+01:00",
      "progreso": null,
-     "ultimo_resultado": "Plantilla 1 aprobada por Calidad",
+     "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-04T18:01:00+01:00"
     }
@@ -101,13 +116,11 @@
   {
    "id": "fabrica",
    "nombre": "Fábrica",
-   "icono": "🏭",
-   "descripcion": "Fabrica packs imprimibles e investiga ideas",
+   "descripcion": "Fabrica packs imprimibles y webs",
    "equipos": [
     {
      "id": "imprimibles",
      "nombre": "Imprimibles",
-     "icono": "🛠️",
      "estado": "trabajando",
      "tarea": "Publica el Pack D",
      "corta": "Publica el Pack D",
@@ -120,13 +133,24 @@
     {
      "id": "radar",
      "nombre": "Radar",
-     "icono": "📡",
      "estado": "trabajando",
-     "tarea": "Valida la demanda de los experimentos E6 a E8",
-     "corta": "Valida demanda E6-E8",
+     "tarea": "Barrido continuo de oportunidades; próximo a las 21:52",
+     "corta": "Barrido, próximo 21:52",
+     "fin_previsto": "2026-12-04T21:52:00+01:00",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "informe_url": "",
+     "actualizado": "2026-12-04T20:27:00+01:00"
+    },
+    {
+     "id": "minis-webs",
+     "nombre": "Mini webs",
+     "estado": "espera",
+     "tarea": "Sin informe reciente",
+     "corta": "Sin informe reciente",
      "fin_previsto": "",
      "progreso": null,
-     "ultimo_resultado": "Informe de pymes (17:31)",
+     "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-04T18:01:00+01:00"
     }
@@ -135,68 +159,85 @@
   {
    "id": "calidad",
    "nombre": "Calidad",
-   "icono": "✅",
    "descripcion": "Revisa todo antes de publicar",
    "equipos": [
     {
      "id": "calidad",
      "nombre": "Calidad",
-     "icono": "✅",
      "estado": "trabajando",
-     "tarea": "Revisa packs y la oficina",
-     "corta": "Revisa packs y oficina",
+     "tarea": "Revisa todo antes de publicar",
+     "corta": "Revisa antes de publicar",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00"
     }
    ]
   },
   {
    "id": "marketing",
    "nombre": "Marketing",
-   "icono": "📣",
-   "descripcion": "Atrae visitas gratis a la tienda",
+   "descripcion": "Atrae visitas gratis",
    "equipos": [
     {
      "id": "pinterest",
      "nombre": "Marketing",
-     "icono": "📌",
      "estado": "trabajando",
-     "tarea": "Mide el rendimiento de los pins hasta el 11 dic",
-     "corta": "Mide pins hasta 11 dic",
-     "fin_previsto": "2026-12-11T00:00:00+01:00",
+     "tarea": "Rediseña pines en Canva con estándar alto",
+     "corta": "Rediseña pines en Canva",
+     "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00"
+    },
+    {
+     "id": "seo",
+     "nombre": "SEO",
+     "estado": "trabajando",
+     "tarea": "Trabajo de buscadores activo",
+     "corta": "SEO activo",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "informe_url": "",
+     "actualizado": "2026-12-04T20:27:00+01:00"
     }
    ]
   },
   {
    "id": "datos",
    "nombre": "Datos",
-   "icono": "📊",
-   "descripcion": "Quiniela, informe OSINT y curso ICCS",
+   "descripcion": "Vigilancia, avisos y curso",
    "equipos": [
     {
-     "id": "quiniela",
-     "nombre": "Quiniela",
-     "icono": "⚽",
-     "estado": "espera",
-     "tarea": "Próxima jornada",
-     "corta": "Espera próxima jornada",
+     "id": "amazon",
+     "nombre": "Amazon",
+     "estado": "trabajando",
+     "tarea": "Vigila errores de precio cada 10 minutos",
+     "corta": "Vigila precios cada 10 min",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T15:00:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00"
+    },
+    {
+     "id": "quiniela",
+     "nombre": "Quiniela",
+     "estado": "trabajando",
+     "tarea": "Avisos por partido",
+     "corta": "Avisos por partido",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "informe_url": "",
+     "actualizado": "2026-12-04T20:27:00+01:00"
     },
     {
      "id": "osint",
      "nombre": "OSINT",
-     "icono": "🛰️",
      "estado": "espera",
      "tarea": "Parte diario a las 9:00",
      "corta": "Parte diario 9:00",
@@ -204,40 +245,21 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T09:00:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00"
     },
     {
      "id": "iccs",
      "nombre": "ICCS",
-     "icono": "🎓",
      "estado": "espera",
-     "tarea": "Curso en pausa",
-     "corta": "Curso en pausa",
+     "tarea": "A la espera de acceso",
+     "corta": "Espera de acceso",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T12:00:00+01:00"
+     "actualizado": "2026-12-04T20:27:00+01:00"
     }
    ]
   }
- ],
- "cifras": {
-  "publicados": {
-   "valor": 24,
-   "fuente": "Gumroad, confirmado por Dirección 17:33"
-  },
-  "en_cola": {
-   "valor": 4,
-   "fuente": "Cola Gumroad: cocina, mascotas, tracker, Pack D"
-  },
-  "ventas": {
-   "valor": null,
-   "fuente": "Sin dato todavía"
-  }
- },
- "estrategia": {
-  "titulo": "Estrategia v2 aprobada 17:57",
-  "texto": "Foco: kits por sector para pymes, imprimibles, visitas desde buscadores y Pinterest. 8 experimentos de 2 semanas, cierre el 18 dic."
- }
+ ]
 }
