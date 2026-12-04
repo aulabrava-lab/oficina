@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T22:18:00+01:00",
+ "actualizado": "2026-12-04T22:24:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -11,21 +11,25 @@
      "id": "carmen",
      "nombre": "Carmen",
      "estado": "trabajando",
-     "tarea": "Organiza y supervisa a los equipos",
+     "tarea": "Coordina los equipos esta noche",
      "corta": "Coordina equipos",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T22:24:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
-       "texto": "Actualiza los estados"
+       "hora": "22:09",
+       "texto": "Publica pines de cocina y Navidad tras Calidad"
       },
       {
-       "hora": "17:57",
-       "texto": "Revisa prioridades"
+       "hora": "21:29",
+       "texto": "Entrega recomendaciones de juegos familiares"
+      },
+      {
+       "hora": "21:24",
+       "texto": "Amplía la agenda con dos clubes"
       }
      ]
     },
@@ -61,11 +65,11 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:24:00+01:00",
+     "actualizado": "2026-12-04T21:40:00+01:00",
      "acciones": [
       {
-       "hora": "21:24",
-       "texto": "Elabora el ranking de la ronda 3"
+       "hora": "21:40",
+       "texto": "Avanza el ranking de la ronda 3"
       }
      ]
     },
@@ -95,17 +99,21 @@
      "id": "oficina",
      "nombre": "Oficina",
      "estado": "trabajando",
-     "tarea": "Mejora esta página",
-     "corta": "Mejora esta página",
+     "tarea": "Actualiza esta página",
+     "corta": "Actualiza esta página",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00",
+     "actualizado": "2026-12-04T22:24:00+01:00",
      "acciones": [
       {
+       "hora": "22:24",
+       "texto": "Refresca todas las fichas"
+      },
+      {
        "hora": "20:33",
-       "texto": "Mejora el diseño de la página"
+       "texto": "Mejora diseño y rapidez"
       }
      ]
     }
@@ -342,14 +350,18 @@
      "id": "amazon",
      "nombre": "Amazon",
      "estado": "trabajando",
-     "tarea": "Vigila oportunidades de forma periódica",
+     "tarea": "Vigila oportunidades periódicamente",
      "corta": "Vigilancia periódica",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T22:17:00+01:00",
      "acciones": [
+      {
+       "hora": "22:17",
+       "texto": "Hace una ronda de vigilancia"
+      },
       {
        "hora": "20:27",
        "texto": "Vigila periódicamente"
@@ -378,17 +390,17 @@
      "id": "osint",
      "nombre": "OSINT",
      "estado": "espera",
-     "tarea": "Prepara un parte diario",
+     "tarea": "Prepara el parte diario",
      "corta": "Parte diario",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T21:47:00+01:00",
      "acciones": [
       {
-       "hora": "09:00",
-       "texto": "Prepara el parte"
+       "hora": "21:47",
+       "texto": "Trabaja en el parte diario"
       }
      ]
     },
