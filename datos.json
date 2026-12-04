@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T22:24:00+01:00",
+ "actualizado": "2026-12-04T22:34:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -77,21 +77,21 @@
      "id": "panel-notion",
      "nombre": "Panel Notion",
      "estado": "trabajando",
-     "tarea": "Panel privado y regla de diseño",
-     "corta": "Panel privado, diseño",
+     "tarea": "Actualiza el panel privado",
+     "corta": "Panel privado al día",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:24:00+01:00",
+     "actualizado": "2026-12-04T22:23:00+01:00",
      "acciones": [
       {
-       "hora": "21:20",
-       "texto": "Deja todo el panel en privado"
+       "hora": "22:23",
+       "texto": "Añade las novedades del día al panel"
       },
       {
-       "hora": "21:20",
-       "texto": "Añade una regla de diseño"
+       "hora": "22:23",
+       "texto": "Mantiene todo privado salvo una plantilla"
       }
      ]
     },
@@ -99,21 +99,21 @@
      "id": "oficina",
      "nombre": "Oficina",
      "estado": "trabajando",
-     "tarea": "Actualiza esta página",
-     "corta": "Actualiza esta página",
+     "tarea": "Publica rediseño de la página",
+     "corta": "Publica rediseño",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:24:00+01:00",
+     "actualizado": "2026-12-04T22:30:00+01:00",
      "acciones": [
+      {
+       "hora": "22:30",
+       "texto": "Publica el rediseño móvil"
+      },
       {
        "hora": "22:24",
        "texto": "Refresca todas las fichas"
-      },
-      {
-       "hora": "20:33",
-       "texto": "Mejora diseño y rapidez"
       }
      ]
     }
@@ -266,21 +266,21 @@
      "id": "calidad",
      "nombre": "Calidad",
      "estado": "trabajando",
-     "tarea": "Revisa pines y fichas",
-     "corta": "Revisa pines y fichas",
+     "tarea": "Revisa diseño de la oficina",
+     "corta": "Revisa diseño oficina",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:03:00+01:00",
+     "actualizado": "2026-12-04T22:28:00+01:00",
      "acciones": [
+      {
+       "hora": "22:28",
+       "texto": "Da PASS al diseño móvil con arreglos"
+      },
       {
        "hora": "21:59",
        "texto": "Da PASS a dos pines corregidos"
-      },
-      {
-       "hora": "21:53",
-       "texto": "Revisa una ficha antes de publicar"
       }
      ]
     }
