@@ -3,87 +3,89 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Aulabrava · Oficina</title>
 <style>
-:root{--bg:#120c24;--neon:#ff4fd8;--cy:#35e0ff;--ok:#43e08a;--rev:#ffd23f;--blk:#ff5a5a;--esp:#9a96b8;--tx:#f3eeff;--mut:#a99fd0}
+:root{--bg:#120c24;--neon:#ff4fd8;--cy:#35e0ff;--ok:#43e08a;--rev:#ffd23f;--blk:#ff5a5a;--esp:#9a96b8;--tx:#f3eeff;--mut:#b3a9da}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.35 "Courier New",ui-monospace,monospace}
-header{padding:12px 12px 4px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.35 "Courier New",ui-monospace,monospace;max-width:1300px;margin:auto}
+header{padding:12px 10px 4px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;justify-content:space-between}
 h1{margin:0;font-size:19px;letter-spacing:.08em;color:var(--cy);text-shadow:0 0 8px var(--cy),2px 2px 0 var(--neon)}
 .clock{font-size:20px;font-weight:700;color:var(--rev);background:#000;border:2px solid var(--rev);padding:1px 9px}
-.bar2{padding:0 12px 8px;display:flex;flex-wrap:wrap;gap:6px;align-items:center;color:var(--mut);font-size:12.5px}
-.chip{border:2px solid var(--mut);padding:0 7px;color:var(--tx)}
-.chip.t{border-color:var(--ok)}.chip.r{border-color:var(--rev)}.chip.b{border-color:var(--blk)}.chip.e{border-color:var(--esp)}
-#fresh.old{color:var(--blk);font-weight:700}
-button{font:inherit;background:var(--neon);color:#000;border:2px solid #000;box-shadow:2px 2px 0 #000;padding:2px 9px;cursor:pointer;font-weight:700}
-.zoom{display:flex;gap:6px;margin-left:auto}
-#wrap{overflow:auto;margin:0 8px;border:3px solid #5b3fa8;background:#0b0618;touch-action:pan-x pan-y pinch-zoom;-webkit-overflow-scrolling:touch}
-#plane{position:relative}
-canvas{display:block;image-rendering:pixelated;cursor:pointer}
-.lb{position:absolute;pointer-events:none;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:700;text-align:center;line-height:1.2}
-.room{color:var(--neon);text-transform:uppercase;letter-spacing:.06em;text-align:left;text-shadow:1px 1px 0 #000}
-.tm{text-shadow:1px 1px 0 #000}
-footer{padding:8px 12px 150px;color:var(--mut);font-size:12px;max-width:900px}
-#sheet{position:fixed;left:0;right:0;bottom:0;background:#1a1030;border-top:4px solid var(--neon);padding:10px 12px 14px;transform:translateY(110%);transition:transform .2s;max-height:70vh;overflow:auto;z-index:5;box-shadow:0 -6px 20px #000a}
+#fresh{padding:0 10px;color:#d7cffa;font-size:14px}#fresh.old{color:var(--blk);font-weight:700}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;padding:6px 8px}
+.kpi{background:#1d1338;border:2px solid #5b3fa8;padding:6px 4px;text-align:center}
+.kpi b{display:block;font-size:30px;color:var(--cy);line-height:1.1}.kpi span{display:block;font-size:14px;color:#fff;font-weight:700;text-transform:uppercase}.kpi small{display:block;font-size:13px;color:var(--mut);line-height:1.2;margin-top:2px}
+.kpi.nd b{color:var(--esp)}
+.leg{display:flex;flex-wrap:wrap;gap:4px 12px;padding:2px 10px 8px;font-size:13.5px;color:#d7cffa}
+.leg i{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:-1px}
+.floor{display:grid;grid-template-columns:1fr;gap:12px;padding:4px 8px 120px}
+@media(min-width:640px){.floor{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(4,1fr)}}@media(min-width:1000px){.floor{grid-template-columns:repeat(3,1fr)}h1{font-size:24px}}
+.rc{background:#1a1030;border:3px solid #5b3fa8;border-top:0;cursor:pointer;display:flex;flex-direction:column;min-width:0}
+.rc.t{border-color:#2f8f5a}.rc.r{border-color:#a8861a}.rc.b{border-color:#b33a3a}
+.rh{display:flex;align-items:center;gap:5px;padding:6px 6px;background:#2a1b4d;font-weight:700;font-size:16px;text-transform:uppercase;letter-spacing:.03em;color:#fff;border-bottom:3px solid #000}
+.rh .ico{width:24px;height:24px;image-rendering:pixelated;flex:none}#sheet h3 .ico{width:22px;height:22px;vertical-align:-3px}.rh b{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pill{flex:none;border:2px solid #000;color:#000;font-size:12px;padding:0 6px;line-height:1.4}
+.rd{padding:5px 8px 0;font-size:13.5px;color:#d7cffa;line-height:1.25}
+.rt{padding:3px 8px 8px;font-size:14px;font-weight:700;line-height:1.25;min-height:2.6em}
+.t .rt{color:var(--ok)}.r .rt{color:var(--rev)}.b .rt{color:var(--blk)}.e .rt{color:var(--esp)}
+.cvw{position:relative;margin:0 4px 4px}
+canvas{display:block;width:100%;height:auto;image-rendering:pixelated}
+.lb{position:absolute;overflow:hidden;text-align:center;font-size:13px;line-height:1.15;pointer-events:none;text-shadow:1px 1px 0 #000}.lb b{display:block;color:#fff;font-size:14px}.lb em{display:block;font-style:normal;font-weight:700;font-size:13px}.lb span{display:block;color:#e5dfff}
+
+footer{padding:6px 10px 20px;color:#d7cffa;font-size:13.5px;line-height:1.4}
+#sheet{position:fixed;left:0;right:0;bottom:0;background:#1a1030;border-top:4px solid var(--neon);padding:10px 12px 18px;transform:translateY(110%);transition:transform .2s;max-height:88vh;overflow:auto;z-index:5;box-shadow:0 -6px 20px #000a}
 #sheet.open{transform:none}
-#sheet h3{margin:0 0 4px;color:var(--cy);font-size:17px}
-.st{display:inline-block;padding:0 6px;border:2px solid;font-size:11px;margin-left:6px;vertical-align:middle}
-.pb{display:flex;gap:2px;margin:6px 0;max-width:420px}.pb i{flex:1;height:9px;background:#000;border:1px solid #5b3fa8}.pb i.on{background:var(--ok)}
-.rev .pb i.on{background:var(--rev)}.blk .pb i.on{background:var(--blk)}
-.row2{margin:3px 0}.k{color:var(--mut)}
-textarea{width:100%;max-width:520px;display:block;background:#000;color:var(--tx);border:2px solid var(--cy);font:inherit;padding:5px;min-height:54px;margin:6px 0}
-a{color:var(--cy)}
-#x{position:absolute;right:10px;top:8px}
+#sheet h3{margin:0 0 6px;color:var(--cy);font-size:18px;padding-right:46px}
+#sheet canvas{max-width:460px;margin:4px 0 8px}
+.tm{border:2px solid #3c2d6e;padding:8px;margin:8px 0;background:#150d28}.tm.hot{border-color:var(--neon)}
+.tm h4{margin:0 0 3px;font-size:15px;color:#fff}
+.st{display:inline-block;padding:0 6px;border:2px solid;font-size:13px;margin-left:6px;vertical-align:middle}
+.pb{display:flex;gap:2px;margin:6px 0;max-width:380px}.pb i{flex:1;height:9px;background:#000;border:1px solid #5b3fa8}.pb i.on{background:var(--ok)}
+.pb.r i.on{background:var(--rev)}.pb.b i.on{background:var(--blk)}
+.k{color:#cfc6f5}.row2{margin:3px 0;font-size:14px}
+textarea{width:100%;max-width:520px;display:none;background:#000;color:var(--tx);border:2px solid var(--cy);font:inherit;padding:5px;min-height:54px;margin:6px 0}
+textarea.o{display:block}
+button{font:inherit;background:var(--neon);color:#000;border:2px solid #000;box-shadow:2px 2px 0 #000;padding:3px 9px;cursor:pointer;font-weight:700;margin-top:4px}
+a{color:var(--cy)}#x{position:absolute;right:10px;top:8px;margin:0}
 </style></head><body>
 <header><h1>▮ AULABRAVA · OFICINA</h1><div class="clock" id="clock">--:--:--</div></header>
-<div class="bar2"><span id="fresh">Cargando…</span><span id="stats"></span>
-<span class="zoom"><button onclick="zoom(-1)" aria-label="Alejar">−</button><button onclick="zoom(0)">Ajustar</button><button onclick="zoom(1)" aria-label="Acercar">+</button></span></div>
-<div id="wrap"><div id="plane"><canvas id="cv"></canvas><div id="labels"></div></div></div>
-<footer>Pulsa un personaje para ver su ficha y preguntarle. Honestidad: esto NO es telemetría en directo. La página relee <b>datos.json</b> cada 45 s y se mueve sola si cambia, pero ese archivo lo actualiza Carmen desde los informes de los equipos y se publica con un commit (cada 10-15 min como mucho). Lo que ves es el último dato publicado. Progresos y fines previstos son estimaciones de cada equipo. "Preguntar" no envía nada: abre WhatsApp con el mensaje escrito y lo envías tú.</footer>
-<div id="sheet" role="dialog" aria-live="polite"></div>
+<div id="fresh">Cargando…</div>
+<div class="kpis" id="kpis"></div>
+<div class="leg"><span><i style="background:#43e08a"></i>Trabajando</span><span><i style="background:#ffd23f"></i>En revisión</span><span><i style="background:#ff5a5a"></i>Bloqueado</span><span><i style="background:#9a96b8"></i>En espera</span></div>
+<main class="floor" id="floor"></main>
+<footer>Toca una sala para ampliarla y ver el detalle de cada equipo y preguntarle. Cada puesto muestra la hora de su último dato. Honestidad: esto NO es telemetría en directo. La página relee <b>datos.json</b> cada 45 s, pero ese archivo lo actualiza Carmen desde los informes de los equipos y se publica con un commit (cada 10-15 min como mucho). Lo que ves es el último dato publicado; progresos y fines previstos son estimaciones. "Preguntar" no envía nada: abre WhatsApp con el mensaje escrito y lo envías tú.</footer>
+<div id="sheet" role="dialog"></div>
 <script>
-const L={trabajando:"TRABAJANDO",revision:"REVISIÓN",bloqueado:"BLOQUEADO",espera:"EN ESPERA"},K={trabajando:"t",revision:"r",bloqueado:"b",espera:"e"};
-const SC={trabajando:"#43e08a",revision:"#ffd23f",bloqueado:"#ff5a5a",espera:"#9a96b8"};
+const L={trabajando:"Trabajando",revision:"En revisión",bloqueado:"Bloqueado",espera:"En espera"},K={trabajando:"t",revision:"r",bloqueado:"b",espera:"e"};
+const SC={trabajando:"#43e08a",revision:"#ffd23f",bloqueado:"#ff5a5a",espera:"#9a96b8"},ORD={bloqueado:0,revision:1,trabajando:2,espera:3};
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt=s=>{const d=new Date(s);return isNaN(d)?esc(s):d.toLocaleString("es-ES",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})};
 const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h};
 const SK=["#f1c27d","#e0ac69","#c68642","#8d5524","#ffdbac"],HR=["#2b1b0e","#6b3f1d","#d9a441","#c0392b","#1b1b1b","#7d3cff"],SH=["#ff4fd8","#35e0ff","#43e08a","#ffd23f","#ff7a3d","#6f8bff"];
 const CARP=["#2a2250","#1f3a45","#3a2548","#2f3a28","#41292f","#243252"],CARP2=["#2f2758","#234350","#42294f","#364330","#4a2d35","#293a5f"];
-const CW=52,CH=46,RW=CW*2+8,PAD=14;
-const cv=document.getElementById("cv"),ctx=cv.getContext("2d"),bg=document.createElement("canvas"),bx=bg.getContext("2d");
-let D=null,LY=null,Z=2,sel=null,zAuto=true,still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const IC={direccion:["........","#..##..#","##.##.##","########","########","########","########","........"],producto:["..####..",".#....#.","########","########","#######.","########","########","........"].map((r,i)=>i==4?"###..###":r),fabrica:["..#.....","..#.#...","..#.##..","########","########","#.#.#.#.","########","########"],calidad:["......#.",".....##.","#...##..","##.##...",".###....","..#.....","........","........"],marketing:["....##..","...###.#","######.#","######.#","#####..#","..##....","..##....","........"],datos:["........",".....#..",".....#..","..#..#..","..#.##..","#.#.##..","########","........"]};
+const icoHtml=id=>`<canvas class="ico" data-k="${esc(id)}" width="8" height="8"></canvas>`;
+function paintIcons(root){root.querySelectorAll("canvas.ico").forEach(c=>{const g=c.getContext("2d"),b=IC[c.dataset.k]||IC.datos;g.clearRect(0,0,8,8);g.fillStyle="#35e0ff";b.forEach((r,y)=>[...r].forEach((ch,x)=>{if(ch==="#")g.fillRect(x,y,1,1)}))})}
+const STALE=60;const age=e=>(Date.now()-new Date(e.actualizado))/60000;
+const stale=e=>age(e)>STALE;
+const lblState=e=>stale(e)?"SIN ACTUALIZAR":L[e.estado].toUpperCase();
+const lblColor=e=>stale(e)?"#9a96b8":SC[e.estado];
+const CW=52,CH=68,RW=112,TOP=9;
+let D=null,ctx,sel=null,selRoom=null,rooms=[],sheetCv=null,still=matchMedia("(prefers-reduced-motion:reduce)").matches,bgc={};
 const fr=(c,x,y,w,h,g=ctx)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
-function layout(){
- const cols=document.getElementById("wrap").clientWidth>=820?3:2,deps=D.departamentos,rows=Math.ceil(deps.length/cols),rowH=Array(rows).fill(0),rooms=[];
- deps.forEach((dp,i)=>{const n=Math.ceil(dp.equipos.length/2),h=16+n*CH+6,r=Math.floor(i/cols);rowH[r]=Math.max(rowH[r],h);rooms.push({dp,col:i%cols,row:r,h,i})});
- const W=PAD+cols*(RW+PAD),H=PAD+rowH.reduce((a,b)=>a+b,0)+rows*PAD,desks=[];
- rooms.forEach(rm=>{rm.x=PAD+rm.col*(RW+PAD);rm.y=PAD+rowH.slice(0,rm.row).reduce((a,b)=>a+b,0)+rm.row*PAD;rm.h=rowH[rm.row];
-  rm.dp.equipos.forEach((e,j)=>desks.push({e,rm,cx:rm.x+4+(j%2)*CW,cy:rm.y+16+Math.floor(j/2)*CH}))});
- LY={cols,rows,rowH,rooms,W,H,desks};cv.width=bg.width=W;cv.height=bg.height=H;drawBg();labels()}
-function drawBg(){const {W,H,rooms,cols,rows,rowH}=LY,g=bx;
- fr("#352a58",0,0,W,H,g);for(let y=0;y<H;y+=8)for(let x=0;x<W;x+=8)if(((x+y)/8)%2)fr("#3b305f",x,y,8,8,g);
- rooms.forEach(rm=>{const {x,y,h}=rm,w=RW,c=rm.i%6;
-  fr("#0a0616",x-4,y-4,w+8,h+8,g);fr("#6a4cc0",x-3,y-3,w+6,h+6,g);fr("#8f6cff",x-3,y-3,w+6,1,g);
-  fr(CARP[c],x,y,w,h,g);for(let yy=0;yy<h;yy+=6)for(let xx=0;xx<w;xx+=6)if(((xx+yy)/6)%2)fr(CARP2[c],x+xx,y+yy,6,6,g);
-  fr("#241640",x,y,w,14,g);fr("#000",x,y+14,w,1,g);
-  // puerta abajo
-  fr("#352a58",x+w/2-9,y+h-1,18,4,g);fr("#8f6cff",x+w/2-9,y+h+3,18,1,g);fr("#c9a46a",x+w/2-8,y+h-1,16,1,g);
-  plant(g,x+2,y+h-9);plant(g,x+w-9,y+h-9)});
- for(let c=0;c<=cols;c++)for(let r=0;r<=rows;r++){if((c+r)%2===0){const px=PAD/2+ c*(RW+PAD)-3.5,py=PAD/2+(r?rowH.slice(0,r).reduce((a,b)=>a+b,0)+r*PAD:0)-3.5;if(px>=0&&py>=0&&px<W-7&&py<H-7)plant(g,Math.round(px),Math.round(py))}}
- // dispensador de café en el pasillo
- fr("#222",2,H-12,9,10,g);fr("#c0392b",3,H-11,7,3,g);fr("#9fe9ff",4,H-7,5,4,g)}
 function plant(g,x,y){fr("#8a4b22",x+2,y+5,3,3,g);fr("#2e9b4d",x+1,y+2,5,3,g);fr("#43e08a",x+2,y,3,3,g);fr("#2e9b4d",x,y+3,2,2,g);fr("#2e9b4d",x+5,y+3,2,2,g)}
 function Zg(x,y){fr("#cfc9ff",x,y,3,1);fr("#cfc9ff",x+1,y+1,1,1);fr("#cfc9ff",x,y+2,3,1)}
-function desk(d,t){const {e,cx,cy}=d,st=e.estado,f=Math.floor(t/180),h=hash(e.id),sk=SK[h%5],hr=HR[(h>>3)%6],sh=SH[(h>>6)%6];
+function roomH(n){return TOP+Math.ceil(n/2)*CH+2}
+function bgFor(i,n){const k=i+"-"+n;if(bgc[k])return bgc[k];const c=document.createElement("canvas"),h=roomH(n);c.width=RW;c.height=h;const g=c.getContext("2d");
+ fr(CARP[i%6],0,0,RW,h,g);for(let y=0;y<h;y+=6)for(let x=0;x<RW;x+=6)if(((x+y)/6)%2)fr(CARP2[i%6],x,y,6,6,g);
+ plant(g,1,0);plant(g,RW-8,0);fr("#c9a46a",RW/2-8,h-2,16,2,g);return bgc[k]=c}
+function desk(d,t,cx,cy){const e=d,st=e.estado,f=Math.floor(t/180),h=hash(e.id),sk=SK[h%5],hr=HR[(h>>3)%6],sh=SH[(h>>6)%6];
  fr("#7a4b1e",cx+4,cy+3,44,15);fr("#b5793c",cx+4,cy+3,44,13);fr("#d09257",cx+4,cy+3,44,1);
- // monitor
  const scr=SC[st];fr("#0e0e16",cx+30,cy+4,13,9);fr(st==="espera"?"#2a2745":scr,cx+31,cy+5,11,6);
  if(st==="trabajando")for(let k=0;k<3;k++)fr("#0a3d22",cx+32,cy+6+k*2,3+((f+k*2)%5),1);
  if(st==="revision"){fr("#7a5d00",cx+32,cy+6,8,1);fr("#7a5d00",cx+32,cy+8,5,1);fr("#7a5d00",cx+32,cy+10,7,1)}
  if(st==="bloqueado"){fr("#fff",cx+36,cy+6,1,3);fr("#fff",cx+36,cy+10,1,1)}
  if(st==="espera"&&f%8<2)fr("#6b66a0",cx+40,cy+10,1,1);
- fr("#999",cx+35,cy+13,3,1);
- fr("#d8d4ee",cx+10,cy+13,12,3);fr("#fff",cx+7,cy+7,3,3);fr("#c0392b",cx+7,cy+7,3,1);
+ fr("#999",cx+35,cy+13,3,1);fr("#d8d4ee",cx+10,cy+13,12,3);fr("#fff",cx+7,cy+7,3,3);fr("#c0392b",cx+7,cy+7,3,1);
  if(st==="revision"){fr("#fff",cx+22,cy+5,7,9);fr("#aaa",cx+23,cy+7,5,1);fr("#aaa",cx+23,cy+9,4,1);fr("#aaa",cx+23,cy+11,5,1)}
- // silla
  fr("#26233f",cx+12,cy+21,14,10);
  if(st==="bloqueado"){const px=cx+22+Math.round(Math.sin(t/320)*9),w=f%2;
   fr(hr,px+2,cy+21,7,7);fr(sk,px+1,cy+24,1,2);fr(sk,px+9,cy+24,1,2);fr(sh,px,cy+27,11,5);fr("#222",px+1,cy+32+w,3,2);fr("#222",px+7,cy+32+(1-w),3,2);
@@ -94,43 +96,49 @@ function desk(d,t){const {e,cx,cy}=d,st=e.estado,f=Math.floor(t/180),h=hash(e.id
   if(st==="trabajando"){const a=f%2;fr(sh,cx+13,cy+17+a,3,7);fr(sk,cx+13,cy+15+a,3,2);fr(sh,cx+22,cy+18-a,3,6);fr(sk,cx+22,cy+16-a,3,2)}
   else{fr(sh,cx+13,cy+17,3,7);fr(sk,cx+13,cy+15,3,2);const lx=cx+24+Math.round(Math.sin(t/400)*3);fr(sh,cx+22,cy+17,3,7);fr(sk,cx+22,cy+15,3,2);
    fr("#ccc",lx,cy+7,6,6);fr("#9fe9ff",lx+1,cy+8,4,4);fr("#ccc",lx+2,cy+13,2,3)}}
- // barra progreso
- const p=e.progreso;fr("#000",cx+4,cy+41,44,4);fr("#2c2350",cx+5,cy+42,42,2);if(p!=null)fr(SC[st],cx+5,cy+42,Math.round(42*Math.max(0,Math.min(100,p))/100),2);
- if(sel===e.id&&f%4<3){ctx.strokeStyle="#ff4fd8";ctx.lineWidth=1;ctx.strokeRect(cx+1.5,cy+1.5,CW-1,CH-1)}}
-function frame(t){if(LY){ctx.drawImage(bg,0,0);LY.desks.forEach(d=>desk(d,still?0:t))}if(!document.hidden)setTimeout(()=>requestAnimationFrame(frame),still?500:110);else document.addEventListener("visibilitychange",()=>requestAnimationFrame(frame),{once:true})}
-function labels(){const el=document.getElementById("labels"),z=Z,fs=Math.max(7.5,Math.min(14,4.6*z));let h="";
- LY.rooms.forEach(rm=>{h+=`<div class="lb room" style="left:${(rm.x+3)*z}px;top:${(rm.y+2)*z}px;width:${(RW-6)*z}px;height:${11*z}px;font-size:${Math.max(9,Math.min(15,5*z))}px">${esc(rm.dp.nombre)}</div>`});
- LY.desks.forEach(d=>{h+=`<div class="lb tm" style="left:${(d.cx+1)*z}px;top:${(d.cy+32)*z}px;width:${(CW-2)*z}px;height:${9*z}px;font-size:${fs}px;color:${SC[d.e.estado]}">${esc(d.e.nombre)}</div>`});
- el.innerHTML=h;cv.style.width=LY.W*z+"px";cv.style.height=LY.H*z+"px";document.getElementById("plane").style.width=LY.W*z+"px"}
-function fit(){const w=document.getElementById("wrap").clientWidth-2;return D?Math.min(4.5,w/(LY?LY.W:266)):2}
-function autoZ(){const w=document.getElementById("wrap").clientWidth;Z=Math.min(4.5,w/LY.W)}
-function zoom(dir){if(!LY)return;if(dir===0){zAuto=true;autoZ()}else{zAuto=false;Z=Math.max(1,Math.min(5,Z*(dir>0?1.25:0.8)))}labels()}
-function relayout(){if(!D)return;layout();if(zAuto)autoZ();labels()}
-cv.addEventListener("click",ev=>{if(!LY)return;const r=cv.getBoundingClientRect(),x=(ev.clientX-r.left)/Z,y=(ev.clientY-r.top)/Z;
- const d=LY.desks.find(d=>x>=d.cx&&x<d.cx+CW&&y>=d.cy&&y<d.cy+CH);if(d){sel=d.e.id;openSheet()}else closeSheet()});
-function closeSheet(){sel=null;document.getElementById("sheet").classList.remove("open")}
-function openSheet(){const d=D.departamentos.flatMap(x=>x.equipos.map(e=>({e,dp:x}))).find(o=>o.e.id===sel),sh=document.getElementById("sheet");if(!d)return;
- const e=d.e,p=e.progreso,on=p==null?0:Math.round(p/10),old=(document.querySelector("#sheet textarea")||{}).value||"",focus=document.activeElement&&document.activeElement.tagName==="TEXTAREA";if(focus&&sh.dataset.id===sel){return}
- sh.dataset.id=sel;
- sh.innerHTML=`<button id="x" onclick="closeSheet()">✕</button><h3>${esc(e.icono||"")} ${esc(e.nombre)}<span class="st" style="color:${SC[e.estado]}">${L[e.estado]||esc(e.estado)}</span></h3>
- <div class="row2"><span class="k">Sala:</span> ${esc(d.dp.nombre)}</div><div class="row2"><span class="k">Tarea:</span> ${esc(e.tarea||"—")}</div>
- ${p!=null?`<div class="pb ${K[e.estado]==="r"?"rev":K[e.estado]==="b"?"blk":""}" title="${p}%">${Array.from({length:10},(_,i)=>`<i class="${i<on?"on":""}"></i>`).join("")}</div><div class="row2"><span class="k">Progreso (estimado):</span> ${p}%</div>`:""}
- ${e.fin_previsto?`<div class="row2"><span class="k">Fin previsto:</span> ${fmt(e.fin_previsto)}</div>`:""}
- ${e.ultimo_resultado?`<div class="row2"><span class="k">Último resultado:</span> ${esc(e.ultimo_resultado)}</div>`:""}
- <div class="row2"><span class="k">Actualizado:</span> ${fmt(e.actualizado)}</div>
- ${/^https:\/\//.test(e.informe_url||"")?`<div class="row2"><a href="${esc(e.informe_url)}" target="_blank" rel="noopener">📄 Último informe</a></div>`:""}
- <textarea placeholder="Tu pregunta a ${esc(e.nombre)}…">${esc(old)}</textarea><button onclick="ask()">✉ Preguntar (abre WhatsApp)</button>`;
- sh.classList.add("open")}
-function ask(){const e=D.departamentos.flatMap(x=>x.equipos).find(x=>x.id===sel),t=document.querySelector("#sheet textarea").value.trim();if(!e||!t)return;
+ const p=e.progreso;fr("#000",cx+4,cy+36,44,4);fr("#2c2350",cx+5,cy+37,42,2);if(p!=null)fr(SC[st],cx+5,cy+37,Math.round(42*Math.max(0,Math.min(100,p))/100),2);
+ if(sel===e.id&&f%4<3){ctx.strokeStyle="#ff4fd8";ctx.lineWidth=1;ctx.strokeRect(cx+1.5,cy+1.5,CW-1,40)}}
+function drawRoom(r,t){const c=r.cv;ctx=c.getContext("2d");ctx.drawImage(bgFor(r.i,r.dp.equipos.length),0,0);
+ r.dp.equipos.forEach((e,j)=>desk(e,t,4+(j%2)*CW,TOP+Math.floor(j/2)*CH))}
+function frame(t){if(!document.hidden){rooms.forEach(r=>drawRoom(r,still?0:t));if(sheetCv)drawRoom(sheetCv,still?0:t)}setTimeout(()=>requestAnimationFrame(frame),still?600:110)}
+function hm(s){const d=new Date(s);return isNaN(d)?"":d.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Madrid"})}
+function worst(dp){return dp.equipos.slice().sort((a,b)=>ORD[a.estado]-ORD[b.estado])[0]}
+function labelsHtml(dp){const H=roomH(dp.equipos.length);return dp.equipos.map((e,j)=>{const cx=4+(j%2)*CW,cy=TOP+Math.floor(j/2)*CH;
+ return `<div class="lb" style="left:${(cx+1)/RW*100}%;top:${(cy+41)/H*100}%;width:${(CW-2)/RW*100}%;height:${27/H*100}%"><b>${esc(e.nombre)}</b><em style="color:${lblColor(e)}">${lblState(e)} · ${hm(e.actualizado)}</em><span>${esc(e.corta||e.tarea)}</span></div>`}).join("")}
+function render(){
+ const all=D.departamentos.flatMap(x=>x.equipos),act=all.filter(e=>e.estado!=="espera").length,c=D.cifras||{};
+ const kp=(o,l,fu)=>{const v=o&&typeof o==="object"?o.valor:o,f=o&&typeof o==="object"?o.fuente:fu;return `<div class="kpi ${v==null?"nd":""}"><b>${v==null?"—":esc(v)}</b><span>${l}</span><small>${esc(f||"")}</small></div>`};
+ document.getElementById("kpis").innerHTML=kp(c.publicados,"Publicados")+kp(c.en_cola,"En cola")+kp(c.ventas,"Ventas")+kp(act,"Tareas activas","Equipos que no están en espera");
+ document.getElementById("floor").innerHTML=D.departamentos.map((dp,i)=>{const w=worst(dp),k=K[w.estado];
+  return `<section class="rc ${k}" data-i="${i}"><div class="rh">${icoHtml(dp.id)}<b>${esc(dp.nombre)}</b><span class="pill" style="background:${SC[w.estado]}">${L[w.estado].toUpperCase()}</span></div>
+  <div class="rd">${esc(dp.descripcion||"")}</div><div class="rt">${w.estado==="espera"?"Todo el equipo en espera":esc(w.nombre+": "+(w.corta||w.tarea))}</div>
+  <div class="cvw"><canvas width="${RW}" height="${roomH(dp.equipos.length)}"></canvas>${labelsHtml(dp)}</div></section>`}).join("");
+ paintIcons(document.getElementById("floor"));rooms=[...document.querySelectorAll("#floor .rc")].map(el=>({el,cv:el.querySelector(".cvw canvas"),dp:D.departamentos[+el.dataset.i],i:+el.dataset.i}));
+ rooms.forEach(r=>{r.el.addEventListener("click",ev=>{let team=null;if(ev.target.tagName==="CANVAS"){const b=r.cv.getBoundingClientRect(),x=(ev.clientX-b.left)/b.width*RW,y=(ev.clientY-b.top)/b.height*roomH(r.dp.equipos.length);
+   const j=Math.floor((y-TOP)/CH)*2+Math.floor((x-4)/CW);if(j>=0&&j<r.dp.equipos.length)team=r.dp.equipos[j].id}openSheet(r.i,team)})})}
+function openSheet(i,team){selRoom=i;sel=team;const dp=D.departamentos[i],sh=document.getElementById("sheet");
+ const keep=[...sh.querySelectorAll("textarea")].some(t=>t.value||t===document.activeElement);if(keep&&sh.dataset.room==i&&sh.classList.contains("open")){return}
+ sh.dataset.room=i;
+ sh.innerHTML=`<button id="x" onclick="closeSheet()">✕</button><h3>${icoHtml(dp.id)} ${esc(dp.nombre)}</h3><div class="k">${esc(dp.descripcion||"")}</div>
+ <div class="cvw" style="max-width:460px;margin:6px 0"><canvas width="${RW}" height="${roomH(dp.equipos.length)}"></canvas>${labelsHtml(dp)}</div>`+
+ dp.equipos.slice().sort((a,b)=>(a.id===team?-1:b.id===team?1:0)).map(e=>{const p=e.progreso,on=p==null?0:Math.round(p/10);
+  return `<div class="tm ${e.id===team?"hot":""}"><h4>${esc(e.nombre)}<span class="st" style="color:${lblColor(e)}">${stale(e)?"Sin actualizar":L[e.estado]}</span></h4>
+  <div class="row2"><span class="k">Tarea:</span> ${esc(e.tarea||"—")}</div>
+  ${p!=null?`<div class="pb ${K[e.estado]==="r"?"r":K[e.estado]==="b"?"b":""}">${Array.from({length:10},(_,q)=>`<i class="${q<on?"on":""}"></i>`).join("")}</div><div class="row2"><span class="k">Progreso (estimado):</span> ${p}%</div>`:""}
+  ${e.fin_previsto?`<div class="row2"><span class="k">Fin previsto:</span> ${fmt(e.fin_previsto)}</div>`:""}
+  ${e.ultimo_resultado?`<div class="row2"><span class="k">Último resultado:</span> ${esc(e.ultimo_resultado)}</div>`:""}
+  <div class="row2"><span class="k">Dato de las:</span> ${fmt(e.actualizado)}</div>
+  ${/^https:\/\//.test(e.informe_url||"")?`<div class="row2"><a href="${esc(e.informe_url)}" target="_blank" rel="noopener">📄 Último informe</a></div>`:""}
+  <button onclick="this.nextElementSibling.classList.toggle('o')">✉ Preguntar</button><textarea data-id="${esc(e.id)}" placeholder="Tu pregunta a ${esc(e.nombre)}…"></textarea><button style="display:none" onclick="ask('${esc(e.id)}',this)">Abrir en WhatsApp</button></div>`}).join("");
+ sh.querySelectorAll("textarea").forEach(t=>t.addEventListener("input",()=>{t.nextElementSibling.style.display=t.value.trim()?"inline-block":"none"}));
+ paintIcons(sh);sheetCv={cv:sh.querySelector("canvas:not(.ico)"),dp,i};sh.classList.add("open");sh.scrollTop=0}
+function closeSheet(){sel=null;sheetCv=null;const s=document.getElementById("sheet");s.classList.remove("open");s.dataset.room=""}
+function ask(id){const e=D.departamentos.flatMap(x=>x.equipos).find(x=>x.id===id),t=document.querySelector('#sheet textarea[data-id="'+id+'"]').value.trim();if(!e||!t)return;
  const n=(D.whatsapp||"").replace(/\D/g,"");window.open("https://wa.me/"+n+"?text="+encodeURIComponent("Pregunta a "+e.nombre+": "+t),"_blank")}
-function tick(){const n=new Date();document.getElementById("clock").textContent=n.toLocaleTimeString("es-ES",{timeZone:"Europe/Madrid"});
- const f=document.getElementById("fresh");if(!D)return;const m=Math.max(0,Math.round((n-new Date(D.actualizado))/60000));
+function tick(){document.getElementById("clock").textContent=new Date().toLocaleTimeString("es-ES",{timeZone:"Europe/Madrid"});
+ const f=document.getElementById("fresh");if(!D)return;const m=Math.max(0,Math.round((new Date()-new Date(D.actualizado))/60000));
  f.textContent="Datos publicados hace "+(m<60?m+" min":Math.floor(m/60)+" h "+m%60+" min")+(m>30?" · pueden estar desactualizados":"");f.className=m>30?"old":""}
-function load(){fetch("datos.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{const ch=!D||JSON.stringify(d)!==JSON.stringify(D),first=!D;D=d;
-  if(ch){const all=d.departamentos.flatMap(x=>x.equipos),c={};all.forEach(e=>c[e.estado]=(c[e.estado]||0)+1);
-   document.getElementById("stats").innerHTML=Object.keys(L).map(k=>`<span class="chip ${K[k]}">${L[k]}: ${c[k]||0}</span>`).join(" ");
-   if(first)relayout();else{const same=LY.desks.length===all.length;if(!same)relayout();else{LY.desks.forEach(x=>{x.e=all.find(e=>e.id===x.e.id)||x.e});labels()}}
-   if(sel)openSheet()}tick()}).catch(()=>{document.getElementById("fresh").textContent="Sin conexión con datos.json"})}
-addEventListener("resize",()=>{if(D){const c=document.getElementById("wrap").clientWidth>=820?3:2;if(c!==LY.cols)relayout();else if(zAuto){autoZ();labels()}}});
-load();setInterval(load,45000);setInterval(tick,1000);requestAnimationFrame(frame);
+function load(){fetch("datos.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{const ch=!D||JSON.stringify(d)!==JSON.stringify(D);D=d;
+  if(ch){const open=document.getElementById("sheet").classList.contains("open"),ri=selRoom,s=sel;render();if(open){document.getElementById("sheet").dataset.room="";openSheet(ri,s)}}tick()}).catch(()=>{document.getElementById("fresh").textContent="Sin conexión con datos.json"})}
+load();setInterval(load,45000);setInterval(tick,1000);setInterval(()=>{if(D)render()},60000);requestAnimationFrame(frame);
 </script></body></html>
