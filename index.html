@@ -57,7 +57,7 @@ a{color:var(--cy)}#x{position:absolute;right:10px;top:8px;margin:0}
 <div class="kpis" id="kpis"></div>
 <div class="leg"><span><i style="background:#43e08a"></i>Trabajando</span><span><i style="background:#ffd23f"></i>En revisión</span><span><i style="background:#ff5a5a"></i>Bloqueado</span><span><i style="background:#9a96b8"></i>En espera</span></div>
 <main class="floor" id="floor"></main>
-<footer>Toca una sala para ampliarla y ver el detalle de cada equipo y preguntarle. Cada puesto muestra la hora de su último dato. Honestidad: esto NO es telemetría en directo. La página relee <b>datos.json</b> cada 20 s, pero ese archivo lo actualiza Carmen desde los informes de los equipos y se publica con un commit (cada 10-15 min como mucho). Lo que ves es el último dato publicado; progresos y fines previstos son estimaciones. "Preguntar" no envía nada: abre WhatsApp con el mensaje escrito y lo envías tú.</footer>
+<footer>Toca una sala para ampliarla y ver el detalle de cada equipo y preguntarle. Cada puesto muestra la hora de su último dato. Honestidad: esto NO es telemetría en directo. La página relee <b>datos.json</b> cada 20 s, pero ese archivo lo actualiza Carmen desde los informes de los equipos y se publica con un commit (cada 10-15 min como mucho). Lo que ves es el último dato publicado; progresos y fines previstos son estimaciones. "Preguntar" no envía nada: solo prepara el texto para copiarlo o compartirlo con el selector de tu móvil; lo envías tú.</footer>
 <div id="sheet" role="dialog"></div>
 <script>
 const L={trabajando:"Trabajando",revision:"En revisión",bloqueado:"Bloqueado",espera:"En espera"},K={trabajando:"t",revision:"r",bloqueado:"b",espera:"e"};
@@ -153,12 +153,15 @@ function openSheet(i,team){selRoom=i;sel=team;const dp=D.departamentos[i],sh=doc
   ${e.ultimo_resultado?`<div class="row2"><span class="k">Último resultado:</span> ${esc(e.ultimo_resultado)}</div>`:""}
   <div class="row2"><span class="k">Últimas acciones:</span></div><ul class="ta">${(e.acciones||[]).slice(0,3).map(a=>`<li><time>${esc(a.hora)}</time> ${esc(a.texto)}</li>`).join("")||"<li>Sin acciones registradas</li>"}</ul><div class="row2"><span class="k">Dato de las:</span> ${fmt(e.actualizado)}</div>
   ${/^https:\/\//.test(e.informe_url||"")?`<div class="row2"><a href="${esc(e.informe_url)}" target="_blank" rel="noopener">📄 Último informe</a></div>`:""}
-  <button onclick="this.nextElementSibling.classList.toggle('o')">✉ Preguntar</button><textarea data-id="${esc(e.id)}" placeholder="Tu pregunta a ${esc(e.nombre)}…"></textarea><button style="display:none" onclick="ask('${esc(e.id)}',this)">Abrir en WhatsApp</button></div>`}).join("");
+  <button onclick="this.nextElementSibling.classList.toggle('o')">✉ Preguntar</button><textarea data-id="${esc(e.id)}" placeholder="Tu pregunta a ${esc(e.nombre)}…"></textarea><button style="display:none" onclick="ask('${esc(e.id)}',this)">Copiar o compartir</button></div>`}).join("");
  sh.querySelectorAll("textarea").forEach(t=>t.addEventListener("input",()=>{t.nextElementSibling.style.display=t.value.trim()?"inline-block":"none"}));
  paintIcons(sh);sheetCv={cv:sh.querySelector("canvas:not(.ico)"),dp,i};sh.classList.add("open");sh.scrollTop=0}
 function closeSheet(){sel=null;sheetCv=null;const s=document.getElementById("sheet");s.classList.remove("open");s.dataset.room=""}
 function ask(id){const e=D.departamentos.flatMap(x=>x.equipos).find(x=>x.id===id),t=document.querySelector('#sheet textarea[data-id="'+id+'"]').value.trim();if(!e||!t)return;
- const n=(D.whatsapp||"").replace(/\D/g,"");window.open("https://wa.me/"+n+"?text="+encodeURIComponent("Pregunta a "+e.nombre+": "+t),"_blank")}
+ const msg="Pregunta a "+e.nombre+": "+t;
+ if(navigator.share){navigator.share({text:msg}).catch(()=>{})}
+ else if(navigator.clipboard){navigator.clipboard.writeText(msg).then(()=>alert("Texto copiado. Pégalo donde quieras enviarlo.")).catch(()=>prompt("Copia este texto:",msg))}
+ else prompt("Copia este texto:",msg)}
 function tick(){document.getElementById("clock").textContent=new Date().toLocaleTimeString("es-ES",{timeZone:"Europe/Madrid"});
  const f=document.getElementById("fresh");if(!D)return;const m=Math.max(0,Math.round((new Date()-new Date(D.actualizado))/60000));
  f.textContent="Datos publicados hace "+(m<60?m+" min":Math.floor(m/60)+" h "+m%60+" min")+(m>30?" · pueden estar desactualizados":"");f.className=m>30?"old":""}
