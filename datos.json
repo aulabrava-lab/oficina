@@ -1,6 +1,6 @@
 {
  "version": 1,
- "actualizado": "2026-12-04T17:31:00+01:00",
+ "actualizado": "2026-12-04T18:01:00+01:00",
  "whatsapp": "+16507537943",
  "resumen": "Oficina de Aulabrava: equipos trabajando en paralelo.",
  "departamentos": [
@@ -15,13 +15,13 @@
      "nombre": "Manager",
      "icono": "🧭",
      "estado": "trabajando",
-     "tarea": "Coordina equipos y prioridades del día",
-     "corta": "Coordina equipos del día",
-     "fin_previsto": "",
+     "tarea": "Ejecuta la estrategia v2 y coordina los equipos",
+     "corta": "Ejecuta estrategia v2",
+     "fin_previsto": "2026-12-18T00:00:00+01:00",
      "progreso": null,
-     "ultimo_resultado": "",
+     "ultimo_resultado": "Estrategia v2 aprobada (17:57)",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T18:01:00+01:00"
     },
     {
      "id": "evaluador",
@@ -61,40 +61,40 @@
      "id": "negocio",
      "nombre": "Negocio",
      "icono": "💼",
-     "estado": "trabajando",
-     "tarea": "Publica la cola de Gumroad (cocina, mascotas, tracker)",
-     "corta": "Publica cola Gumroad",
-     "fin_previsto": "2026-12-04T18:47:00+01:00",
+     "estado": "revision",
+     "tarea": "Pack hostelería en revisión final; publicación prevista ~18:48",
+     "corta": "Pack hostelería en revisión",
+     "fin_previsto": "2026-12-04T18:48:00+01:00",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T18:01:00+01:00"
     },
     {
      "id": "contestalo",
      "nombre": "Contéstalo",
      "icono": "🤖",
      "estado": "espera",
-     "tarea": "Kit v4 aprobado; web y servicios publicados",
-     "corta": "Kit aprobado, web publicada",
+     "tarea": "v6 y página de servicios publicadas con aprobación de Calidad",
+     "corta": "v6 y servicios publicados",
      "fin_previsto": "",
      "progreso": null,
-     "ultimo_resultado": "Kit v4 aprobado por Calidad (16:18)",
+     "ultimo_resultado": "Contéstalo v6 y /servicios/ publicados (aprobados por Calidad)",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T18:01:00+01:00"
     },
     {
      "id": "plantillas-notion",
      "nombre": "Plantillas Notion",
      "icono": "🗂️",
-     "estado": "revision",
-     "tarea": "Plantilla 1 en reverificación, plantilla 2 en desarrollo",
-     "corta": "Reverifica plantilla 1",
-     "fin_previsto": "",
+     "estado": "trabajando",
+     "tarea": "Plantilla 1 aprobada; publicación prevista ~18:48",
+     "corta": "Publica plantilla 1",
+     "fin_previsto": "2026-12-04T18:48:00+01:00",
      "progreso": null,
-     "ultimo_resultado": "",
+     "ultimo_resultado": "Plantilla 1 aprobada por Calidad",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T18:01:00+01:00"
     }
    ]
   },
@@ -121,14 +121,14 @@
      "id": "radar",
      "nombre": "Radar",
      "icono": "📡",
-     "estado": "espera",
-     "tarea": "Entregó la investigación de pymes",
-     "corta": "Entregó investigación pymes",
+     "estado": "trabajando",
+     "tarea": "Valida la demanda de los experimentos E6 a E8",
+     "corta": "Valida demanda E6-E8",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "Informe de pymes (17:31)",
      "informe_url": "",
-     "actualizado": "2026-12-04T17:31:00+01:00"
+     "actualizado": "2026-12-04T18:01:00+01:00"
     }
    ]
   },
@@ -235,5 +235,9 @@
    "valor": null,
    "fuente": "Sin dato todavía"
   }
+ },
+ "estrategia": {
+  "titulo": "Estrategia v2 aprobada 17:57",
+  "texto": "Foco: kits por sector para pymes, imprimibles, visitas desde buscadores y Pinterest. 8 experimentos de 2 semanas, cierre el 18 dic."
  }
 }
