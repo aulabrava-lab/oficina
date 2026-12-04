@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T22:34:00+01:00",
+ "actualizado": "2026-12-04T22:49:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -128,21 +128,21 @@
      "id": "negocio",
      "nombre": "Negocio",
      "estado": "trabajando",
-     "tarea": "Publica productos nuevos",
-     "corta": "Publica productos",
+     "tarea": "Corrige un producto nuevo",
+     "corta": "Corrige producto nuevo",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:48:00+01:00",
+     "actualizado": "2026-12-04T22:47:00+01:00",
      "acciones": [
       {
-       "hora": "21:44",
-       "texto": "Publica y verifica otro kit"
+       "hora": "22:47",
+       "texto": "Aplica correcciones de Calidad a un producto"
       },
       {
-       "hora": "21:25",
-       "texto": "Publica y verifica un pack nuevo"
+       "hora": "22:45",
+       "texto": "Envía un borrador de producto a Calidad"
       }
      ]
     },
@@ -266,21 +266,21 @@
      "id": "calidad",
      "nombre": "Calidad",
      "estado": "trabajando",
-     "tarea": "Revisa diseño de la oficina",
-     "corta": "Revisa diseño oficina",
+     "tarea": "Revisa un borrador de producto",
+     "corta": "Revisa borrador producto",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:28:00+01:00",
+     "actualizado": "2026-12-04T22:47:00+01:00",
      "acciones": [
       {
-       "hora": "22:28",
-       "texto": "Da PASS al diseño móvil con arreglos"
+       "hora": "22:47",
+       "texto": "Pide corregir Excel y diseño de un borrador"
       },
       {
-       "hora": "21:59",
-       "texto": "Da PASS a dos pines corregidos"
+       "hora": "22:46",
+       "texto": "Revisa PDF, Excel y portada"
       }
      ]
     }
