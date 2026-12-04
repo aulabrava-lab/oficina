@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T23:19:00+01:00",
+ "actualizado": "2026-12-04T23:34:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -105,14 +105,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T23:18:00+01:00",
+     "actualizado": "2026-12-04T23:32:00+01:00",
      "acciones": [
       {
-       "hora": "23:18",
+       "hora": "23:32",
        "texto": "Actividad en Dirección"
       },
       {
-       "hora": "23:15",
+       "hora": "23:32",
        "texto": "Actividad en Dirección"
       }
      ]
@@ -272,14 +272,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:55:00+01:00",
+     "actualizado": "2026-12-04T23:32:00+01:00",
      "acciones": [
       {
-       "hora": "22:55",
+       "hora": "23:32",
        "texto": "Actividad en Calidad"
       },
       {
-       "hora": "22:53",
+       "hora": "22:55",
        "texto": "Actividad en Calidad"
       }
      ]
@@ -378,10 +378,10 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T23:32:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
+       "hora": "23:32",
        "texto": "Actividad en Datos"
       }
      ]
