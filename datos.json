@@ -1,7 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T20:36:00+01:00",
- "whatsapp": "+16507537943",
+ "actualizado": "2026-12-04T20:57:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -12,8 +11,8 @@
      "id": "carmen",
      "nombre": "Carmen",
      "estado": "trabajando",
-     "tarea": "Organiza y supervisa a todos los equipos",
-     "corta": "Organizadora de todos",
+     "tarea": "Organiza y supervisa a los equipos",
+     "corta": "Coordina equipos",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -22,11 +21,11 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Actualiza los estados de la oficina"
+       "texto": "Actualiza los estados"
       },
       {
        "hora": "17:57",
-       "texto": "Aprueba la estrategia v2"
+       "texto": "Revisa prioridades"
       }
      ]
     },
@@ -34,8 +33,8 @@
      "id": "manager",
      "nombre": "Manager",
      "estado": "trabajando",
-     "tarea": "Línea de ventaja real y competencia",
-     "corta": "Ventaja real y competencia",
+     "tarea": "Define la estrategia de la oficina",
+     "corta": "Define estrategia",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -44,7 +43,7 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Define la línea de ventaja real y competencia"
+       "texto": "Define la estrategia"
       }
      ]
     },
@@ -52,8 +51,8 @@
      "id": "evaluador",
      "nombre": "Evaluador",
      "estado": "trabajando",
-     "tarea": "Puntúa a los agentes con evidencia",
-     "corta": "Puntúa a los agentes",
+     "tarea": "Evalúa el trabajo de los equipos",
+     "corta": "Evalúa equipos",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -62,7 +61,7 @@
      "acciones": [
       {
        "hora": "16:10",
-       "texto": "Puntúa a los agentes con evidencia"
+       "texto": "Evalúa equipos"
       }
      ]
     },
@@ -70,8 +69,8 @@
      "id": "panel-notion",
      "nombre": "Panel Notion",
      "estado": "trabajando",
-     "tarea": "Pasa el panel de proyectos a privado",
-     "corta": "Panel a privado",
+     "tarea": "Mantiene el panel de proyectos",
+     "corta": "Mantiene el panel",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -80,11 +79,7 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Pasa el panel de proyectos a privado"
-      },
-      {
-       "hora": "16:10",
-       "texto": "Publica el panel de proyectos"
+       "texto": "Ajusta el panel de proyectos"
       }
      ]
     },
@@ -92,7 +87,7 @@
      "id": "oficina",
      "nombre": "Oficina",
      "estado": "trabajando",
-     "tarea": "Mejora esta página de la oficina",
+     "tarea": "Mejora esta página",
      "corta": "Mejora esta página",
      "fin_previsto": "",
      "progreso": null,
@@ -102,11 +97,7 @@
      "acciones": [
       {
        "hora": "20:33",
-       "texto": "Mejora diseño y rapidez de la oficina"
-      },
-      {
-       "hora": "18:01",
-       "texto": "Añade cuadro de estrategia"
+       "texto": "Mejora el diseño de la página"
       }
      ]
     }
@@ -121,9 +112,9 @@
      "id": "negocio",
      "nombre": "Negocio",
      "estado": "trabajando",
-     "tarea": "Publica la cola de productos a las 21:16 y mejora productos",
-     "corta": "Publica cola 21:16",
-     "fin_previsto": "2026-12-04T21:16:00+01:00",
+     "tarea": "Prepara publicaciones y mejora productos",
+     "corta": "Prepara publicaciones",
+     "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
@@ -131,15 +122,11 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Prepara la publicación de la cola a las 21:16"
+       "texto": "Prepara publicaciones"
       },
       {
        "hora": "18:01",
-       "texto": "Pack hostelería en revisión final"
-      },
-      {
-       "hora": "18:01",
-       "texto": "Plantilla Notion 1 aprobada"
+       "texto": "Revisa productos"
       }
      ]
     },
@@ -147,8 +134,8 @@
      "id": "contestalo",
      "nombre": "Contéstalo",
      "estado": "espera",
-     "tarea": "v6 y página de servicios publicadas con aprobación de Calidad",
-     "corta": "v6 y servicios publicados",
+     "tarea": "Mantiene su servicio al día",
+     "corta": "Servicio al día",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -157,11 +144,11 @@
      "acciones": [
       {
        "hora": "18:01",
-       "texto": "Publica Contéstalo v6 y servicios"
+       "texto": "Actualiza su servicio"
       },
       {
        "hora": "16:18",
-       "texto": "Calidad aprueba el kit"
+       "texto": "Pasa revisión de Calidad"
       }
      ]
     },
@@ -169,9 +156,9 @@
      "id": "plantillas-notion",
      "nombre": "Plantillas Notion",
      "estado": "trabajando",
-     "tarea": "Plantilla 1 aprobada; publicación prevista ~18:48",
-     "corta": "Publica plantilla 1",
-     "fin_previsto": "2026-12-04T18:48:00+01:00",
+     "tarea": "Prepara plantillas para publicar",
+     "corta": "Prepara plantillas",
+     "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
@@ -179,11 +166,11 @@
      "acciones": [
       {
        "hora": "18:01",
-       "texto": "Plantilla 1 aprobada por Calidad"
+       "texto": "Revisa una plantilla"
       },
       {
        "hora": "18:01",
-       "texto": "Prepara su publicación ~18:48"
+       "texto": "Prepara su publicación"
       }
      ]
     }
@@ -198,9 +185,9 @@
      "id": "imprimibles",
      "nombre": "Imprimibles",
      "estado": "trabajando",
-     "tarea": "Publica el Pack D",
-     "corta": "Publica el Pack D",
-     "fin_previsto": "2026-12-04T18:48:00+01:00",
+     "tarea": "Prepara packs para publicar",
+     "corta": "Prepara packs",
+     "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
@@ -208,7 +195,7 @@
      "acciones": [
       {
        "hora": "17:31",
-       "texto": "Prepara la publicación del Pack D"
+       "texto": "Prepara una publicación"
       }
      ]
     },
@@ -216,9 +203,9 @@
      "id": "radar",
      "nombre": "Radar",
      "estado": "trabajando",
-     "tarea": "Barrido continuo de oportunidades; próximo a las 21:52",
-     "corta": "Barrido, próximo 21:52",
-     "fin_previsto": "2026-12-04T21:52:00+01:00",
+     "tarea": "Busca nuevas oportunidades",
+     "corta": "Busca oportunidades",
+     "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
@@ -226,15 +213,15 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Barrido continuo; próximo a las 21:52"
+       "texto": "Barrido continuo"
       },
       {
        "hora": "18:01",
-       "texto": "Valida demanda de experimentos E6 a E8"
+       "texto": "Valida ideas"
       },
       {
        "hora": "17:31",
-       "texto": "Entrega la investigación de pymes"
+       "texto": "Entrega una investigación"
       }
      ]
     },
@@ -277,11 +264,11 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Revisa todo antes de publicar"
+       "texto": "Revisa antes de publicar"
       },
       {
        "hora": "18:01",
-       "texto": "Aprueba Contéstalo v6 y servicios"
+       "texto": "Aprueba entregas"
       }
      ]
     }
@@ -296,8 +283,8 @@
      "id": "pinterest",
      "nombre": "Marketing",
      "estado": "trabajando",
-     "tarea": "Rediseña pines en Canva con estándar alto",
-     "corta": "Rediseña pines en Canva",
+     "tarea": "Rediseña imágenes",
+     "corta": "Rediseña imágenes",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -306,7 +293,7 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Rediseña pines en Canva con estándar alto"
+       "texto": "Rediseña imágenes"
       }
      ]
     },
@@ -314,8 +301,8 @@
      "id": "seo",
      "nombre": "SEO",
      "estado": "trabajando",
-     "tarea": "Trabajo de buscadores activo",
-     "corta": "SEO activo",
+     "tarea": "Trabaja el posicionamiento",
+     "corta": "Trabaja posicionamiento",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -324,7 +311,7 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Trabajo de buscadores activo"
+       "texto": "Trabaja el posicionamiento"
       }
      ]
     }
@@ -339,8 +326,8 @@
      "id": "amazon",
      "nombre": "Amazon",
      "estado": "trabajando",
-     "tarea": "Vigila errores de precio cada 10 minutos",
-     "corta": "Vigila precios cada 10 min",
+     "tarea": "Vigila oportunidades de forma periódica",
+     "corta": "Vigilancia periódica",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -349,7 +336,7 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Vigila errores de precio cada 10 min"
+       "texto": "Vigila periódicamente"
       }
      ]
     },
@@ -357,8 +344,8 @@
      "id": "quiniela",
      "nombre": "Quiniela",
      "estado": "trabajando",
-     "tarea": "Avisos por partido",
-     "corta": "Avisos por partido",
+     "tarea": "Envía avisos periódicos",
+     "corta": "Avisos periódicos",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
@@ -367,7 +354,7 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Envía avisos por partido"
+       "texto": "Envía avisos"
       }
      ]
     },
@@ -375,9 +362,9 @@
      "id": "osint",
      "nombre": "OSINT",
      "estado": "espera",
-     "tarea": "Parte diario a las 9:00",
-     "corta": "Parte diario 9:00",
-     "fin_previsto": "2026-12-05T09:00:00+01:00",
+     "tarea": "Prepara un parte diario",
+     "corta": "Parte diario",
+     "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
@@ -385,7 +372,7 @@
      "acciones": [
       {
        "hora": "09:00",
-       "texto": "Parte diario"
+       "texto": "Prepara el parte"
       }
      ]
     },
