@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-04T21:11:00+01:00",
+ "actualizado": "2026-12-04T21:24:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -33,17 +33,17 @@
      "id": "manager",
      "nombre": "Manager",
      "estado": "trabajando",
-     "tarea": "Define la estrategia de la oficina",
-     "corta": "Define estrategia",
+     "tarea": "Define la Replicación mejorada",
+     "corta": "Replicación mejorada",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T21:24:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
-       "texto": "Define la estrategia"
+       "hora": "21:24",
+       "texto": "Define el plan de Replicación mejorada"
       }
      ]
     },
@@ -51,17 +51,17 @@
      "id": "evaluador",
      "nombre": "Evaluador",
      "estado": "trabajando",
-     "tarea": "Evalúa el trabajo de los equipos",
-     "corta": "Evalúa equipos",
+     "tarea": "Ranking de la ronda 3",
+     "corta": "Ranking ronda 3",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T16:10:00+01:00",
+     "actualizado": "2026-12-04T21:24:00+01:00",
      "acciones": [
       {
-       "hora": "16:10",
-       "texto": "Evalúa equipos"
+       "hora": "21:24",
+       "texto": "Elabora el ranking de la ronda 3"
       }
      ]
     },
@@ -69,17 +69,21 @@
      "id": "panel-notion",
      "nombre": "Panel Notion",
      "estado": "trabajando",
-     "tarea": "Mantiene el panel de proyectos",
-     "corta": "Mantiene el panel",
+     "tarea": "Panel privado y regla de diseño",
+     "corta": "Panel privado, diseño",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T21:24:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
-       "texto": "Ajusta el panel de proyectos"
+       "hora": "21:20",
+       "texto": "Deja todo el panel en privado"
+      },
+      {
+       "hora": "21:20",
+       "texto": "Añade una regla de diseño"
       }
      ]
     },
@@ -112,21 +116,21 @@
      "id": "negocio",
      "nombre": "Negocio",
      "estado": "trabajando",
-     "tarea": "Prepara publicaciones y mejora productos",
-     "corta": "Prepara publicaciones",
+     "tarea": "Prepara cola y cena de Navidad",
+     "corta": "Cola y cena Navidad",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T21:24:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
-       "texto": "Prepara publicaciones"
+       "hora": "21:24",
+       "texto": "Prepara la publicación de la cola"
       },
       {
-       "hora": "18:01",
-       "texto": "Revisa productos"
+       "hora": "21:24",
+       "texto": "Trabaja el producto C1 de cena de Navidad"
       }
      ]
     },
@@ -203,25 +207,21 @@
      "id": "radar",
      "nombre": "Radar",
      "estado": "trabajando",
-     "tarea": "Busca nuevas oportunidades",
-     "corta": "Busca oportunidades",
+     "tarea": "Mide demanda de candidatos",
+     "corta": "Mide demanda candidatos",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T20:27:00+01:00",
+     "actualizado": "2026-12-04T21:24:00+01:00",
      "acciones": [
       {
-       "hora": "20:27",
-       "texto": "Barrido continuo"
+       "hora": "21:24",
+       "texto": "Mide demanda de varios candidatos"
       },
       {
-       "hora": "18:01",
-       "texto": "Valida ideas"
-      },
-      {
-       "hora": "17:31",
-       "texto": "Entrega una investigación"
+       "hora": "21:20",
+       "texto": "Barre oportunidades nuevas"
       }
      ]
     },
@@ -283,21 +283,25 @@
      "id": "pinterest",
      "nombre": "Marketing",
      "estado": "trabajando",
-     "tarea": "Prepara propuestas de imágenes",
-     "corta": "Prepara propuestas",
+     "tarea": "Termina propuesta C del pin",
+     "corta": "Propuesta C del pin",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:07:00+01:00",
+     "actualizado": "2026-12-04T21:24:00+01:00",
      "acciones": [
       {
-       "hora": "21:07",
-       "texto": "Prepara otra propuesta de imagen"
+       "hora": "21:24",
+       "texto": "Termina la propuesta C del pin de cocina"
       },
       {
-       "hora": "21:02",
-       "texto": "Entrega propuestas para elegir"
+       "hora": "21:07",
+       "texto": "Entrega las propuestas A y B"
+      },
+      {
+       "hora": "21:20",
+       "texto": "Sigue con el rediseño de Navidad"
       }
      ]
     },
@@ -397,6 +401,42 @@
        "texto": "Espera acceso para continuar"
       }
      ]
+    },
+    {
+     "id": "agenda",
+     "nombre": "Agenda 50 km",
+     "tarea": "Integra dos clubes en la agenda",
+     "corta": "Integra dos clubes",
+     "acciones": [
+      {
+       "hora": "21:24",
+       "texto": "Integra dos clubes en la agenda"
+      }
+     ],
+     "estado": "trabajando",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "informe_url": "",
+     "actualizado": "2026-12-04T21:24:00+01:00"
+    },
+    {
+     "id": "switch",
+     "nombre": "Switch",
+     "tarea": "Vigila gratis en la tienda",
+     "corta": "Vigila ofertas gratis",
+     "acciones": [
+      {
+       "hora": "21:24",
+       "texto": "Vigila juegos gratis en la tienda"
+      }
+     ],
+     "estado": "trabajando",
+     "fin_previsto": "",
+     "progreso": null,
+     "ultimo_resultado": "",
+     "informe_url": "",
+     "actualizado": "2026-12-04T21:24:00+01:00"
     }
    ]
   }
