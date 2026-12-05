@@ -47,7 +47,7 @@ h2.dp{font:600 14px system-ui;letter-spacing:.14em;text-transform:uppercase;colo
 const hm=s=>{const d=new Date(s);return isNaN(d)?"":d.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Madrid"})};
 const nowMin=()=>{const p=new Date().toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Europe/Madrid"}).split(":");return +p[0]*60+ +p[1]};
 const stale=e=>(Date.now()-new Date(e.actualizado))/60000>60;
-const zz=e=>stale(e)||e.estado==="espera";
+const zz=e=>e.estado==="espera"||e.en_bucle===false;
 const SC=e=>zz(e)?"var(--zz)":e.estado==="bloqueado"?"var(--bl)":e.estado==="revision"?"var(--rv)":"var(--ok)";
 const SL=e=>zz(e)?"Dormido":e.estado==="bloqueado"?"Bloqueado":e.estado==="revision"?"Revisando":"Trabajando";
 function inWin(h){const m=/^(\d+):(\d+)/.exec(h||"");if(!m)return false;const v=+m[1]*60+ +m[2],n=nowMin();return n>=1320?(v>=1320&&v<=n):(v>=1320||v<=n)}
@@ -86,7 +86,7 @@ const NIGHT=()=>{const h=+new Date().toLocaleTimeString("es-ES",{hour:"2-digit",
 const hash=s=>{let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h};
 const ini=n=>{const w=String(n||"?").trim().split(/\s+/);return(w.length>1?w[0][0]+w[1][0]:w[0].slice(0,2)).toUpperCase()};
 const STALE=60,age=e=>(Date.now()-new Date(e.actualizado))/60000,stale=e=>age(e)>STALE;
-const st=e=>stale(e)?"inactivo":e.estado;
+const st=e=>(e.estado==="espera"||e.en_bucle===false)?"espera":e.estado;
 const lbl=e=>stale(e)?"Sin actividad desde "+hm(e.actualizado):L[e.estado]+" · "+hm(e.actualizado);
 let D=null,sel=null,selRoom=null,rooms=[],still=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const all=()=>D.departamentos.flatMap(d=>d.equipos);
