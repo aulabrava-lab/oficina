@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-05T22:54:00+01:00",
+ "actualizado": "2026-12-05T23:54:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -17,7 +17,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:52:00+01:00",
+     "actualizado": "2026-12-05T23:51:00+01:00",
      "acciones": [
       {
        "hora": "09:03",
@@ -41,7 +41,7 @@
      "ahora": "Coordina los equipos esta noche",
      "en_1h": "Estimación: reparte las prioridades del día",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:52:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:51:00+01:00",
      "hecho_hoy": [
       {
        "hora": "ayer 22:09",
@@ -65,7 +65,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:49:00+01:00",
+     "actualizado": "2026-12-05T23:49:00+01:00",
      "acciones": [
       {
        "hora": "08:50",
@@ -89,7 +89,7 @@
      "ahora": "Coordina trabajo continuo",
      "en_1h": "Estimación: vigila en continuo y por eventos",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:49:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:49:00+01:00",
      "hecho_hoy": [
       {
        "hora": "07:27",
@@ -113,14 +113,14 @@
     {
      "id": "evaluador",
      "nombre": "Evaluador",
-     "estado": "espera",
+     "estado": "trabajando",
      "tarea": "Reejecuta el ranking",
      "corta": "Reejecuta el ranking",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T21:21:00+01:00",
+     "actualizado": "2026-12-05T23:50:00+01:00",
      "acciones": [
       {
        "hora": "06:12",
@@ -139,8 +139,8 @@
      },
      "ahora": "Revisa pendientes y verifica publicaciones",
      "en_1h": "Estimación: entrega el ranking actualizado",
-     "en_bucle": false,
-     "ultimo_ciclo": "2026-12-05T21:21:00+01:00",
+     "en_bucle": true,
+     "ultimo_ciclo": "2026-12-05T23:50:00+01:00",
      "hecho_hoy": [
       {
        "hora": "06:12",
@@ -164,7 +164,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:46:00+01:00",
+     "actualizado": "2026-12-05T23:47:00+01:00",
      "acciones": [
       {
        "hora": "22:23",
@@ -188,7 +188,7 @@
      "ahora": "Actualiza el panel privado",
      "en_1h": "Estimación: añade las novedades al panel",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:46:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:47:00+01:00",
      "hecho_hoy": [
       {
        "hora": "ayer 22:23",
@@ -219,7 +219,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:52:00+01:00",
+     "actualizado": "2026-12-05T23:53:00+01:00",
      "acciones": [
       {
        "hora": "23:32",
@@ -243,7 +243,7 @@
      "ahora": "Publica versión protegida",
      "en_1h": "Estimación: añade el campo siguiente a las fichas",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:52:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:53:00+01:00",
      "hecho_hoy": [
       {
        "hora": "ayer 22:24",
@@ -302,7 +302,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:52:00+01:00",
+     "actualizado": "2026-12-05T23:53:00+01:00",
      "acciones": [
       {
        "hora": "11:18",
@@ -330,7 +330,7 @@
      "ahora": "Limpia archivos de un pack",
      "en_1h": "Estimación: publica el cuaderno cuando haya hueco",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:52:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:53:00+01:00",
      "hecho_hoy": [
       {
        "hora": "ayer 22:45",
@@ -599,7 +599,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:52:00+01:00",
+     "actualizado": "2026-12-05T23:48:00+01:00",
      "acciones": [
       {
        "hora": "18:01",
@@ -623,7 +623,7 @@
      "ahora": "Mantiene su servicio al día",
      "en_1h": "",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:52:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:48:00+01:00",
      "hecho_hoy": [],
      "ahora_exacto": "Regenera el informe de prompts corregido",
      "siguiente_accion": "Entregar el informe a Calidad",
@@ -639,7 +639,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:49:00+01:00",
+     "actualizado": "2026-12-05T23:50:00+01:00",
      "acciones": [
       {
        "hora": "09:03",
@@ -663,7 +663,7 @@
      "ahora": "Espera un navegador libre",
      "en_1h": "Estimación: reintenta publicar",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:49:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:50:00+01:00",
      "hecho_hoy": [
       {
        "hora": "08:56",
@@ -743,7 +743,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:39:00+01:00",
+     "actualizado": "2026-12-05T23:51:00+01:00",
      "acciones": [
       {
        "hora": "09:19",
@@ -767,7 +767,7 @@
      "ahora": "Apoya páginas SEO nuevas",
      "en_1h": "Estimación: sigue barriendo oportunidades",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:39:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:51:00+01:00",
      "hecho_hoy": [
       {
        "hora": "00:22",
@@ -840,7 +840,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:49:00+01:00",
+     "actualizado": "2026-12-05T23:52:00+01:00",
      "acciones": [
       {
        "hora": "18:01",
@@ -860,7 +860,7 @@
      "ahora": "Sin informe reciente",
      "en_1h": "",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:49:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:52:00+01:00",
      "hecho_hoy": [
       {
        "hora": "12:56",
@@ -940,7 +940,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:52:00+01:00",
+     "actualizado": "2026-12-05T23:51:00+01:00",
      "acciones": [
       {
        "hora": "11:18",
@@ -968,7 +968,7 @@
      "ahora": "Revisa pack y cambios web",
      "en_1h": "Estimación: revisa el siguiente pin y las piezas",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:52:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:51:00+01:00",
      "hecho_hoy": [
       {
        "hora": "ayer 22:28",
@@ -1314,7 +1314,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:48:00+01:00",
+     "actualizado": "2026-12-05T23:49:00+01:00",
      "acciones": [
       {
        "hora": "11:02",
@@ -1338,7 +1338,7 @@
      "ahora": "Publica pin de Reyes",
      "en_1h": "Estimación: pasa el pin de menús por Calidad",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:48:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:49:00+01:00",
      "hecho_hoy": [
       {
        "hora": "ayer 22:06",
@@ -1516,7 +1516,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:28:00+01:00",
+     "actualizado": "2026-12-05T23:51:00+01:00",
      "acciones": [
       {
        "hora": "11:02",
@@ -1540,7 +1540,7 @@
      "ahora": "Publica guías con Calidad",
      "en_1h": "Estimación: revisa el SEO de los pines nuevos",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:28:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:51:00+01:00",
      "hecho_hoy": [
       {
        "hora": "ayer 22:54",
@@ -1634,7 +1634,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T22:43:00+01:00",
+     "actualizado": "2026-12-05T23:48:00+01:00",
      "acciones": [
       {
        "hora": "11:18",
@@ -1658,7 +1658,7 @@
      "ahora": "Vigila oportunidades periódicamente",
      "en_1h": "Estimación: hace otra ronda de vigilancia",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T22:43:00+01:00",
+     "ultimo_ciclo": "2026-12-05T23:48:00+01:00",
      "hecho_hoy": [
       {
        "hora": "ayer 22:17",
