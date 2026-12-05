@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T04:06:00+01:00",
+ "actualizado": "2026-12-05T06:23:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -65,10 +65,10 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:40:00+01:00",
+     "actualizado": "2026-12-05T06:12:00+01:00",
      "acciones": [
       {
-       "hora": "21:40",
+       "hora": "06:12",
        "texto": "Actividad en Dirección"
       }
      ]
@@ -356,14 +356,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T03:53:00+01:00",
+     "actualizado": "2026-12-05T06:15:00+01:00",
      "acciones": [
       {
-       "hora": "03:53",
+       "hora": "06:15",
        "texto": "Actividad en Datos"
       },
       {
-       "hora": "02:37",
+       "hora": "03:53",
        "texto": "Actividad en Datos"
       }
      ]
