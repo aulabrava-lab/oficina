@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T07:38:00+01:00",
+ "actualizado": "2026-12-05T07:53:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -134,18 +134,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:16:00+01:00",
+     "actualizado": "2026-12-05T07:39:00+01:00",
      "acciones": [
       {
+       "hora": "07:39",
+       "texto": "Actividad en Producto"
+      },
+      {
        "hora": "07:16",
-       "texto": "Actividad en Producto"
-      },
-      {
-       "hora": "07:08",
-       "texto": "Actividad en Producto"
-      },
-      {
-       "hora": "07:08",
        "texto": "Actividad en Producto"
       }
      ]
@@ -276,18 +272,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:33:00+01:00",
+     "actualizado": "2026-12-05T07:45:00+01:00",
      "acciones": [
       {
-       "hora": "07:33",
+       "hora": "07:45",
        "texto": "Actividad en Calidad"
       },
       {
-       "hora": "07:28",
-       "texto": "Actividad en Calidad"
-      },
-      {
-       "hora": "07:28",
+       "hora": "07:40",
        "texto": "Actividad en Calidad"
       }
      ]
@@ -309,14 +301,18 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:33:00+01:00",
+     "actualizado": "2026-12-05T07:45:00+01:00",
      "acciones": [
       {
-       "hora": "07:33",
+       "hora": "07:45",
        "texto": "Actividad en Marketing"
       },
       {
-       "hora": "07:28",
+       "hora": "07:40",
+       "texto": "Actividad en Marketing"
+      },
+      {
+       "hora": "07:52",
        "texto": "Actividad en Marketing"
       }
      ]
@@ -360,14 +356,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:30:00+01:00",
+     "actualizado": "2026-12-05T07:52:00+01:00",
      "acciones": [
       {
-       "hora": "07:30",
+       "hora": "07:52",
        "texto": "Actividad en Datos"
       },
       {
-       "hora": "06:15",
+       "hora": "07:41",
        "texto": "Actividad en Datos"
       }
      ]
