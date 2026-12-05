@@ -52,7 +52,7 @@ const SC=e=>zz(e)?"var(--zz)":e.estado==="bloqueado"?"var(--bl)":e.estado==="rev
 const SL=e=>zz(e)?"Dormido":e.estado==="bloqueado"?"Bloqueado":e.estado==="revision"?"Revisando":"Trabajando";
 function inWin(h){const m=/^(\d+):(\d+)/.exec(h||"");if(!m)return false;const v=+m[1]*60+ +m[2],n=nowMin();return n>=1320?(v>=1320&&v<=n):(v>=1320||v<=n)}
 let D=null,F="todos";const OPEN=new Set();document.addEventListener("toggle",ev=>{const d=ev.target;if(d.classList&&d.classList.contains("dz")){d.open?OPEN.add(d.dataset.id):OPEN.delete(d.dataset.id)}},true);
-const FR=["22-00","00-02","02-04","04-06","06-08","08-10"];
+let FR=["22-00","00-02","02-04","04-06","06-08","08-10","10-12"];
 const fl=k=>k.replace("-"," a ").replace(/(\d+)/g,n=>+n+"h").replace(/h(?= a)/,"h");
 const items=t=>{const o=[];let pt="";String(t||"").split(/;\s*/).filter(Boolean).forEach(x=>{const m=/^(\d+:\d+)\s/.exec(x);if(m){pt=m[1];o.push(x)}else o.push(pt?pt+" "+x:x)});return o};
 function tl(e){const h=e.historial||{},sl=zz(e);let rows=[],emp=[];
@@ -62,7 +62,7 @@ function tl(e){const h=e.historial||{},sl=zz(e);let rows=[],emp=[];
  const f=e.en_1h||(e.siguiente?"Estimación: "+e.siguiente:"");
  return rows.join("")+`<li class="tr now"><i></i><div><b>AHORA · ${hm(new Date().toISOString())}</b>${ahora}</div></li><li class="tr fut"><i></i><div><b>EN 1 H · ESTIMACIÓN</b><span>${f?esc(f):'<span class="none">Sin previsión</span>'}</span></div></li>`}
 function card(e){return `<article class="t" style="--c:${SC(e)}"><div class="th"><h3>${esc(e.nombre)}</h3><span class="ch">${SL(e)}</span></div><ol class="tlv">${tl(e)}</ol></article>`}
-function render(){if(!D)return;const A=D.departamentos.flatMap(d=>d.equipos),w=A.filter(e=>!zz(e)).length,d=A.length-w,n=A.reduce((s,e)=>s+(e.acciones||[]).filter(a=>inWin(a.hora)).length,0);
+function render(){if(D&&D.franjas&&D.franjas.length)FR=D.franjas;if(!D)return;const A=D.departamentos.flatMap(d=>d.equipos),w=A.filter(e=>!zz(e)).length,d=A.length-w,n=A.reduce((s,e)=>s+(e.acciones||[]).filter(a=>inWin(a.hora)).length,0);
  document.getElementById("sum").innerHTML=`<div class="sm ok"><b>${w}</b><span>Trabajando</span></div><div class="sm zz"><b>${d}</b><span>Dormidos</span></div><div class="sm"><b>${n}</b><span>De noche</span></div>`;document.getElementById("nota").textContent="Historial por franjas de 2 h desde las 22:00 (hora de Madrid): solo lo registrado, no es completo. «En 1 h» es una estimación, no un compromiso.";
  document.getElementById("upd").textContent="Datos de las "+hm(D.actualizado);
  document.getElementById("list").innerHTML=D.departamentos.map(dp=>{const es=dp.equipos.filter(e=>F==="todos"||(F==="trab"?!zz(e):zz(e))),w=es.filter(e=>!zz(e)),z=es.filter(zz);return es.length?`<h2 class="dp">${esc(dp.nombre)}</h2>${w.length?`<div class="grid">${w.map(card).join("")}</div>`:""}${z.length?`<div class="dzs">${z.map(e=>`<details class="dz" data-id="${esc(e.id)}"${OPEN.has(e.id)?" open":""}><summary><span class="dn">${esc(e.nombre)}</span><span class="dl">última ${hm(e.actualizado)}</span></summary>${card(e)}</details>`).join("")}</div>`:""}`:""}).join("")||'<p class="none">Ningún equipo en este filtro.</p>';window.ISO&&ISO.set(D)}
