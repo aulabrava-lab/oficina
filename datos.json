@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T09:08:00+01:00",
+ "actualizado": "2026-12-05T09:23:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -17,7 +17,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:08:00+01:00",
+     "actualizado": "2026-12-05T09:23:00+01:00",
      "acciones": [
       {
        "hora": "09:03",
@@ -40,7 +40,7 @@
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:08:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:23:00+01:00"
     },
     {
      "id": "direccion-1",
@@ -52,7 +52,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:07:00+01:00",
+     "actualizado": "2026-12-05T09:15:00+01:00",
      "acciones": [
       {
        "hora": "08:50",
@@ -75,7 +75,7 @@
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:07:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:15:00+01:00"
     },
     {
      "id": "direccion-2",
@@ -153,7 +153,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:08:00+01:00",
+     "actualizado": "2026-12-05T09:23:00+01:00",
      "acciones": [
       {
        "hora": "23:32",
@@ -176,7 +176,7 @@
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:08:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:23:00+01:00"
     }
    ]
   },
@@ -195,7 +195,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:08:00+01:00",
+     "actualizado": "2026-12-05T09:22:00+01:00",
      "acciones": [
       {
        "hora": "07:39",
@@ -218,7 +218,7 @@
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:08:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:22:00+01:00"
     },
     {
      "id": "producto-2",
@@ -265,7 +265,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:04:00+01:00",
+     "actualizado": "2026-12-05T09:17:00+01:00",
      "acciones": [
       {
        "hora": "09:03",
@@ -288,7 +288,7 @@
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:04:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:17:00+01:00"
     }
    ]
   },
@@ -338,14 +338,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:08:00+01:00",
+     "actualizado": "2026-12-05T09:19:00+01:00",
      "acciones": [
       {
-       "hora": "21:52",
+       "hora": "09:19",
        "texto": "Tarea completada"
       },
       {
-       "hora": "21:52",
+       "hora": "09:18",
        "texto": "Tarea completada"
       }
      ],
@@ -356,12 +356,12 @@
       "02-04": "",
       "04-06": "",
       "06-08": "",
-      "08-10": ""
+      "08-10": "09:18 Tarea completada; 09:19 Tarea completada"
      },
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:08:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:19:00+01:00"
     },
     {
      "id": "fabrica-3",
@@ -411,14 +411,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:08:00+01:00",
+     "actualizado": "2026-12-05T09:22:00+01:00",
      "acciones": [
       {
-       "hora": "08:36",
+       "hora": "09:22",
        "texto": "Tarea completada"
       },
       {
-       "hora": "08:37",
+       "hora": "09:19",
        "texto": "Tarea completada"
       }
      ],
@@ -429,12 +429,12 @@
       "02-04": "",
       "04-06": "",
       "06-08": "07:07 Tarea completada; 07:12 Tarea completada; 07:16 Tarea completada; 07:33 Tarea completada; 07:40 Tarea completada; 07:45 Tarea completada; 07:57 Tarea completada",
-      "08-10": "08:10 Tarea completada; 08:36 Tarea completada"
+      "08-10": "08:10 Tarea completada; 08:36 Tarea completada; 09:19 Tarea completada; 09:22 Tarea completada"
      },
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:08:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:22:00+01:00"
     }
    ]
   },
@@ -453,14 +453,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:08:00+01:00",
+     "actualizado": "2026-12-05T09:23:00+01:00",
      "acciones": [
       {
-       "hora": "08:36",
+       "hora": "09:21",
        "texto": "Tarea completada"
       },
       {
-       "hora": "08:16",
+       "hora": "09:17",
        "texto": "Tarea completada"
       }
      ],
@@ -471,12 +471,12 @@
       "02-04": "",
       "04-06": "",
       "06-08": "07:12 Tarea completada; 07:28 Tarea completada; 07:40 Tarea completada; 07:45 Tarea completada; 07:57 Tarea completada",
-      "08-10": "08:06 Tarea completada; 08:16 Tarea completada; 08:36 Tarea completada"
+      "08-10": "08:06 Tarea completada; 08:16 Tarea completada; 08:36 Tarea completada; 09:17 Tarea completada; 09:21 Tarea completada"
      },
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:08:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:23:00+01:00"
     },
     {
      "id": "marketing-2",
@@ -488,7 +488,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:00:00+01:00",
+     "actualizado": "2026-12-05T09:18:00+01:00",
      "acciones": [
       {
        "hora": "07:28",
@@ -511,7 +511,7 @@
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:00:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:18:00+01:00"
     }
    ]
   },
@@ -530,14 +530,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T08:57:00+01:00",
+     "actualizado": "2026-12-05T09:19:00+01:00",
      "acciones": [
       {
-       "hora": "08:13",
+       "hora": "09:19",
        "texto": "Tarea completada"
       },
       {
-       "hora": "07:52",
+       "hora": "08:35",
        "texto": "Tarea completada"
       }
      ],
@@ -548,12 +548,12 @@
       "02-04": "Tarea completada",
       "04-06": "",
       "06-08": "06:15 Tarea completada; 06:15 Tarea completada",
-      "08-10": "08:13 Tarea completada; 08:35 Tarea completada"
+      "08-10": "08:13 Tarea completada; 08:35 Tarea completada; 09:19 Tarea completada"
      },
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T08:57:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:19:00+01:00"
     },
     {
      "id": "datos-2",
@@ -672,7 +672,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T09:03:00+01:00",
+     "actualizado": "2026-12-05T09:23:00+01:00",
      "siguiente": "Siguiente tarea en cola",
      "historial": {
       "22-00": "22:58 Tarea completada; 23:00 Tarea completada",
@@ -685,7 +685,7 @@
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-05T09:03:00+01:00"
+     "ultimo_ciclo": "2026-12-05T09:23:00+01:00"
     },
     {
      "id": "datos-6",
