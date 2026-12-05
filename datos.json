@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T06:23:00+01:00",
+ "actualizado": "2026-12-05T07:08:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -134,14 +134,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T23:16:00+01:00",
+     "actualizado": "2026-12-05T07:07:00+01:00",
      "acciones": [
       {
-       "hora": "23:14",
+       "hora": "07:07",
        "texto": "Actividad en Producto"
       },
       {
-       "hora": "23:16",
+       "hora": "07:07",
        "texto": "Actividad en Producto"
       }
      ]
@@ -272,14 +272,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T23:32:00+01:00",
+     "actualizado": "2026-12-05T07:07:00+01:00",
      "acciones": [
       {
-       "hora": "23:32",
+       "hora": "07:07",
        "texto": "Actividad en Calidad"
       },
       {
-       "hora": "22:55",
+       "hora": "23:32",
        "texto": "Actividad en Calidad"
       }
      ]
