@@ -666,11 +666,25 @@
      "ultimo_ciclo": "2026-12-05T22:49:00+01:00",
      "hecho_hoy": [
       {
+       "hora": "08:56",
+       "fecha": "2026-12-05",
+       "equipo": "Plantillas",
+       "orden": 1976,
+       "texto": "Revisa etiquetas de una plantilla"
+      },
+      {
        "hora": "08:58",
        "fecha": "2026-12-05",
        "equipo": "Plantillas",
        "orden": 1978,
        "texto": "Captura de una plantilla"
+      },
+      {
+       "hora": "09:03",
+       "fecha": "2026-12-05",
+       "equipo": "Plantillas",
+       "orden": 1983,
+       "texto": "Reintenta publicar sin navegador libre"
       },
       {
        "hora": "09:23",
@@ -756,11 +770,32 @@
      "ultimo_ciclo": "2026-12-05T22:39:00+01:00",
      "hecho_hoy": [
       {
+       "hora": "00:22",
+       "fecha": "2026-12-05",
+       "equipo": "Radar",
+       "orden": 1462,
+       "texto": "Sin nada nuevo que merezca alerta"
+      },
+      {
        "hora": "09:18",
        "fecha": "2026-12-05",
        "equipo": "Radar",
        "orden": 1998,
        "texto": "Corrige tres webs SEO de negocios locales"
+      },
+      {
+       "hora": "09:18",
+       "fecha": "2026-12-05",
+       "equipo": "Radar",
+       "orden": 1998,
+       "texto": "Corrige una página SEO tras Calidad"
+      },
+      {
+       "hora": "09:19",
+       "fecha": "2026-12-05",
+       "equipo": "Radar",
+       "orden": 1999,
+       "texto": "Pasa una página SEO aprobada a publicar"
       },
       {
        "hora": "09:28",
@@ -1306,11 +1341,144 @@
      "ultimo_ciclo": "2026-12-05T22:48:00+01:00",
      "hecho_hoy": [
       {
+       "hora": "ayer 22:06",
+       "fecha": "2026-12-04",
+       "equipo": "Marketing",
+       "orden": 1326,
+       "texto": "Retira los pines antiguos"
+      },
+      {
+       "hora": "ayer 22:09",
+       "fecha": "2026-12-04",
+       "equipo": "Marketing",
+       "orden": 1329,
+       "texto": "Publica dos pines aprobados"
+      },
+      {
+       "hora": "07:12",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1872,
+       "texto": "Recibe PASS en tres textos"
+      },
+      {
+       "hora": "07:28",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1888,
+       "texto": "Rehace la imagen del pin de calendarios"
+      },
+      {
        "hora": "07:39",
        "fecha": "2026-12-05",
        "equipo": "Marketing",
        "orden": 1899,
        "texto": "Empieza a publicar pins (34 publicados hoy hasta las 16:14)"
+      },
+      {
+       "hora": "07:40",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1900,
+       "texto": "Retira un pin con defecto"
+      },
+      {
+       "hora": "07:45",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1905,
+       "texto": "Publica el pin de calendarios"
+      },
+      {
+       "hora": "07:57",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1917,
+       "texto": "Aplica retoques al pin del hogar"
+      },
+      {
+       "hora": "08:06",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1926,
+       "texto": "Empieza el siguiente pin"
+      },
+      {
+       "hora": "08:16",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1936,
+       "texto": "Rehace la imagen del pin de menús"
+      },
+      {
+       "hora": "08:36",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1956,
+       "texto": "Recibe correcciones del pin de hostelería"
+      },
+      {
+       "hora": "09:17",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 1997,
+       "texto": "Recibe PASS y notas de Calidad"
+      },
+      {
+       "hora": "09:21",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 2001,
+       "texto": "Publica un pin de Navidad aprobado"
+      },
+      {
+       "hora": "09:37",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 2017,
+       "texto": "Recibe PASS del pin de calendarios y lo publica"
+      },
+      {
+       "hora": "10:21",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 2061,
+       "texto": "Recibe correcciones del pin de hostelería"
+      },
+      {
+       "hora": "10:24",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 2064,
+       "texto": "Recibe PASS y lo publica"
+      },
+      {
+       "hora": "10:48",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 2088,
+       "texto": "Recibe correcciones de Calidad en un pin"
+      },
+      {
+       "hora": "10:54",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 2094,
+       "texto": "Aplica el texto corregido al pin"
+      },
+      {
+       "hora": "11:02",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 2102,
+       "texto": "Recibe PASS del pin de Reyes"
+      },
+      {
+       "hora": "11:03",
+       "fecha": "2026-12-05",
+       "equipo": "Marketing",
+       "orden": 2103,
+       "texto": "Lo publica y verifica"
       },
       {
        "hora": "15:09",
@@ -1374,6 +1542,34 @@
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-05T22:28:00+01:00",
      "hecho_hoy": [
+      {
+       "hora": "ayer 22:54",
+       "fecha": "2026-12-04",
+       "equipo": "SEO",
+       "orden": 1374,
+       "texto": "Chequeo nocturno de la web: todo correcto"
+      },
+      {
+       "hora": "07:28",
+       "fecha": "2026-12-05",
+       "equipo": "SEO",
+       "orden": 1888,
+       "texto": "Envía un bloque de enlaces a Calidad y Negocio"
+      },
+      {
+       "hora": "11:02",
+       "fecha": "2026-12-05",
+       "equipo": "SEO",
+       "orden": 2102,
+       "texto": "Entrega un paquete de guías a Calidad"
+      },
+      {
+       "hora": "11:04",
+       "fecha": "2026-12-05",
+       "equipo": "SEO",
+       "orden": 2104,
+       "texto": "Recibe PASS de cuatro guías"
+      },
       {
        "hora": "13:53",
        "fecha": "2026-12-05",
@@ -1451,11 +1647,11 @@
      ],
      "siguiente": "Hace otra ronda de vigilancia",
      "historial": {
-      "22-00": "22:17 y 23:54 Rondas de vigilancia sin hallazgos",
-      "00-02": "00:49 y 01:43 Rondas de vigilancia sin hallazgos",
-      "02-04": "02:15, 02:37 y 03:53 Rondas de vigilancia sin hallazgos",
+      "22-00": "22:17 Rondas de vigilancia sin hallazgos; 23:54 Rondas de vigilancia sin hallazgos",
+      "00-02": "00:49 Rondas de vigilancia sin hallazgos; 01:43 Rondas de vigilancia sin hallazgos",
+      "02-04": "02:15 Rondas de vigilancia sin hallazgos; 02:37 Rondas de vigilancia sin hallazgos; 03:53 Rondas de vigilancia sin hallazgos",
       "04-06": "",
-      "06-08": "06:15 Verifica una fuente; 07:30, 07:41 y 07:52 Rondas sin hallazgos",
+      "06-08": "06:15 Verifica una fuente; 07:30 Rondas sin hallazgos; 07:41 Rondas sin hallazgos; 07:52 Rondas sin hallazgos",
       "08-10": "08:13 Revisa un lote de ofertas sin hallazgos; 08:35 Revisa 13 ofertas nuevas sin hallazgos; 09:19 Revisa 12 ofertas nuevas sin hallazgos; 09:51 Revisa 16 ofertas nuevas sin hallazgos",
       "10-12": "10:24 Revisa 9 ofertas nuevas sin hallazgos; 10:35 Revisa 7 ofertas nuevas sin hallazgos; 11:08 Revisa 11 ofertas nuevas sin hallazgos; 11:18 Revisa 9 ofertas nuevas sin hallazgos"
      },
@@ -1466,17 +1662,52 @@
      "hecho_hoy": [
       {
        "hora": "ayer 22:17",
+       "texto": "Rondas de vigilancia sin hallazgos",
        "fecha": "2026-12-04",
        "equipo": "Amazon",
-       "orden": 1337,
-       "texto": "y 23:54 Rondas de vigilancia sin hallazgos"
+       "orden": 1337
+      },
+      {
+       "hora": "ayer 23:54",
+       "texto": "Rondas de vigilancia sin hallazgos",
+       "fecha": "2026-12-04",
+       "equipo": "Amazon",
+       "orden": 1434
       },
       {
        "hora": "00:49",
+       "texto": "Rondas de vigilancia sin hallazgos",
        "fecha": "2026-12-05",
        "equipo": "Amazon",
-       "orden": 1489,
-       "texto": "y 01:43 Rondas de vigilancia sin hallazgos"
+       "orden": 1489
+      },
+      {
+       "hora": "01:43",
+       "texto": "Rondas de vigilancia sin hallazgos",
+       "fecha": "2026-12-05",
+       "equipo": "Amazon",
+       "orden": 1543
+      },
+      {
+       "hora": "02:15",
+       "texto": "Rondas de vigilancia sin hallazgos",
+       "fecha": "2026-12-05",
+       "equipo": "Amazon",
+       "orden": 1575
+      },
+      {
+       "hora": "02:37",
+       "texto": "Rondas de vigilancia sin hallazgos",
+       "fecha": "2026-12-05",
+       "equipo": "Amazon",
+       "orden": 1597
+      },
+      {
+       "hora": "03:53",
+       "texto": "Rondas de vigilancia sin hallazgos",
+       "fecha": "2026-12-05",
+       "equipo": "Amazon",
+       "orden": 1673
       },
       {
        "hora": "06:15",
@@ -1484,6 +1715,27 @@
        "equipo": "Amazon",
        "orden": 1815,
        "texto": "Verifica una fuente"
+      },
+      {
+       "hora": "07:30",
+       "texto": "Rondas sin hallazgos",
+       "fecha": "2026-12-05",
+       "equipo": "Amazon",
+       "orden": 1890
+      },
+      {
+       "hora": "07:41",
+       "texto": "Rondas sin hallazgos",
+       "fecha": "2026-12-05",
+       "equipo": "Amazon",
+       "orden": 1901
+      },
+      {
+       "hora": "07:52",
+       "texto": "Rondas sin hallazgos",
+       "fecha": "2026-12-05",
+       "equipo": "Amazon",
+       "orden": 1912
       },
       {
        "hora": "08:13",
