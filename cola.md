@@ -12,3 +12,7 @@ Una fila por tarea. Estado: siguiente, en curso, bloqueada o hecha. Prioridad: a
 | N6 | Negocio | Publicar guías gratis e10/e11 (PASS) | bloqueada: tras N5 | 09:00 | - | media |
 | N7 | Negocio | Publicar mascotas (2,49) y tracker (2,49) | bloqueada: cap | 09:00 | - | baja |
 | N8 | Negocio | Bloque de 7 enlaces internos en home y /recursos/ | hecha | 07:33 | https://aulabrava-lab.github.io/ | - |
+| N9 | Negocio | Actualizar ficha jkbxrg a Excel v2 (6 hojas) | hecha | 09:05 | https://aulabrava.gumroad.com/l/jkbxrg | - |
+| N10 | Negocio | Publicar E5 calendario contenido (5,99 EUR, PASS producto; texto ficha en Calidad) | siguiente | 09:08 | - | media |
+| N11 | Negocio | Publicar E7 alojamientos rurales (4,49 EUR, PASS producto; texto ficha en Calidad) | siguiente | 09:08 | - | media |
+| N12 | Negocio | Publicar guía oficina v3 gratis (PASS, versión 75917516) | siguiente | 09:08 | - | media |
