@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T08:38:00+01:00",
+ "actualizado": "2026-12-05T08:54:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -54,10 +54,10 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:27:00+01:00",
+     "actualizado": "2026-12-05T08:50:00+01:00",
      "acciones": [
       {
-       "hora": "07:27",
+       "hora": "08:50",
        "texto": "Tarea completada"
       },
       {
@@ -72,7 +72,7 @@
       "02-04": "",
       "04-06": "",
       "06-08": "07:27 Tarea completada",
-      "08-10": ""
+      "08-10": "08:50 Tarea completada"
      },
      "ahora": "Trabajando en una tarea del equipo",
      "en_1h": "Estimación: siguiente tarea en cola"
