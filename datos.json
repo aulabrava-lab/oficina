@@ -8,8 +8,8 @@
       "descripcion": "Organiza y coordina a todos los equipos",
       "equipos": [
         {
-          "id": "carmen",
-          "nombre": "Carmen",
+          "id": "coordinacion",
+          "nombre": "Coordinación",
           "estado": "trabajando",
           "tarea": "Trabajando en una tarea del equipo",
           "corta": "Trabajando en una tarea del equipo",
