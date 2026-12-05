@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T07:08:00+01:00",
+ "actualizado": "2026-12-05T07:23:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -134,14 +134,18 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:07:00+01:00",
+     "actualizado": "2026-12-05T07:16:00+01:00",
      "acciones": [
       {
-       "hora": "07:07",
+       "hora": "07:16",
        "texto": "Actividad en Producto"
       },
       {
-       "hora": "07:07",
+       "hora": "07:08",
+       "texto": "Actividad en Producto"
+      },
+      {
+       "hora": "07:08",
        "texto": "Actividad en Producto"
       }
      ]
@@ -272,14 +276,18 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:07:00+01:00",
+     "actualizado": "2026-12-05T07:16:00+01:00",
      "acciones": [
       {
-       "hora": "07:07",
+       "hora": "07:16",
        "texto": "Actividad en Calidad"
       },
       {
-       "hora": "23:32",
+       "hora": "07:12",
+       "texto": "Actividad en Calidad"
+      },
+      {
+       "hora": "07:08",
        "texto": "Actividad en Calidad"
       }
      ]
@@ -301,18 +309,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:18:00+01:00",
+     "actualizado": "2026-12-05T07:12:00+01:00",
      "acciones": [
       {
+       "hora": "07:12",
+       "texto": "Actividad en Marketing"
+      },
+      {
        "hora": "22:06",
-       "texto": "Actividad en Marketing"
-      },
-      {
-       "hora": "22:09",
-       "texto": "Actividad en Marketing"
-      },
-      {
-       "hora": "21:59",
        "texto": "Actividad en Marketing"
       }
      ]
