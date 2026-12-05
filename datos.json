@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T07:23:00+01:00",
+ "actualizado": "2026-12-05T07:38:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -43,14 +43,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:03:00+01:00",
+     "actualizado": "2026-12-05T07:27:00+01:00",
      "acciones": [
       {
-       "hora": "21:53",
+       "hora": "07:27",
        "texto": "Actividad en Dirección"
       },
       {
-       "hora": "21:53",
+       "hora": "07:27",
        "texto": "Actividad en Dirección"
       }
      ]
@@ -276,18 +276,18 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:16:00+01:00",
+     "actualizado": "2026-12-05T07:33:00+01:00",
      "acciones": [
       {
-       "hora": "07:16",
+       "hora": "07:33",
        "texto": "Actividad en Calidad"
       },
       {
-       "hora": "07:12",
+       "hora": "07:28",
        "texto": "Actividad en Calidad"
       },
       {
-       "hora": "07:08",
+       "hora": "07:28",
        "texto": "Actividad en Calidad"
       }
      ]
@@ -309,14 +309,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:12:00+01:00",
+     "actualizado": "2026-12-05T07:33:00+01:00",
      "acciones": [
       {
-       "hora": "07:12",
+       "hora": "07:33",
        "texto": "Actividad en Marketing"
       },
       {
-       "hora": "22:06",
+       "hora": "07:28",
        "texto": "Actividad en Marketing"
       }
      ]
@@ -331,14 +331,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T22:54:00+01:00",
+     "actualizado": "2026-12-05T07:28:00+01:00",
      "acciones": [
       {
-       "hora": "22:54",
+       "hora": "07:28",
        "texto": "Actividad en Marketing"
       },
       {
-       "hora": "21:35",
+       "hora": "07:28",
        "texto": "Actividad en Marketing"
       }
      ]
@@ -360,14 +360,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T06:15:00+01:00",
+     "actualizado": "2026-12-05T07:30:00+01:00",
      "acciones": [
       {
-       "hora": "06:15",
+       "hora": "07:30",
        "texto": "Actividad en Datos"
       },
       {
-       "hora": "03:53",
+       "hora": "06:15",
        "texto": "Actividad en Datos"
       }
      ]
