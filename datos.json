@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T08:24:00+01:00",
+ "actualizado": "2026-12-05T08:36:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -21,17 +21,18 @@
      "acciones": [
       {
        "hora": "22:09",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       },
       {
        "hora": "21:29",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       },
       {
        "hora": "21:24",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "direccion-1",
@@ -47,13 +48,14 @@
      "acciones": [
       {
        "hora": "07:27",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       },
       {
        "hora": "07:27",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "direccion-2",
@@ -69,9 +71,10 @@
      "acciones": [
       {
        "hora": "06:12",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "direccion-3",
@@ -87,13 +90,14 @@
      "acciones": [
       {
        "hora": "22:23",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       },
       {
        "hora": "22:23",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "direccion-4",
@@ -109,13 +113,14 @@
      "acciones": [
       {
        "hora": "23:32",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       },
       {
        "hora": "23:32",
-       "texto": "Actividad en Dirección"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     }
    ]
   },
@@ -138,13 +143,14 @@
      "acciones": [
       {
        "hora": "07:39",
-       "texto": "Actividad en Producto"
+       "texto": "Tarea completada"
       },
       {
        "hora": "07:16",
-       "texto": "Actividad en Producto"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "producto-2",
@@ -160,13 +166,14 @@
      "acciones": [
       {
        "hora": "18:01",
-       "texto": "Actividad en Producto"
+       "texto": "Tarea completada"
       },
       {
        "hora": "16:18",
-       "texto": "Actividad en Producto"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": ""
     },
     {
      "id": "producto-3",
@@ -182,13 +189,14 @@
      "acciones": [
       {
        "hora": "18:01",
-       "texto": "Actividad en Producto"
+       "texto": "Tarea completada"
       },
       {
        "hora": "18:01",
-       "texto": "Actividad en Producto"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     }
    ]
   },
@@ -211,9 +219,10 @@
      "acciones": [
       {
        "hora": "17:31",
-       "texto": "Actividad en Fábrica"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "fabrica-2",
@@ -229,13 +238,14 @@
      "acciones": [
       {
        "hora": "21:52",
-       "texto": "Actividad en Fábrica"
+       "texto": "Tarea completada"
       },
       {
        "hora": "21:52",
-       "texto": "Actividad en Fábrica"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "fabrica-3",
@@ -251,9 +261,10 @@
      "acciones": [
       {
        "hora": "18:01",
-       "texto": "Actividad en Fábrica"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": ""
     }
    ]
   },
@@ -276,13 +287,14 @@
      "acciones": [
       {
        "hora": "08:10",
-       "texto": "Actividad en Calidad"
+       "texto": "Tarea completada"
       },
       {
        "hora": "07:57",
-       "texto": "Actividad en Calidad"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     }
    ]
   },
@@ -305,17 +317,18 @@
      "acciones": [
       {
        "hora": "08:16",
-       "texto": "Actividad en Marketing"
+       "texto": "Tarea completada"
       },
       {
        "hora": "08:10",
-       "texto": "Actividad en Marketing"
+       "texto": "Tarea completada"
       },
       {
        "hora": "07:57",
-       "texto": "Actividad en Marketing"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "marketing-2",
@@ -331,13 +344,14 @@
      "acciones": [
       {
        "hora": "07:28",
-       "texto": "Actividad en Marketing"
+       "texto": "Tarea completada"
       },
       {
        "hora": "07:28",
-       "texto": "Actividad en Marketing"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     }
    ]
   },
@@ -360,13 +374,14 @@
      "acciones": [
       {
        "hora": "08:13",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       },
       {
        "hora": "07:52",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "datos-2",
@@ -382,9 +397,10 @@
      "acciones": [
       {
        "hora": "23:32",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "datos-3",
@@ -400,13 +416,14 @@
      "acciones": [
       {
        "hora": "08:09",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       },
       {
        "hora": "21:47",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": ""
     },
     {
      "id": "datos-4",
@@ -422,9 +439,10 @@
      "acciones": [
       {
        "hora": "20:27",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       }
-     ]
+     ],
+     "siguiente": ""
     },
     {
      "id": "datos-5",
@@ -434,11 +452,11 @@
      "acciones": [
       {
        "hora": "23:00",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       },
       {
        "hora": "22:58",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       }
      ],
      "estado": "trabajando",
@@ -446,7 +464,8 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T23:00:00+01:00"
+     "actualizado": "2026-12-04T23:00:00+01:00",
+     "siguiente": "Siguiente tarea en cola"
     },
     {
      "id": "datos-6",
@@ -456,11 +475,11 @@
      "acciones": [
       {
        "hora": "21:29",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       },
       {
        "hora": "21:28",
-       "texto": "Actividad en Datos"
+       "texto": "Tarea completada"
       }
      ],
      "estado": "trabajando",
@@ -468,7 +487,8 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-04T21:34:00+01:00"
+     "actualizado": "2026-12-04T21:34:00+01:00",
+     "siguiente": "Siguiente tarea en cola"
     }
    ]
   }
