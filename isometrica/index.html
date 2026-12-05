@@ -52,7 +52,7 @@ header{padding:calc(env(safe-area-inset-top) + 18px) 0 4px}
 .av{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 16px Georgia,serif;color:#fff;background:var(--a);flex:none;position:relative}
 .av:after{content:"";position:absolute;right:-1px;bottom:-1px;width:13px;height:13px;border-radius:50%;background:var(--c);border:2px solid var(--bg2)}
 .bd{display:block;font:700 13px system-ui;letter-spacing:.02em;text-transform:uppercase;color:var(--c)}
-.rw{margin-top:12px;font-size:15px}.rw .l{display:block;color:var(--mu);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+.avs{margin:10px 0 0;font-size:14px;line-height:1.45;color:var(--mu)}.avs p{margin:4px 0}.avs b{color:var(--gold)}.hl li{display:block}.hl .eq{color:var(--mu);font-size:13.5px;font-weight:700;margin-right:6px}.rw{margin-top:12px;font-size:15px}.rw .l{display:block;color:var(--mu);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
 .rw ul{list-style:none;margin:2px 0 0;padding:0}.rw li{padding:6px 0;border-bottom:1px dashed var(--line)}.rw li time{color:var(--gold);font-weight:700;margin-right:6px}
 .pg{height:8px;border-radius:99px;background:var(--bg);margin-top:12px;overflow:hidden;border:1px solid var(--line)}.pg i{display:block;height:100%;background:linear-gradient(90deg,var(--c),var(--g1));border-radius:99px}
 .pm{display:flex;justify-content:space-between;color:var(--mu);font-size:13.5px;margin-top:6px}
@@ -70,6 +70,7 @@ textarea{width:100%;min-height:90px;margin-top:8px;background:var(--card);color:
 <div class="top"><div class="brand"><div class="logo">A</div><div><b>Aulabrava</b><span>Oficina</span></div></div><div class="clock" id="clock">--:--:--</div></div>
 <div class="row0"><div class="live old" id="live"><i></i><span>Cargando datos…</span></div>
 <button class="ask" onclick="askCoord()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>Preguntar a Coordinación</button></div>
+<div id="avisos" class="avs"></div>
 <div class="kp" id="kp"></div>
 </div></header>
 <main class="w"><div class="lay"><div class="rooms" id="rooms"></div>
@@ -93,6 +94,9 @@ const st=e=>stale(e)?"inactivo":e.estado;
 const lbl=e=>stale(e)?"Sin actividad desde "+hm(e.actualizado):L[e.estado]+" · "+hm(e.actualizado);
 let D=null,sel=null,selRoom=null,rooms=[],still=matchMedia("(prefers-reduced-motion:reduce)").matches;
 const all=()=>D.departamentos.flatMap(d=>d.equipos);
+const TD=()=>String(D&&D.actualizado||"").slice(0,10);
+const hoyN=e=>(e.hecho_hoy||[]).filter(h=>h.fecha===TD()).length;
+const ORDD=(a,b)=>(b.orden||0)-(a.orden||0);
 const avc=id=>{const i=all().findIndex(e=>e.id===id);return"hsl("+((Math.max(i,0)*47)%360)+",52%,40%)"};
 const SKIN=["#f3c9a0","#e0a877","#c68a5c","#8d5a3b","#f6d7b8"],HAIR=["#2b1b0e","#6b3f1d","#caa043","#a83a2a","#1c1c24","#6a3cd0"];
 /* ===== isometric renderer ===== */
@@ -162,14 +166,14 @@ function desk(r,it,t){const g=r.g,e=it.e,s=st(e),col=HX[s],h=hash(e.id),skin=SKI
  r.hit.push({id:e.id,x:c[0],y:c[1]-8,rx:32,ry:36})}
 /* ===== UI ===== */
 function render(){
- const A=all(),n=k=>A.filter(e=>st(e)===k).length,tot=A.length,acts=A.reduce((s,e)=>s+((e.acciones||[]).length),0);
+ const A=all(),n=k=>A.filter(e=>st(e)===k).length,tot=A.length,acts=A.reduce((s,e)=>s+hoyN(e),0);
  const kp=(v,l,f,c)=>`<div class="k" style="--c:${c}"><b>${v}</b><span>${l}</span><small>${f}</small></div>`;
- let K=kp(tot,"Equipos","En la oficina","var(--gold)")+kp(n("trabajando"),"Trabajando","Con tarea en marcha","var(--ok)")+kp(n("espera"),"En espera","Sin tarea ahora","var(--wt)")+kp(n("inactivo"),"Sin actividad","Dato de hace más de 1 h","var(--ia)")+kp(acts,"Tareas recientes","Acciones registradas","var(--gold)");
+ let K=kp(tot,"Equipos","En la oficina","var(--gold)")+kp(n("trabajando"),"Trabajando","Con tarea en marcha","var(--ok)")+kp(n("espera"),"En espera","Sin tarea ahora","var(--wt)")+kp(n("inactivo"),"Sin actividad","Dato de hace más de 1 h","var(--ia)")+kp(acts,"Hechas hoy","Solo las de hoy","var(--gold)");
  if(n("revision"))K+=kp(n("revision"),"En revisión","Pasando control","var(--rv)");if(n("bloqueado"))K+=kp(n("bloqueado"),"Bloqueado","Necesita ayuda","var(--bl)");
  document.getElementById("kp").innerHTML=K;
  const box=document.getElementById("rooms");
- box.innerHTML=D.departamentos.map((dp,i)=>{const w=dp.equipos.slice().sort((a,b)=>ORD[st(a)]-ORD[st(b)])[0],s=st(w),na=dp.equipos.reduce((q,e)=>q+(e.acciones||[]).length,0);
-  return `<section class="rm" data-i="${i}" style="animation-delay:${i*60}ms"><div class="rh"><div><h2>${esc(dp.nombre)}</h2><small>${dp.equipos.length} equipos · ${na} tareas recientes</small></div><span class="pl" style="--c:${CV[s]}">${L[s]}</span></div><canvas width="${W*2}" height="${H*2}"></canvas></section>`}).join("");
+ box.innerHTML=D.departamentos.map((dp,i)=>{const w=dp.equipos.slice().sort((a,b)=>ORD[st(a)]-ORD[st(b)])[0],s=st(w),na=dp.equipos.reduce((q,e)=>q+hoyN(e),0);
+  return `<section class="rm" data-i="${i}" style="animation-delay:${i*60}ms"><div class="rh"><div><h2>${esc(dp.nombre)}</h2><small>${dp.equipos.length} equipos · ${na} hechas hoy</small></div><span class="pl" style="--c:${CV[s]}">${L[s]}</span></div><canvas width="${W*2}" height="${H*2}"></canvas></section>`}).join("");
  rooms=[...box.querySelectorAll(".rm")].map(el=>{const cv=el.querySelector("canvas"),g=cv.getContext("2d");g.scale(2,2);return{el,cv,g,dp:D.departamentos[+el.dataset.i],i:+el.dataset.i,hit:[],drawn:false,vis:true}});
  rooms.forEach(r=>{io.observe(r.cv);r.cv._r=r;drawRoom(r,0);r.el.addEventListener("click",ev=>{const b=r.cv.getBoundingClientRect();let hit=null;if(ev.target===r.cv){const x=(ev.clientX-b.left)/b.width*W,y=(ev.clientY-b.top)/b.height*H;let best=1e9;r.hit.forEach(h=>{const d=Math.hypot((x-h.x)/h.rx,(y-h.y)/h.ry);if(d<1&&d<best){best=d;hit=h.id}})}
   openSheet(hit||r.dp.equipos[0].id)})});agentList();
@@ -187,10 +191,11 @@ function openSheet(id){const e=all().find(x=>x.id===id);if(!e)return;sel=id;cons
  <div class="room">${esc(dp.nombre)} · equipo de ${dp.equipos.length}</div>
  <div class="tabs">${dp.equipos.map(x=>`<button class="tab ${x.id===id?"on":""}" onclick="openSheet('${esc(x.id)}')">${esc(x.nombre)}</button>`).join("")}</div>
  <div class="th"><div class="av" style="--a:${avc(e.id)};--c:${CV[s]}">${esc(ini(e.nombre))}</div><div><h3>${esc(e.nombre)}${dp.equipos[0].id===id?' <small style="font:600 13px system-ui;color:var(--gold)">Líder de sala</small>':""}</h3><span class="bd">${lbl(e)}</span></div></div>
- ${row("Tarea",esc(e.tarea||"—"))}
+ ${row("Ahora",esc(e.ahora_exacto||e.ahora||e.tarea||"—"))}
+ ${row("Siguiente",esc(e.siguiente_accion||e.siguiente||"—")+(e.siguiente_hora?" · <b>"+esc(e.siguiente_hora)+"</b>":""))}
  ${p!=null?`<div class="pg"><i style="width:${Math.max(0,Math.min(100,p))}%"></i></div><div class="pm"><span>Progreso estimado</span><span>${Math.round(p)}%</span></div>`:""}
  ${e.fin_previsto?row("Fin previsto",fmt(e.fin_previsto)):""}${row("Último resultado",esc(e.ultimo_resultado))}
- ${row("Últimas acciones",`<ul>${(e.acciones||[]).slice(0,3).map(a=>`<li><time>${esc(a.hora)}</time>${esc(a.texto)}</li>`).join("")||"<li>Sin acciones registradas</li>"}</ul>`)}
+ ${row("Hecho hoy",`<ul class="hl">${(e.hecho_hoy||[]).slice().sort(ORDD).map(a=>`<li><time>${esc(a.hora)}</time><span class="eq">${esc(a.equipo||e.nombre)}</span>${esc(a.texto)}</li>`).join("")||"<li>Sin tareas registradas todavía</li>"}</ul>`)}
  ${row("Dato de las",fmt(e.actualizado))}
  ${/^https:\/\//.test(e.informe_url||"")?row("Informe",`<a href="${esc(e.informe_url)}" target="_blank" rel="noopener">Abrir último informe</a>`):""}
  <div class="rw"><span class="l">Preguntar a ${esc(e.nombre)}</span><textarea id="qt" placeholder="Escribe tu pregunta…"></textarea><button class="sb" id="qb" disabled onclick="ask('${esc(e.id)}')">Copiar o compartir</button><p style="color:var(--mu);font-size:13.5px;margin:8px 0 0">No se envía a nadie: solo prepara el texto y lo envías tú.</p></div></div>`;
@@ -202,7 +207,7 @@ function ask(id){const e=all().find(x=>x.id===id),t=(document.getElementById("qt
 document.addEventListener("click",ev=>{const q=ev.target.closest(".qi");if(q)openSheet(q.dataset.id)});
 document.addEventListener("keydown",ev=>{if(ev.key==="Escape")closeSheet()});
 function tick(){document.getElementById("clock").textContent=new Date().toLocaleTimeString("es-ES",{timeZone:"Europe/Madrid"});const f=document.getElementById("live");if(!D)return;const m=Math.max(0,Math.round((Date.now()-new Date(D.actualizado))/60000));
- f.innerHTML=`<i></i><span>${NIGHT()?"Noche":"Día"} · Datos de las <b>${hm(D.actualizado)}</b> · ${m<60?"hace "+m+" min":"hace "+Math.floor(m/60)+" h "+m%60+" min"}${m>30?" · pueden estar desactualizados":""}</span>`;f.className="live"+(m>30?" old":"")}
-function load(){fetch("../datos.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{const ch=!D||JSON.stringify(d)!==JSON.stringify(D);D=d;if(ch&&!sel)render();tick()}).catch(()=>{document.getElementById("live").innerHTML="<i></i><span>Sin conexión con datos.json</span>"})}
-load();setInterval(load,20000);setInterval(tick,1000);setInterval(()=>{if(D&&!sel)render()},60000);requestAnimationFrame(frame);
+ f.innerHTML=`<i></i><span>${NIGHT()?"Noche":"Día"}${hm(D.actualizado)?" · Datos de las <b>"+hm(D.actualizado)+"</b>":""} · ${m<60?"hace "+m+" min":"hace "+Math.floor(m/60)+" h "+m%60+" min"}${m>30?" · pueden estar desactualizados":""}</span>`;f.className="live"+(m>30?" old":"")}
+function load(){fetch("../datos.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{const ch=!D||JSON.stringify(d)!==JSON.stringify(D);D=d;document.getElementById("avisos").innerHTML=(d.aviso?`<p>${esc(d.aviso)}</p>`:"")+(d.nota_hecho?`<p>${esc(d.nota_hecho)}</p>`:"");if(ch&&!sel)render();tick()}).catch(()=>{document.getElementById("live").innerHTML="<i></i><span>Sin conexión con datos.json</span>"})}
+tick();load();setInterval(load,20000);setInterval(tick,1000);setInterval(()=>{if(D&&!sel)render()},60000);requestAnimationFrame(frame);
 </script></body></html>
