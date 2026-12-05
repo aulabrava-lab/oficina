@@ -29,11 +29,21 @@ h2.dp{font:600 14px system-ui;letter-spacing:.14em;text-transform:uppercase;colo
 .dz{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--zz);border-radius:14px}.dz summary{list-style:none;cursor:pointer;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px}.dz summary::-webkit-details-marker{display:none}
 .dz .dn{font:600 18px Georgia,serif}.dz .dl{color:var(--mu);font-size:14.5px;text-align:right}.dz summary:after{content:"+";color:var(--gold);font:700 22px system-ui;margin-left:6px}.dz[open] summary:after{content:"−"}
 .dz .t{border:0;border-top:1px dashed var(--line);border-radius:0 0 14px 14px;background:transparent}
+.tabs{display:flex;gap:8px;margin:12px 0 4px;overflow-x:auto;-webkit-overflow-scrolling:touch}.tabs button{flex:1 0 auto;min-height:48px;padding:0 20px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--tx);font:700 16px system-ui;cursor:pointer}.tabs button[aria-selected=true]{background:var(--gold);color:#10182c;border-color:var(--gold)}
+.hid{display:none!important}
+.td{font:600 14px system-ui;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:22px 0 10px}
+.tg{display:grid;gap:12px;grid-template-columns:1fr}@media(min-width:760px){.tg{grid-template-columns:1fr 1fr}}
+.tc{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:18px;padding:16px}
+.tc .tt{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px}.tc time{font:700 15px ui-monospace,Menlo,monospace;color:var(--gold);background:#0f1730;border:1px solid var(--line);border-radius:10px;padding:4px 10px}
+.tc h3{margin:0 0 10px;font:600 22px Georgia,serif;line-height:1.2}
+.tc .bx{border-radius:12px;padding:10px 12px;margin:0 0 8px;background:#101a30}.tc .bx h4{margin:0 0 3px;font:700 12.5px system-ui;letter-spacing:.14em;color:var(--gold)}.tc .bx p{margin:0;font-size:17px}
+.tc .ac{border:1px solid var(--c)}
 .mo{color:var(--mu);font-size:15px}.none{color:var(--mu)}
 </style></head><body><header><div class="w"><div class="top"><div class="brand"><div class="logo">A</div><div><b>Aulabrava</b><span>Oficina</span></div></div><div class="clock" id="clock">--:--:--</div></div>
+<div class="tabs" role="tablist"><button role="tab" id="tb-eq" aria-selected="true" onclick="setT('eq')">Equipos</button><button role="tab" id="tb-td" aria-selected="false" onclick="setT('td')">Tendencias e ideas</button></div>
 <div class="sum" id="sum"></div><p class="upd" id="upd">Cargando…</p><p class="nota" id="nota"></p>
 <div class="flt"><button data-f="todos" aria-pressed="true" onclick="setF('todos')">Todos</button><button data-f="trab" aria-pressed="false" onclick="setF('trab')">Trabajando</button><button data-f="zz" aria-pressed="false" onclick="setF('zz')">Dormidos</button></div></div></header>
-<main class="w" id="list"></main><script>const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+<main class="w" id="list"></main><main class="w hid" id="tend"></main><script>const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const hm=s=>{const d=new Date(s);return isNaN(d)?"":d.toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Madrid"})};
 const nowMin=()=>{const p=new Date().toLocaleTimeString("es-ES",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Europe/Madrid"}).split(":");return +p[0]*60+ +p[1]};
 const stale=e=>(Date.now()-new Date(e.actualizado))/60000>60;
@@ -41,7 +51,7 @@ const zz=e=>stale(e)||e.estado==="espera";
 const SC=e=>zz(e)?"var(--zz)":e.estado==="bloqueado"?"var(--bl)":e.estado==="revision"?"var(--rv)":"var(--ok)";
 const SL=e=>zz(e)?"Dormido":e.estado==="bloqueado"?"Bloqueado":e.estado==="revision"?"Revisando":"Trabajando";
 function inWin(h){const m=/^(\d+):(\d+)/.exec(h||"");if(!m)return false;const v=+m[1]*60+ +m[2],n=nowMin();return n>=1320?(v>=1320&&v<=n):(v>=1320||v<=n)}
-let D=null,F="todos";const OPEN=new Set();document.addEventListener("toggle",ev=>{const d=ev.target;if(d.classList&&d.classList.contains("dz")){d.open?OPEN.add(d.dataset.id):OPEN.delete(d.dataset.id)}},true);
+let D=null,F="todos",T="eq";const OPEN=new Set();document.addEventListener("toggle",ev=>{const d=ev.target;if(d.classList&&d.classList.contains("dz")){d.open?OPEN.add(d.dataset.id):OPEN.delete(d.dataset.id)}},true);
 const FR=["22-00","00-02","02-04","04-06","06-08","08-10"];
 const fl=k=>k.replace("-"," a ").replace(/(\d+)/g,n=>+n+"h").replace(/h(?= a)/,"h");
 const items=t=>{const o=[];let pt="";String(t||"").split(/;\s*/).filter(Boolean).forEach(x=>{const m=/^(\d+:\d+)\s/.exec(x);if(m){pt=m[1];o.push(x)}else o.push(pt?pt+" "+x:x)});return o};
@@ -62,7 +72,15 @@ function render(){if(!D)return;const A=D.departamentos.flatMap(d=>d.equipos),w=A
  document.getElementById("sum").innerHTML=`<div class="sm ok"><b>${w}</b><span>Trabajando</span></div><div class="sm zz"><b>${d}</b><span>Dormidos</span></div><div class="sm"><b>${n}</b><span>Hechas hoy</span></div>`;document.getElementById("nota").textContent="Cada equipo: qué hace ahora, su siguiente acción con hora estimada y lo hecho hoy con hora. Las horas estimadas no son compromisos. No es telemetría en directo.";
  document.getElementById("upd").textContent="Datos de las "+hm(D.actualizado);
  document.getElementById("list").innerHTML=D.departamentos.map(dp=>{const es=dp.equipos.filter(e=>F==="todos"||(F==="trab"?!zz(e):zz(e))),w=es.filter(e=>!zz(e)),z=es.filter(zz);return es.length?`<h2 class="dp">${esc(dp.nombre)}</h2>${w.length?`<div class="grid">${w.map(card).join("")}</div>`:""}${z.length?`<div class="dzs">${z.map(e=>`<details class="dz" data-id="${esc(e.id)}"${OPEN.has(e.id)?" open":""}><summary><span class="dn">${esc(e.nombre)}</span><span class="dl">última ${hm(e.actualizado)}</span></summary>${card(e)}</details>`).join("")}</div>`:""}`:""}).join("")||'<p class="none">Ningún equipo en este filtro.</p>'}
+const TC=s=>/prueba/i.test(s)?"#60a5fa":/descart/i.test(s)?"#c4a1b0":"#e8c872";
+const FD=f=>{const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(f||"");if(!m)return esc(f);const d=new Date(Date.UTC(+m[1],+m[2]-1,+m[3],12));return esc(d.toLocaleDateString("es-ES",{day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Madrid"}))};
+function rtend(){const L=(D&&D.tendencias)||[];const nt=D&&D.nota_tendencias;let h=nt?`<p class="nota">${esc(nt)}</p>`:"";
+ if(!L.length){document.getElementById("tend").innerHTML=h+'<p class="none">Todavía no hay tendencias registradas.</p>';return}
+ const days=[...new Set(L.map(x=>x.fecha))].sort().reverse();
+ h+=days.map(f=>{const it=L.filter(x=>x.fecha===f).sort((a,b)=>String(b.hora).localeCompare(String(a.hora)));return `<h2 class="td">${FD(f)}</h2><div class="tg">${it.map(x=>`<article class="tc" style="--c:${TC(x.estado)}"><div class="tt"><time>${esc(x.hora)}</time><span class="ch">${esc(x.estado)}</span></div><h3>${esc(x.tema)}</h3><div class="bx"><h4>HALLAZGO</h4><p>${esc(x.hallazgo)}</p></div><div class="bx ac"><h4>ACCIÓN</h4><p>${esc(x.accion)}</p></div></article>`).join("")}</div>`}).join("");
+ document.getElementById("tend").innerHTML=h}
+function setT(t){T=t;const td=t==="td";document.getElementById("tb-eq").setAttribute("aria-selected",!td);document.getElementById("tb-td").setAttribute("aria-selected",td);["sum","nota"].forEach(i=>document.getElementById(i).classList.toggle("hid",td));document.querySelector(".flt").classList.toggle("hid",td);document.getElementById("list").classList.toggle("hid",td);document.getElementById("tend").classList.toggle("hid",!td);if(td)rtend();window.scrollTo(0,0)}
 function setF(f){F=f;document.querySelectorAll(".flt button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===f));render()}
 setInterval(()=>{document.getElementById("clock").textContent=new Date().toLocaleTimeString("es-ES",{timeZone:"Europe/Madrid"})},1000);setInterval(render,60000);
-function load(){fetch("datos.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{document.getElementById("upd").textContent="Sin conexión con los datos"})}
+function load(){fetch("datos.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{D=d;render();if(T==="td")rtend()}).catch(()=>{document.getElementById("upd").textContent="Sin conexión con los datos"})}
 load();setInterval(load,60000);</script></body></html>
