@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T07:53:00+01:00",
+ "actualizado": "2026-12-05T08:08:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -272,14 +272,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:45:00+01:00",
+     "actualizado": "2026-12-05T07:57:00+01:00",
      "acciones": [
       {
-       "hora": "07:45",
+       "hora": "07:57",
        "texto": "Actividad en Calidad"
       },
       {
-       "hora": "07:40",
+       "hora": "07:45",
        "texto": "Actividad en Calidad"
       }
      ]
@@ -301,18 +301,18 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T07:45:00+01:00",
+     "actualizado": "2026-12-05T08:06:00+01:00",
      "acciones": [
       {
+       "hora": "08:06",
+       "texto": "Actividad en Marketing"
+      },
+      {
+       "hora": "07:57",
+       "texto": "Actividad en Marketing"
+      },
+      {
        "hora": "07:45",
-       "texto": "Actividad en Marketing"
-      },
-      {
-       "hora": "07:40",
-       "texto": "Actividad en Marketing"
-      },
-      {
-       "hora": "07:52",
        "texto": "Actividad en Marketing"
       }
      ]
