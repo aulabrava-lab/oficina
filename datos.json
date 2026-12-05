@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado": "2026-12-05T18:33:00+01:00",
+  "actualizado": "2026-12-05T17:55:00+01:00",
   "departamentos": [
     {
       "id": "direccion",
@@ -17,7 +17,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:31:00+01:00",
+          "actualizado": "2026-12-05T17:52:00+01:00",
           "acciones": [
             {
               "hora": "09:03",
@@ -41,7 +41,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:31:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:52:00+01:00",
           "hecho_hoy": [
             {
               "hora": "22:09",
@@ -63,7 +63,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:29:00+01:00",
+          "actualizado": "2026-12-05T17:52:00+01:00",
           "acciones": [
             {
               "hora": "08:50",
@@ -87,7 +87,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:29:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:52:00+01:00",
           "hecho_hoy": [
             {
               "hora": "07:27",
@@ -100,7 +100,7 @@
           ],
           "ahora_exacto": "Trabajando en una tarea del equipo",
           "siguiente_accion": "Siguiente tarea en cola",
-          "siguiente_hora": "19:20",
+          "siguiente_hora": "17:15",
           "fuente_detalle": "Detalle real solo en la versión privada"
         },
         {
@@ -113,7 +113,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:19:00+01:00",
+          "actualizado": "2026-12-05T17:45:00+01:00",
           "acciones": [
             {
               "hora": "06:12",
@@ -133,7 +133,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:19:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:45:00+01:00",
           "hecho_hoy": [
             {
               "hora": "06:12",
@@ -142,7 +142,7 @@
           ],
           "ahora_exacto": "Trabajando en una tarea del equipo",
           "siguiente_accion": "Siguiente tarea en cola",
-          "siguiente_hora": "19:00",
+          "siguiente_hora": "",
           "fuente_detalle": "Detalle real solo en la versión privada"
         },
         {
@@ -155,7 +155,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:31:00+01:00",
+          "actualizado": "2026-12-05T17:52:00+01:00",
           "acciones": [
             {
               "hora": "22:23",
@@ -179,7 +179,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:31:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:52:00+01:00",
           "hecho_hoy": [
             {
               "hora": "22:23",
@@ -205,7 +205,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:31:00+01:00",
+          "actualizado": "2026-12-05T17:52:00+01:00",
           "acciones": [
             {
               "hora": "23:32",
@@ -229,7 +229,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:31:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:52:00+01:00",
           "hecho_hoy": [
             {
               "hora": "22:24",
@@ -254,7 +254,7 @@
           ],
           "ahora_exacto": "Trabajando en una tarea del equipo",
           "siguiente_accion": "Siguiente tarea en cola",
-          "siguiente_hora": "",
+          "siguiente_hora": "17:00",
           "fuente_detalle": "Detalle real solo en la versión privada"
         }
       ]
@@ -274,7 +274,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:31:00+01:00",
+          "actualizado": "2026-12-05T17:52:00+01:00",
           "acciones": [
             {
               "hora": "11:18",
@@ -302,7 +302,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:31:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:52:00+01:00",
           "hecho_hoy": [
             {
               "hora": "22:45",
@@ -457,14 +457,14 @@
         {
           "id": "producto-2",
           "nombre": "Producto 2",
-          "estado": "espera",
-          "tarea": "En espera de nueva tarea",
-          "corta": "En espera de nueva tarea",
+          "estado": "trabajando",
+          "tarea": "Trabajando en una tarea del equipo",
+          "corta": "Trabajando en una tarea del equipo",
           "fin_previsto": "",
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:00:00+01:00",
+          "actualizado": "2026-12-05T17:51:00+01:00",
           "acciones": [
             {
               "hora": "18:01",
@@ -475,7 +475,7 @@
               "texto": "Tarea completada"
             }
           ],
-          "siguiente": "",
+          "siguiente": "Siguiente tarea en cola",
           "historial": {
             "22-00": "",
             "00-02": "",
@@ -485,13 +485,13 @@
             "08-10": "",
             "10-12": ""
           },
-          "ahora": "En espera de nueva tarea",
-          "en_1h": "Estimación: sin tarea prevista",
-          "en_bucle": false,
-          "ultimo_ciclo": "2026-12-05T18:00:00+01:00",
+          "ahora": "Trabajando en una tarea del equipo",
+          "en_1h": "Estimación: siguiente tarea en cola",
+          "en_bucle": true,
+          "ultimo_ciclo": "2026-12-05T17:51:00+01:00",
           "hecho_hoy": [],
-          "ahora_exacto": "En espera de nueva tarea",
-          "siguiente_accion": "",
+          "ahora_exacto": "Trabajando en una tarea del equipo",
+          "siguiente_accion": "Siguiente tarea en cola",
           "siguiente_hora": "",
           "fuente_detalle": "Detalle real solo en la versión privada"
         },
@@ -505,7 +505,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:31:00+01:00",
+          "actualizado": "2026-12-05T17:43:00+01:00",
           "acciones": [
             {
               "hora": "09:03",
@@ -529,7 +529,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:31:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:43:00+01:00",
           "hecho_hoy": [
             {
               "hora": "08:58",
@@ -558,7 +558,7 @@
           ],
           "ahora_exacto": "Trabajando en una tarea del equipo",
           "siguiente_accion": "Siguiente tarea en cola",
-          "siguiente_hora": "",
+          "siguiente_hora": "17:00",
           "fuente_detalle": "Detalle real solo en la versión privada"
         }
       ]
@@ -615,7 +615,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:18:00+01:00",
+          "actualizado": "2026-12-05T17:44:00+01:00",
           "acciones": [
             {
               "hora": "09:19",
@@ -639,7 +639,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:18:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:44:00+01:00",
           "hecho_hoy": [
             {
               "hora": "09:18",
@@ -664,7 +664,7 @@
           ],
           "ahora_exacto": "Trabajando en una tarea del equipo",
           "siguiente_accion": "Siguiente tarea en cola",
-          "siguiente_hora": "",
+          "siguiente_hora": "18:00",
           "fuente_detalle": "Detalle real solo en la versión privada"
         },
         {
@@ -677,7 +677,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:31:00+01:00",
+          "actualizado": "2026-12-05T17:48:00+01:00",
           "acciones": [
             {
               "hora": "18:01",
@@ -697,7 +697,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:31:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:48:00+01:00",
           "hecho_hoy": [
             {
               "hora": "12:56",
@@ -754,7 +754,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:31:00+01:00",
+          "actualizado": "2026-12-05T17:52:00+01:00",
           "acciones": [
             {
               "hora": "11:18",
@@ -782,7 +782,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:31:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:52:00+01:00",
           "hecho_hoy": [
             {
               "hora": "22:28",
@@ -971,7 +971,7 @@
           ],
           "ahora_exacto": "Trabajando en una tarea del equipo",
           "siguiente_accion": "Siguiente tarea en cola",
-          "siguiente_hora": "",
+          "siguiente_hora": "18:00",
           "fuente_detalle": "Detalle real solo en la versión privada"
         }
       ]
@@ -991,7 +991,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:31:00+01:00",
+          "actualizado": "2026-12-05T17:46:00+01:00",
           "acciones": [
             {
               "hora": "11:02",
@@ -1015,7 +1015,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:31:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:46:00+01:00",
           "hecho_hoy": [
             {
               "hora": "07:39",
@@ -1049,7 +1049,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:29:00+01:00",
+          "actualizado": "2026-12-05T17:52:00+01:00",
           "acciones": [
             {
               "hora": "11:02",
@@ -1073,7 +1073,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:29:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:52:00+01:00",
           "hecho_hoy": [
             {
               "hora": "13:53",
@@ -1122,7 +1122,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:23:00+01:00",
+          "actualizado": "2026-12-05T17:49:00+01:00",
           "acciones": [
             {
               "hora": "11:18",
@@ -1146,7 +1146,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:23:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:49:00+01:00",
           "hecho_hoy": [
             {
               "hora": "22:17",
@@ -1201,21 +1201,21 @@
         {
           "id": "datos-2",
           "nombre": "Datos 2",
-          "estado": "trabajando",
-          "tarea": "Trabajando en una tarea del equipo",
-          "corta": "Trabajando en una tarea del equipo",
+          "estado": "espera",
+          "tarea": "En espera de nueva tarea",
+          "corta": "En espera de nueva tarea",
           "fin_previsto": "",
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:30:00+01:00",
+          "actualizado": "2026-12-05T16:38:00+01:00",
           "acciones": [
             {
               "hora": "23:32",
               "texto": "Tarea completada"
             }
           ],
-          "siguiente": "Siguiente tarea en cola",
+          "siguiente": "",
           "historial": {
             "22-00": "23:32 Tarea completada",
             "00-02": "",
@@ -1225,22 +1225,18 @@
             "08-10": "",
             "10-12": ""
           },
-          "ahora": "Trabajando en una tarea del equipo",
-          "en_1h": "Estimación: siguiente tarea en cola",
-          "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:30:00+01:00",
+          "ahora": "En espera de nueva tarea",
+          "en_1h": "Estimación: sin tarea prevista",
+          "en_bucle": false,
+          "ultimo_ciclo": "2026-12-05T16:38:00+01:00",
           "hecho_hoy": [
             {
               "hora": "23:32",
               "texto": "Tarea completada"
-            },
-            {
-              "hora": "18:06",
-              "texto": "Tarea completada"
             }
           ],
-          "ahora_exacto": "Trabajando en una tarea del equipo",
-          "siguiente_accion": "Siguiente tarea en cola",
+          "ahora_exacto": "En espera de nueva tarea",
+          "siguiente_accion": "",
           "siguiente_hora": "",
           "fuente_detalle": "Detalle real solo en la versión privada"
         },
@@ -1254,7 +1250,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T16:08:00+01:00",
+          "actualizado": "2026-12-05T14:59:00+01:00",
           "acciones": [
             {
               "hora": "08:56",
@@ -1278,7 +1274,7 @@
           "ahora": "En espera de nueva tarea",
           "en_1h": "Estimación: sin tarea prevista",
           "en_bucle": false,
-          "ultimo_ciclo": "2026-12-05T16:08:00+01:00",
+          "ultimo_ciclo": "2026-12-05T14:59:00+01:00",
           "hecho_hoy": [
             {
               "hora": "08:09",
@@ -1286,10 +1282,6 @@
             },
             {
               "hora": "08:36",
-              "texto": "Tarea completada"
-            },
-            {
-              "hora": "16:08",
               "texto": "Tarea completada"
             }
           ],
@@ -1355,7 +1347,7 @@
           "progreso": null,
           "ultimo_resultado": "",
           "informe_url": "",
-          "actualizado": "2026-12-05T18:24:00+01:00",
+          "actualizado": "2026-12-05T17:51:00+01:00",
           "siguiente": "Siguiente tarea en cola",
           "historial": {
             "22-00": "22:58 Tarea completada; 23:00 Tarea completada",
@@ -1369,7 +1361,7 @@
           "ahora": "Trabajando en una tarea del equipo",
           "en_1h": "Estimación: siguiente tarea en cola",
           "en_bucle": true,
-          "ultimo_ciclo": "2026-12-05T18:24:00+01:00",
+          "ultimo_ciclo": "2026-12-05T17:51:00+01:00",
           "hecho_hoy": [
             {
               "hora": "22:58",
@@ -1440,763 +1432,5 @@
   ],
   "nota_franjas": "Historial por franjas de 2 h desde las 22:00 (hora de Madrid): solo lo registrado. 'en_1h' es una estimación, no un compromiso.",
   "modelo": "Estado 'trabajando' solo si hay actividad registrada en los últimos 30 min (ultimo_ciclo); si no, 'espera'. Todos los equipos están en bucle continuo con revisión de seguridad cada 20 min. No es telemetría en directo.",
-  "nota_detalle": "Cada equipo muestra: qué hace ahora, su siguiente acción con hora estimada y lo hecho hoy con hora. Horas estimadas: no son compromisos. No es telemetría en directo.",
-  "backlogs": [
-    {
-      "equipo": "Coordinación",
-      "id": "carmen",
-      "ahora": "Coordina los equipos esta noche",
-      "siguiente": "Reparte las prioridades del día",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "22:09",
-          "texto": "Publica pines de cocina y Navidad tras Calidad"
-        }
-      ],
-      "ultima_actualizacion": "18:31"
-    },
-    {
-      "equipo": "Manager",
-      "id": "manager",
-      "ahora": "Prepara el informe de la tarde",
-      "siguiente": "Revisión de logs",
-      "siguiente_hora": "19:20",
-      "hecho_hoy": [
-        {
-          "hora": "07:27",
-          "texto": "Decide cómo medir y registra una línea nueva"
-        },
-        {
-          "hora": "08:50",
-          "texto": "Envía a los equipos el mandato de trabajo continuo"
-        }
-      ],
-      "ultima_actualizacion": "18:29"
-    },
-    {
-      "equipo": "Evaluador",
-      "id": "evaluador",
-      "ahora": "Revisa backlogs y verifica publicaciones",
-      "siguiente": "Candidatos de cierre",
-      "siguiente_hora": "19:00",
-      "hecho_hoy": [
-        {
-          "hora": "06:12",
-          "texto": "Recibe pedido de reejecutar el ranking"
-        }
-      ],
-      "ultima_actualizacion": "18:19"
-    },
-    {
-      "equipo": "Panel Notion",
-      "id": "panel-notion",
-      "ahora": "Prepara la copia de la quiniela",
-      "siguiente": "Terminar la copia de la quiniela",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "22:23",
-          "texto": "Añade las novedades del día"
-        },
-        {
-          "hora": "17:52",
-          "texto": "Base de 41 cuadernos con PASS"
-        }
-      ],
-      "ultima_actualizacion": "18:31"
-    },
-    {
-      "equipo": "Oficina",
-      "id": "oficina",
-      "ahora": "Actualiza este panel con lo que cada equipo envía",
-      "siguiente": "Reflejar los nuevos mensajes de los equipos",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "22:24",
-          "texto": "Refresca las fichas"
-        },
-        {
-          "hora": "22:30",
-          "texto": "Publica el rediseño móvil"
-        },
-        {
-          "hora": "23:15",
-          "texto": "Empieza el rediseño isométrico"
-        },
-        {
-          "hora": "23:32",
-          "texto": "Publica la versión protegida"
-        },
-        {
-          "hora": "08:36",
-          "texto": "Añade siguiente, ahora y en 1 h a las fichas"
-        }
-      ],
-      "ultima_actualizacion": "18:31"
-    },
-    {
-      "equipo": "Negocio",
-      "id": "negocio",
-      "ahora": "Republica la guía de oposiciones tras aprobar Calidad y aplica fichas SEO a 8 productos",
-      "siguiente": "Crear 5 productos nuevos",
-      "siguiente_hora": "18:48",
-      "hecho_hoy": [
-        {
-          "hora": "22:45",
-          "texto": "Envía un borrador de producto a Calidad"
-        },
-        {
-          "hora": "22:47",
-          "texto": "Aplica correcciones"
-        },
-        {
-          "hora": "22:53",
-          "texto": "Pasa por Calidad un cuaderno de prompts"
-        },
-        {
-          "hora": "22:55",
-          "texto": "Pasa por Calidad dos guías gratis"
-        },
-        {
-          "hora": "23:14",
-          "texto": "Prepara una guía nueva"
-        },
-        {
-          "hora": "23:16",
-          "texto": "Amplía el cuaderno"
-        },
-        {
-          "hora": "07:07",
-          "texto": "Envía cuaderno, guías y kit a Calidad"
-        },
-        {
-          "hora": "07:16",
-          "texto": "Corrige el kit"
-        },
-        {
-          "hora": "07:39",
-          "texto": "El cuaderno espera hueco de publicación"
-        },
-        {
-          "hora": "09:32",
-          "texto": "Confirma qué archivos finales se suben"
-        },
-        {
-          "hora": "09:33",
-          "texto": "Pasa portadas de dos productos por Calidad"
-        },
-        {
-          "hora": "09:51",
-          "texto": "Corrige una cita legal en el kit"
-        },
-        {
-          "hora": "09:52",
-          "texto": "Envía el kit corregido a Calidad"
-        },
-        {
-          "hora": "09:53",
-          "texto": "Prepara auditoría de archivos publicados"
-        },
-        {
-          "hora": "10:03",
-          "texto": "Renombra y resube archivos de un producto"
-        },
-        {
-          "hora": "10:05",
-          "texto": "Sirve la versión revisada"
-        },
-        {
-          "hora": "10:06",
-          "texto": "Regenera la versión imprimible"
-        },
-        {
-          "hora": "10:37",
-          "texto": "Recibe criterio para ordenar la cola del día"
-        },
-        {
-          "hora": "10:37",
-          "texto": "Valida un pack con Calidad"
-        },
-        {
-          "hora": "10:49",
-          "texto": "Decide sustituir el archivo de un kit publicado"
-        },
-        {
-          "hora": "10:50",
-          "texto": "Rehace una guía con correcciones de Calidad"
-        },
-        {
-          "hora": "11:07",
-          "texto": "Edita dos fichas de producto en vivo"
-        },
-        {
-          "hora": "11:08",
-          "texto": "Pasa las ediciones por revisión retroactiva"
-        },
-        {
-          "hora": "11:18",
-          "texto": "Rehace el archivo comprimido de un pack"
-        },
-        {
-          "hora": "11:19",
-          "texto": "Limpia metadatos de ocho PDF"
-        },
-        {
-          "hora": "11:20",
-          "texto": "Restaura títulos y recibe PASS"
-        },
-        {
-          "hora": "15:59",
-          "texto": "Envía a Calidad el dossier de 9 productos"
-        },
-        {
-          "hora": "16:00",
-          "texto": "Verifica un código promocional"
-        },
-        {
-          "hora": "16:02",
-          "texto": "Limpia los PDF de siete productos"
-        },
-        {
-          "hora": "16:12",
-          "texto": "Crea un producto y una guía nueva"
-        },
-        {
-          "hora": "16:18",
-          "texto": "Crea otro producto"
-        },
-        {
-          "hora": "16:22",
-          "texto": "Prepara un zip limpio"
-        },
-        {
-          "hora": "16:28",
-          "texto": "Completa ficha, portada y miniatura de un producto"
-        },
-        {
-          "hora": "16:31",
-          "texto": "Publica 5 fichas verificadas en vivo"
-        },
-        {
-          "hora": "17:51",
-          "texto": "Republica la guía de oposiciones con PASS"
-        },
-        {
-          "hora": "17:53",
-          "texto": "Aplica las fichas SEO de 8 productos"
-        }
-      ],
-      "ultima_actualizacion": "18:31"
-    },
-    {
-      "equipo": "Contéstalo",
-      "id": "contestalo",
-      "ahora": "Regenera el informe de prompts corregido",
-      "siguiente": "Entregar el informe a Calidad",
-      "siguiente_hora": "",
-      "hecho_hoy": [],
-      "ultima_actualizacion": "18:00"
-    },
-    {
-      "equipo": "Plantillas Notion",
-      "id": "plantillas-notion",
-      "ahora": "Espera el visto bueno de Calidad sobre un PDF",
-      "siguiente": "",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "08:58",
-          "texto": "Captura de una plantilla"
-        },
-        {
-          "hora": "09:23",
-          "texto": "Prueba de duplicado"
-        },
-        {
-          "hora": "10:29",
-          "texto": "Aprueba el texto de la ficha"
-        },
-        {
-          "hora": "12:32",
-          "texto": "Verifica iconos y textos"
-        },
-        {
-          "hora": "15:03",
-          "texto": "PDF v1 (con fallo)"
-        },
-        {
-          "hora": "15:05",
-          "texto": "PDF v2"
-        }
-      ],
-      "ultima_actualizacion": "18:31"
-    },
-    {
-      "equipo": "Imprimibles",
-      "id": "imprimibles",
-      "ahora": "Sin reporte desde 15:00",
-      "siguiente": "",
-      "siguiente_hora": "",
-      "hecho_hoy": [],
-      "ultima_actualizacion": "15:00"
-    },
-    {
-      "equipo": "Radar",
-      "id": "radar",
-      "ahora": "Decide qué promocionar con las 3 piezas nuevas aprobadas",
-      "siguiente": "Definir qué promocionar",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "09:18",
-          "texto": "Corrige tres webs SEO de negocios locales"
-        },
-        {
-          "hora": "09:28",
-          "texto": "Segunda versión de una pieza"
-        },
-        {
-          "hora": "09:30",
-          "texto": "Radar de comisiones y tendencias de Pinterest"
-        },
-        {
-          "hora": "15:04",
-          "texto": "Informe sobre límites de una API gratuita"
-        },
-        {
-          "hora": "17:44",
-          "texto": "3 piezas nuevas con PASS"
-        }
-      ],
-      "ultima_actualizacion": "18:18"
-    },
-    {
-      "equipo": "Mini webs",
-      "id": "minis-webs",
-      "ahora": "Revisa el contador en 76 páginas y los recursos publicados",
-      "siguiente": "Seguir con la cola de páginas y recursos",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "12:56",
-          "texto": "Verifica los datos del panel"
-        },
-        {
-          "hora": "14:18",
-          "texto": "Retira un pack de 5 páginas"
-        },
-        {
-          "hora": "14:37",
-          "texto": "Ayudas, licitaciones, servicios y listas RGPD"
-        },
-        {
-          "hora": "14:50",
-          "texto": "Menú de Navidad con alérgenos"
-        },
-        {
-          "hora": "14:59",
-          "texto": "Menú imprimible a una hoja"
-        },
-        {
-          "hora": "15:41",
-          "texto": "Títulos verificados en 200 de 200 páginas de guías"
-        },
-        {
-          "hora": "17:48",
-          "texto": "Verifica el contador en 76 páginas"
-        },
-        {
-          "hora": "17:48",
-          "texto": "Publica 3 PDF en recursos"
-        }
-      ],
-      "ultima_actualizacion": "18:31"
-    },
-    {
-      "equipo": "Calidad",
-      "id": "calidad",
-      "ahora": "Audita en vivo las cifras de las fichas publicadas",
-      "siguiente": "Terminar la auditoría de cifras",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "22:28",
-          "texto": "PASS al diseño de la oficina con arreglos"
-        },
-        {
-          "hora": "22:46",
-          "texto": "Revisa un borrador de producto"
-        },
-        {
-          "hora": "22:47",
-          "texto": "Pide corregir Excel y diseño"
-        },
-        {
-          "hora": "22:55",
-          "texto": "PASS a cuaderno y dos guías gratis"
-        },
-        {
-          "hora": "23:32",
-          "texto": "PASS a la oficina protegida"
-        },
-        {
-          "hora": "07:07",
-          "texto": "Recibe cuaderno, guías y kit"
-        },
-        {
-          "hora": "07:12",
-          "texto": "PASS a tres textos de pines"
-        },
-        {
-          "hora": "07:16",
-          "texto": "Pide dos arreglos en el kit"
-        },
-        {
-          "hora": "07:33",
-          "texto": "Pide retoques al pin de calendarios"
-        },
-        {
-          "hora": "07:40",
-          "texto": "Detecta defecto en un pin publicado"
-        },
-        {
-          "hora": "07:45",
-          "texto": "PASS al pin corregido"
-        },
-        {
-          "hora": "07:57",
-          "texto": "Pide tres retoques al pin del hogar"
-        },
-        {
-          "hora": "08:10",
-          "texto": "Pide corregir el pin de menús"
-        },
-        {
-          "hora": "08:36",
-          "texto": "Pide corregir el pin de hostelería y da PASS a un pack"
-        },
-        {
-          "hora": "09:19",
-          "texto": "Da PASS a una página SEO corregida"
-        },
-        {
-          "hora": "09:22",
-          "texto": "Verifica un pin y una página nueva"
-        },
-        {
-          "hora": "09:33",
-          "texto": "Da PASS a portadas de dos productos"
-        },
-        {
-          "hora": "09:36",
-          "texto": "Da PASS al pin de calendarios"
-        },
-        {
-          "hora": "09:38",
-          "texto": "Revisa un carrusel y una página SEO nueva"
-        },
-        {
-          "hora": "09:50",
-          "texto": "Pide corregir una cita en un kit"
-        },
-        {
-          "hora": "09:52",
-          "texto": "Da PASS a un kit corregido"
-        },
-        {
-          "hora": "09:52",
-          "texto": "Audita archivos de productos publicados"
-        },
-        {
-          "hora": "10:04",
-          "texto": "Detecta un archivo distinto del revisado"
-        },
-        {
-          "hora": "10:05",
-          "texto": "Confirma el archivo corregido"
-        },
-        {
-          "hora": "10:06",
-          "texto": "Revisa textos SEO de 31 páginas"
-        },
-        {
-          "hora": "10:21",
-          "texto": "Pide corregir un pin por ambigüedad"
-        },
-        {
-          "hora": "10:22",
-          "texto": "Revisa textos SEO ya en vivo"
-        },
-        {
-          "hora": "10:24",
-          "texto": "Da PASS al pin corregido"
-        },
-        {
-          "hora": "10:29",
-          "texto": "Revisa una página recién publicada"
-        },
-        {
-          "hora": "10:38",
-          "texto": "Valida varias piezas de contenido"
-        },
-        {
-          "hora": "10:48",
-          "texto": "Detecta un conflicto entre ficha y archivo de un kit"
-        },
-        {
-          "hora": "10:48",
-          "texto": "Pide corregir un pin"
-        },
-        {
-          "hora": "10:50",
-          "texto": "Pide corregir una guía"
-        },
-        {
-          "hora": "11:02",
-          "texto": "Revisa un paquete de cinco guías web"
-        },
-        {
-          "hora": "11:04",
-          "texto": "Da PASS a cuatro guías"
-        },
-        {
-          "hora": "11:07",
-          "texto": "Revisa dos fichas editadas en vivo"
-        },
-        {
-          "hora": "11:18",
-          "texto": "Pide corregir metadatos de un pack"
-        },
-        {
-          "hora": "11:20",
-          "texto": "Da PASS al archivo corregido"
-        },
-        {
-          "hora": "11:24",
-          "texto": "Revisa un ajuste de accesibilidad móvil"
-        },
-        {
-          "hora": "15:13",
-          "texto": "Revisa etiquetas de 37 fichas (siete cambios)"
-        },
-        {
-          "hora": "16:00",
-          "texto": "Lote de 9 productos con fallo de metadatos"
-        },
-        {
-          "hora": "16:02",
-          "texto": "Aprueba con archivos limpios"
-        },
-        {
-          "hora": "16:16",
-          "texto": "Aprueba ficha de un producto y una guía"
-        },
-        {
-          "hora": "16:22",
-          "texto": "Rechaza una portada"
-        },
-        {
-          "hora": "16:29",
-          "texto": "Aprueba otro producto"
-        },
-        {
-          "hora": "17:53",
-          "texto": "PASS a 6 piezas"
-        }
-      ],
-      "ultima_actualizacion": "18:31"
-    },
-    {
-      "equipo": "Marketing",
-      "id": "pinterest",
-      "ahora": "Verifica el SEO de los pines publicados (44 con SEO completo)",
-      "siguiente": "Consultar analíticas de Pinterest",
-      "siguiente_hora": "19:15",
-      "hecho_hoy": [
-        {
-          "hora": "07:39",
-          "texto": "Empieza a publicar pins (34 publicados hoy hasta las 16:14)"
-        },
-        {
-          "hora": "15:09",
-          "texto": "Convierte la cuenta de Pinterest a cuenta de empresa"
-        },
-        {
-          "hora": "16:26",
-          "texto": "Primera consulta de analíticas"
-        },
-        {
-          "hora": "17:46",
-          "texto": "Verifica 44 de 44 pines con SEO completo"
-        }
-      ],
-      "ultima_actualizacion": "18:31"
-    },
-    {
-      "equipo": "SEO",
-      "id": "seo",
-      "ahora": "Audita los pines pendientes de revisión SEO",
-      "siguiente": "Parte de cobertura",
-      "siguiente_hora": "19:00",
-      "hecho_hoy": [
-        {
-          "hora": "13:53",
-          "texto": "Avisa a buscadores de 9 páginas"
-        },
-        {
-          "hora": "14:10",
-          "texto": "Reescribe títulos de páginas en tres versiones"
-        },
-        {
-          "hora": "14:31",
-          "texto": "Audita el sitemap"
-        },
-        {
-          "hora": "14:50",
-          "texto": "Publica un lote de guías"
-        },
-        {
-          "hora": "15:06",
-          "texto": "Mide el contador"
-        },
-        {
-          "hora": "15:51",
-          "texto": "Títulos verificados en 200 de 200 páginas"
-        }
-      ],
-      "ultima_actualizacion": "18:29"
-    },
-    {
-      "equipo": "Amazon",
-      "id": "amazon",
-      "ahora": "Activo (sin frase concreta recibida)",
-      "siguiente": "",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "22:17",
-          "texto": "y 23:54 Rondas de vigilancia sin hallazgos"
-        },
-        {
-          "hora": "00:49",
-          "texto": "y 01:43 Rondas de vigilancia sin hallazgos"
-        },
-        {
-          "hora": "06:15",
-          "texto": "Verifica una fuente"
-        },
-        {
-          "hora": "08:13",
-          "texto": "Revisa un lote de ofertas sin hallazgos"
-        },
-        {
-          "hora": "08:35",
-          "texto": "Revisa 13 ofertas nuevas sin hallazgos"
-        },
-        {
-          "hora": "09:19",
-          "texto": "Revisa 12 ofertas nuevas sin hallazgos"
-        },
-        {
-          "hora": "09:51",
-          "texto": "Revisa 16 ofertas nuevas sin hallazgos"
-        },
-        {
-          "hora": "10:24",
-          "texto": "Revisa 9 ofertas nuevas sin hallazgos"
-        },
-        {
-          "hora": "10:35",
-          "texto": "Revisa 7 ofertas nuevas sin hallazgos"
-        },
-        {
-          "hora": "11:08",
-          "texto": "Revisa 11 ofertas nuevas sin hallazgos"
-        },
-        {
-          "hora": "11:18",
-          "texto": "Revisa 9 ofertas nuevas sin hallazgos"
-        }
-      ],
-      "ultima_actualizacion": "18:23"
-    },
-    {
-      "equipo": "Quiniela",
-      "id": "quiniela",
-      "ahora": "Base de apuestas de prueba aprobada (15 partidos de la jornada)",
-      "siguiente": "",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "23:32",
-          "texto": "Verifica el cierre de la próxima jornada"
-        },
-        {
-          "hora": "18:06",
-          "texto": "Base de apuestas de prueba con PASS (15 partidos)"
-        }
-      ],
-      "ultima_actualizacion": "18:30"
-    },
-    {
-      "equipo": "OSINT",
-      "id": "osint",
-      "ahora": "Parte diario emitido",
-      "siguiente": "",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "08:09",
-          "texto": "Actualiza su rutina del parte diario"
-        },
-        {
-          "hora": "08:36",
-          "texto": "Recibe pedidos de mejora del PDF del parte"
-        },
-        {
-          "hora": "16:08",
-          "texto": "Última acción: parte diario emitido"
-        }
-      ],
-      "ultima_actualizacion": "16:08"
-    },
-    {
-      "equipo": "ICCS",
-      "id": "iccs",
-      "ahora": "Sin reporte desde 14:59",
-      "siguiente": "",
-      "siguiente_hora": "",
-      "hecho_hoy": [],
-      "ultima_actualizacion": "14:59"
-    },
-    {
-      "equipo": "Agenda 50 km",
-      "id": "agenda",
-      "ahora": "Activo (sin frase concreta recibida)",
-      "siguiente": "",
-      "siguiente_hora": "",
-      "hecho_hoy": [
-        {
-          "hora": "22:58",
-          "texto": "Prepara fichas de dos actividades"
-        },
-        {
-          "hora": "23:00",
-          "texto": "Lee un programa oficial de Navidad"
-        }
-      ],
-      "ultima_actualizacion": "18:24"
-    },
-    {
-      "equipo": "Switch",
-      "id": "switch",
-      "ahora": "Sin reporte desde 15:02",
-      "siguiente": "",
-      "siguiente_hora": "",
-      "hecho_hoy": [],
-      "ultima_actualizacion": "15:02"
-    }
-  ]
+  "nota_detalle": "Cada equipo muestra: qué hace ahora, su siguiente acción con hora estimada y lo hecho hoy con hora. Horas estimadas: no son compromisos. No es telemetría en directo."
 }
