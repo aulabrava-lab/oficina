@@ -25,6 +25,10 @@ h2.dp{font:600 14px system-ui;letter-spacing:.14em;text-transform:uppercase;colo
 .tr.e span{font-size:15px}.tr time{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums;margin-right:6px}
 .tr.now div{background:linear-gradient(145deg,#2a2a1a,#1d2640);border:1px solid var(--gold);border-radius:14px;padding:10px 12px}.tr.now b{color:var(--gold)}.tr.now i{background:var(--gold);border-color:var(--gold)}.tr.now span{font-size:18px;font-weight:600}
 .tr.fut div{border:2px dashed #7a8ab0;border-radius:14px;padding:10px 12px;background:transparent}.tr.fut b{color:#c9d3ee}.tr.fut span{font-style:italic;color:#d6def3}.tr.fut i{background:transparent;border-style:dashed}
+.dzs{display:grid;gap:8px;margin-top:10px}@media(min-width:760px){.dzs{grid-template-columns:1fr 1fr}}@media(min-width:1060px){.dzs{grid-template-columns:repeat(3,1fr)}}
+.dz{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--zz);border-radius:14px}.dz summary{list-style:none;cursor:pointer;min-height:48px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 14px}.dz summary::-webkit-details-marker{display:none}
+.dz .dn{font:600 18px Georgia,serif}.dz .dl{color:var(--mu);font-size:14.5px;text-align:right}.dz summary:after{content:"+";color:var(--gold);font:700 22px system-ui;margin-left:6px}.dz[open] summary:after{content:"−"}
+.dz .t{border:0;border-top:1px dashed var(--line);border-radius:0 0 14px 14px;background:transparent}
 .mo{color:var(--mu);font-size:15px}.none{color:var(--mu)}
 </style></head><body><header><div class="w"><div class="top"><div class="brand"><div class="logo">A</div><div><b>Aulabrava</b><span>Oficina</span></div></div><div class="clock" id="clock">--:--:--</div></div>
 <div class="sum" id="sum"></div><p class="upd" id="upd">Cargando…</p><p class="nota" id="nota"></p>
@@ -37,10 +41,10 @@ const zz=e=>stale(e)||e.estado==="espera";
 const SC=e=>zz(e)?"var(--zz)":e.estado==="bloqueado"?"var(--bl)":e.estado==="revision"?"var(--rv)":"var(--ok)";
 const SL=e=>zz(e)?"Dormido":e.estado==="bloqueado"?"Bloqueado":e.estado==="revision"?"Revisando":"Trabajando";
 function inWin(h){const m=/^(\d+):(\d+)/.exec(h||"");if(!m)return false;const v=+m[1]*60+ +m[2],n=nowMin();return n>=1320?(v>=1320&&v<=n):(v>=1320||v<=n)}
-let D=null,F="todos";
+let D=null,F="todos";const OPEN=new Set();document.addEventListener("toggle",ev=>{const d=ev.target;if(d.classList&&d.classList.contains("dz")){d.open?OPEN.add(d.dataset.id):OPEN.delete(d.dataset.id)}},true);
 const FR=["22-00","00-02","02-04","04-06","06-08","08-10"];
 const fl=k=>k.replace("-"," a ").replace(/(\d+)/g,n=>+n+"h").replace(/h(?= a)/,"h");
-const items=t=>String(t||"").split(/;\s*/).filter(Boolean);
+const items=t=>{const o=[];let pt="";String(t||"").split(/;\s*/).filter(Boolean).forEach(x=>{const m=/^(\d+:\d+)\s/.exec(x);if(m){pt=m[1];o.push(x)}else o.push(pt?pt+" "+x:x)});return o};
 function tl(e){const h=e.historial||{},sl=zz(e);let rows=[],emp=[];
  const flush=()=>{if(emp.length){const a=emp[0].split("-")[0],b0=emp[emp.length-1].split("-")[1],nm=nowMin(),bm=(+b0===0?24:+b0)*60,b=(bm>nm&&nm>=0&&emp.includes(FR[FR.length-1])&&nm<1320)?hm(new Date().toISOString()):b0+":00";rows.push(`<li class="tr e"><i></i><div><b>${a}:00 a ${b}</b><span class="none">Sin actividad registrada</span></div></li>`);emp=[]}};
  FR.forEach(k=>{const it=items(h[k]);if(!it.length){emp.push(k)}else{flush();rows.push(`<li class="tr"><i></i><div><b>${k.split("-")[0]}:00 a ${k.split("-")[1]}:00</b>${it.slice(-3).map(x=>{const m=/^(\d+:\d+)\s+(.*)$/.exec(x);return m?`<span><time>${esc(m[1])}</time>${esc(m[2])}</span>`:`<span>${esc(x)}</span>`}).join("")}${it.length>3?`<span class="mo">+${it.length-3} más en esta franja</span>`:""}</div></li>`)}});flush();
@@ -51,7 +55,7 @@ function card(e){return `<article class="t" style="--c:${SC(e)}"><div class="th"
 function render(){if(!D)return;const A=D.departamentos.flatMap(d=>d.equipos),w=A.filter(e=>!zz(e)).length,d=A.length-w,n=A.reduce((s,e)=>s+(e.acciones||[]).filter(a=>inWin(a.hora)).length,0);
  document.getElementById("sum").innerHTML=`<div class="sm ok"><b>${w}</b><span>Trabajando</span></div><div class="sm zz"><b>${d}</b><span>Dormidos</span></div><div class="sm"><b>${n}</b><span>Hechas esta noche</span></div>`;document.getElementById("nota").textContent="Historial por franjas de 2 h desde las 22:00 (hora de Madrid): solo lo registrado, no es completo. «En 1 h» es una estimación, no un compromiso.";
  document.getElementById("upd").textContent="Datos de las "+hm(D.actualizado);
- document.getElementById("list").innerHTML=D.departamentos.map(dp=>{const es=dp.equipos.filter(e=>F==="todos"||(F==="trab"?!zz(e):zz(e)));return es.length?`<h2 class="dp">${esc(dp.nombre)}</h2><div class="grid">${es.map(card).join("")}</div>`:""}).join("")||'<p class="none">Ningún equipo en este filtro.</p>'}
+ document.getElementById("list").innerHTML=D.departamentos.map(dp=>{const es=dp.equipos.filter(e=>F==="todos"||(F==="trab"?!zz(e):zz(e))),w=es.filter(e=>!zz(e)),z=es.filter(zz);return es.length?`<h2 class="dp">${esc(dp.nombre)}</h2>${w.length?`<div class="grid">${w.map(card).join("")}</div>`:""}${z.length?`<div class="dzs">${z.map(e=>`<details class="dz" data-id="${esc(e.id)}"${OPEN.has(e.id)?" open":""}><summary><span class="dn">${esc(e.nombre)}</span><span class="dl">Dormido · última ${hm(e.actualizado)}</span></summary>${card(e)}</details>`).join("")}</div>`:""}`:""}).join("")||'<p class="none">Ningún equipo en este filtro.</p>'}
 function setF(f){F=f;document.querySelectorAll(".flt button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===f));render()}
 setInterval(()=>{document.getElementById("clock").textContent=new Date().toLocaleTimeString("es-ES",{timeZone:"Europe/Madrid"})},1000);setInterval(render,60000);
 function load(){fetch("datos.json?"+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{D=d;render()}).catch(()=>{document.getElementById("upd").textContent="Sin conexión con los datos"})}
