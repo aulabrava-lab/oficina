@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-05T01:50:00+01:00",
+ "actualizado": "2026-12-05T02:36:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -356,14 +356,14 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-05T01:43:00+01:00",
+     "actualizado": "2026-12-05T02:15:00+01:00",
      "acciones": [
       {
-       "hora": "01:43",
+       "hora": "02:15",
        "texto": "Actividad en Datos"
       },
       {
-       "hora": "00:49",
+       "hora": "01:43",
        "texto": "Actividad en Datos"
       }
      ]
