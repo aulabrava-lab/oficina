@@ -179,8 +179,8 @@ function render(){
   openSheet(hit||r.dp.equipos[0].id)})});agentList();
  // queue
  const now=new Date(),nm=now.getHours()*60+now.getMinutes();
- const q=[];A.forEach(e=>(e.acciones||[]).forEach(a=>{const m=/^(\d+):(\d+)/.exec(a.hora||"");if(!m)return;let v=+m[1]*60+ +m[2];if(v>nm+30)v-=1440;q.push({e,a,v})}));q.sort((a,b)=>b.v-a.v);
- document.getElementById("q").innerHTML=`<h2>Cola de tareas</h2><p>Lo último que han hecho los equipos</p>`+q.slice(0,12).map(x=>`<button class="qi" data-id="${esc(x.e.id)}" style="--c:${CV[st(x.e)]}"><i></i><div><b>${esc(x.e.nombre)}</b><span><time>${esc(x.a.hora)}</time> ${esc(x.a.texto)}</span></div></button>`).join("")}
+ const q=[];A.forEach(e=>((e.acciones&&e.acciones.length?e.acciones:(e.hecho_hoy||[]))).forEach(a=>{const m=/^(\d+):(\d+)/.exec(a.hora||"");if(!m)return;let v=+m[1]*60+ +m[2];if(v>nm+30)v-=1440;q.push({e,a,v})}));q.sort((a,b)=>b.v-a.v);
+ document.getElementById("q").innerHTML=`<h2>Cola de tareas</h2><p>Lo último que han hecho los equipos</p>`+(q.length?"":"<p>Sin tareas registradas todavía</p>")+q.slice(0,12).map(x=>`<button class="qi" data-id="${esc(x.e.id)}" style="--c:${CV[st(x.e)]}"><i></i><div><b>${esc(x.e.nombre)}</b><span><time>${esc(x.a.hora)}</time> ${esc(x.a.texto)}</span></div></button>`).join("")}
 const SL={trabajando:"Trabajando",revision:"En revisión",bloqueado:"Bloqueado",espera:"En espera",inactivo:"Sin actividad"};
 function agentList(){const A=all().slice().sort((a,b)=>ORD[st(a)]-ORD[st(b)]);document.getElementById("ag").innerHTML=`<h2>Agentes</h2><p>Estado real según datos.json</p>`+A.map(e=>`<button class="qi" data-id="${esc(e.id)}" style="--c:${CV[st(e)]}"><i></i><div><b>${esc(e.nombre)}</b><span>${SL[st(e)]}${e.tarea&&st(e)!=="inactivo"?" · "+esc(e.corta||e.tarea):""}</span></div></button>`).join("")}
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.target._r)x.target._r.vis=x.isIntersecting}),{rootMargin:"150px"});
