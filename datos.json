@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-06T14:58:00+01:00",
+ "actualizado": "2026-12-06T15:40:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -83,8 +83,23 @@
      "en_1h": "Estimación: vigila en continuo y por eventos",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:35:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Prepara el informe de la tarde",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Manager",
+       "orden": 1,
+       "texto": "Resúmenes"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Manager",
+       "orden": 2,
+       "texto": "Reparto de trabajo a equipos libres"
+      }
+     ],
+     "ahora_exacto": "Control de velocidad de todos los equipos",
      "siguiente_accion": "Revisión de logs",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -135,8 +150,23 @@
      "en_1h": "Estimación: entrega el ranking actualizado",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:35:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Revisa pendientes y verifica publicaciones",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Evaluador",
+       "orden": 1,
+       "texto": "Ranking de equipos"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Evaluador",
+       "orden": 2,
+       "texto": "Auditoría"
+      }
+     ],
+     "ahora_exacto": "Ronda 14 del ranking",
      "siguiente_accion": "Candidatos de cierre",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -233,8 +263,16 @@
      "en_1h": "Estimación: añade el campo siguiente a las fichas",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:56:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Actualiza este panel con lo que cada equipo envía",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Oficina",
+       "orden": 1,
+       "texto": "Datos horarios publicados"
+      }
+     ],
+     "ahora_exacto": "Página de hecho ayer y avisos",
      "siguiente_accion": "Reflejar los nuevos mensajes de los equipos",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -293,8 +331,30 @@
      "en_1h": "Estimación: publica el cuaderno cuando haya hueco",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:43:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Republica la guía tras aprobar Calidad y aplica fichas SEO a 8 productos",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Negocio",
+       "orden": 1,
+       "texto": "Miniaturas y fichas actualizadas"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Negocio",
+       "orden": 2,
+       "texto": "Nombres de archivo limpios"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Negocio",
+       "orden": 3,
+       "texto": "Auditoría de fichas publicadas"
+      }
+     ],
+     "ahora_exacto": "Lote de fichas pendiente de cupo",
      "siguiente_accion": "Crear 5 productos nuevos",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -586,8 +646,16 @@
      "en_1h": "Estimación: reintenta publicar",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:42:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Espera el visto bueno de Calidad sobre un PDF",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Plantillas",
+       "orden": 1,
+       "texto": "Ficha de plantilla de menús verificada en vivo"
+      }
+     ],
+     "ahora_exacto": "Auditoría de ficha frente a la página viva",
      "siguiente_accion": "",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -691,8 +759,23 @@
      "en_1h": "Estimación: sigue barriendo oportunidades",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:46:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Decide qué promocionar con las 3 piezas nuevas aprobadas",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Radar",
+       "orden": 1,
+       "texto": "Lista viva de proyectos al día"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Radar",
+       "orden": 2,
+       "texto": "Evaluación de agentes autónomos gratuitos"
+      }
+     ],
+     "ahora_exacto": "Preparar la siguiente lista de proyectos",
      "siguiente_accion": "Definir qué promocionar",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -785,8 +868,30 @@
      "en_1h": "",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:56:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Revisa el contador en 76 páginas y los recursos publicados",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Mini webs",
+       "orden": 1,
+       "texto": "Build diario corregido"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Mini webs",
+       "orden": 2,
+       "texto": "Pausa de formularios"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Mini webs",
+       "orden": 3,
+       "texto": "4 páginas nuevas publicadas"
+      }
+     ],
+     "ahora_exacto": "Auditoría de páginas y espera de feedback de Calidad",
      "siguiente_accion": "Seguir con la cola de páginas y recursos",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -894,8 +999,30 @@
      "en_1h": "Estimación: revisa el siguiente pin y las piezas",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:56:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Audita en vivo las cifras de las fichas publicadas",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Calidad",
+       "orden": 1,
+       "texto": "Revisión PASS/CORREGIR de pines"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Calidad",
+       "orden": 2,
+       "texto": "Revisión PASS/CORREGIR de fichas"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Calidad",
+       "orden": 3,
+       "texto": "Revisión PASS/CORREGIR de guías y vídeo"
+      }
+     ],
+     "ahora_exacto": "Revisión de nuevas portadas",
      "siguiente_accion": "Terminar la auditoría de cifras",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -1230,8 +1357,23 @@
      "en_1h": "Estimación: pasa el pin de menús por Calidad",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:54:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Verifica el SEO de los pines publicados (44 con SEO completo)",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Marketing",
+       "orden": 1,
+       "texto": "Unos 10 pines nuevos publicados, todos con revisión PASS"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "Marketing",
+       "orden": 2,
+       "texto": "Duplicados borrados"
+      }
+     ],
+     "ahora_exacto": "Pin de gastos compartidos publicado, siguiente en cola",
      "siguiente_accion": "Consultar analíticas de Pinterest",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -1419,8 +1561,23 @@
      "en_1h": "Estimación: revisa el SEO de los pines nuevos",
      "en_bucle": true,
      "ultimo_ciclo": "2026-12-06T14:53:00+01:00",
-     "hecho_hoy": [],
-     "ahora_exacto": "Audita los pines pendientes de revisión SEO",
+     "hecho_hoy": [
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "SEO",
+       "orden": 1,
+       "texto": "Lectura de métricas"
+      },
+      {
+       "hora": "15:38",
+       "fecha": "2026-12-06",
+       "equipo": "SEO",
+       "orden": 2,
+       "texto": "Revisión de títulos en vivo"
+      }
+     ],
+     "ahora_exacto": "Ciclos de medición cada 30 min",
      "siguiente_accion": "Parte de cobertura",
      "siguiente_hora": "",
      "hecho_ayer": [
