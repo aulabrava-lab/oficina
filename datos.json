@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-06T19:42:45+01:00",
+ "actualizado": "2026-12-06T19:45:49+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -17,7 +17,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:39:00+01:00",
+     "actualizado": "2026-12-06T19:45:00+01:00",
      "acciones": [],
      "siguiente": "Reparte las prioridades del día",
      "historial": {
@@ -32,7 +32,7 @@
      "ahora": "Coordina los equipos esta noche",
      "en_1h": "Estimación: reparte las prioridades del día",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:39:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:45:00+01:00",
      "hecho_hoy": [],
      "ahora_exacto": "Coordina los equipos y reenvía sus estados a este panel",
      "siguiente_accion": "Reenviar los nuevos estados de los equipos",
@@ -50,7 +50,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:34:00+01:00",
+     "actualizado": "2026-12-06T19:45:00+01:00",
      "acciones": [],
      "siguiente": "Vigila en continuo y por eventos",
      "historial": {
@@ -65,7 +65,7 @@
      "ahora": "Coordina trabajo continuo",
      "en_1h": "Estimación: vigila en continuo y por eventos",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:34:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:45:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -103,7 +103,7 @@
        "texto": "Parada de flashcards"
       }
      ],
-     "ahora_exacto": "Plan de tráfico",
+     "ahora_exacto": "Ejecutando plan de tráfico",
      "siguiente_accion": "Revisión de logs",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -173,7 +173,7 @@
        "texto": "Detectó un equipo parado, ya activo"
       }
      ],
-     "ahora_exacto": "Ronda 14 del ranking",
+     "ahora_exacto": "Vigilando inactividad",
      "siguiente_accion": "Candidatos de cierre",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -197,7 +197,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:39:00+01:00",
+     "actualizado": "2026-12-06T19:45:00+01:00",
      "acciones": [],
      "siguiente": "Añade las novedades al panel",
      "historial": {
@@ -212,7 +212,7 @@
      "ahora": "Actualiza el panel privado",
      "en_1h": "Estimación: añade las novedades al panel",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:39:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:45:00+01:00",
      "hecho_hoy": [
       {
        "hora": "16:46",
@@ -253,7 +253,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:42:00+01:00",
+     "actualizado": "2026-12-06T19:45:00+01:00",
      "acciones": [],
      "siguiente": "Añade el campo siguiente a las fichas",
      "historial": {
@@ -268,7 +268,7 @@
      "ahora": "Publica versión protegida",
      "en_1h": "Estimación: añade el campo siguiente a las fichas",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:42:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:45:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -309,7 +309,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:25:00+01:00",
+     "actualizado": "2026-12-06T19:42:00+01:00",
      "acciones": [],
      "siguiente": "Publica el cuaderno cuando haya hueco",
      "historial": {
@@ -324,7 +324,7 @@
      "ahora": "Limpia archivos de un pack",
      "en_1h": "Estimación: publica el cuaderno cuando haya hueco",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:25:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:42:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -360,9 +360,16 @@
        "equipo": "Negocio",
        "orden": 5,
        "texto": "Lectura de métricas y cola de kits"
+      },
+      {
+       "hora": "19:45",
+       "fecha": "2026-12-06",
+       "equipo": "Negocio",
+       "orden": 6,
+       "texto": "Productos publicados"
       }
      ],
-     "ahora_exacto": "Organiza tu semana, presupuesto y mapa en Calidad",
+     "ahora_exacto": "Kits en pausa",
      "siguiente_accion": "Crear 5 productos nuevos",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -626,6 +633,13 @@
        "equipo": "Contéstalo",
        "orden": 3,
        "texto": "Recetas y web app hechas"
+      },
+      {
+       "hora": "19:45",
+       "fecha": "2026-12-06",
+       "equipo": "Contéstalo",
+       "orden": 4,
+       "texto": "Recetas, tarjetas y web app hechas"
       }
      ],
      "ahora_exacto": "Recetas de autor en curso",
@@ -644,7 +658,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:14:00+01:00",
+     "actualizado": "2026-12-06T19:45:00+01:00",
      "acciones": [],
      "siguiente": "Reintenta publicar cuando haya navegador",
      "historial": {
@@ -659,7 +673,7 @@
      "ahora": "Espera un navegador libre",
      "en_1h": "Estimación: reintenta publicar",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:14:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:45:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -681,6 +695,13 @@
        "equipo": "Plantillas",
        "orden": 3,
        "texto": "Plantillas de mudanza, tareas y viaje hechas"
+      },
+      {
+       "hora": "19:45",
+       "fecha": "2026-12-06",
+       "equipo": "Plantillas",
+       "orden": 4,
+       "texto": "Recetas actualizadas y ayuda con PASS"
       }
      ],
      "ahora_exacto": "Páginas de ayuda en Calidad",
@@ -807,9 +828,16 @@
        "equipo": "Radar",
        "orden": 4,
        "texto": "Candidatas y datos abiertos recogidos"
+      },
+      {
+       "hora": "19:45",
+       "fecha": "2026-12-06",
+       "equipo": "Radar",
+       "orden": 5,
+       "texto": "Proyecto retirado de la lista"
       }
      ],
-     "ahora_exacto": "Comparación con un CSV aprobada",
+     "ahora_exacto": "Lista viva en revisión de calidad",
      "siguiente_accion": "Definir qué promocionar",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -882,7 +910,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:39:00+01:00",
+     "actualizado": "2026-12-06T19:44:00+01:00",
      "acciones": [],
      "siguiente": "",
      "historial": {
@@ -897,7 +925,7 @@
      "ahora": "Sin informe reciente",
      "en_1h": "",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:39:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:44:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -933,6 +961,13 @@
        "equipo": "Mini webs",
        "orden": 5,
        "texto": "Oficina isométrica con cola"
+      },
+      {
+       "hora": "19:45",
+       "fecha": "2026-12-06",
+       "equipo": "Mini webs",
+       "orden": 6,
+       "texto": "Builds nuevos, mapa del sitio y página 404 publicados"
       }
      ],
      "ahora_exacto": "Oficina isométrica",
@@ -1015,7 +1050,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:39:00+01:00",
+     "actualizado": "2026-12-06T19:45:00+01:00",
      "acciones": [],
      "siguiente": "Revisa el siguiente pin y las piezas",
      "historial": {
@@ -1030,7 +1065,7 @@
      "ahora": "Revisa pack y cambios web",
      "en_1h": "Estimación: revisa el siguiente pin y las piezas",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:39:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:45:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -1089,7 +1124,7 @@
        "texto": "PASS a recetas y plantillas"
       }
      ],
-     "ahora_exacto": "Revisando portadas de pin y páginas de ayuda",
+     "ahora_exacto": "Re-comprobando el pie de las páginas",
      "siguiente_accion": "Terminar la auditoría de cifras",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -1617,7 +1652,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:26:00+01:00",
+     "actualizado": "2026-12-06T19:45:00+01:00",
      "acciones": [],
      "siguiente": "Revisa el SEO de los pines nuevos",
      "historial": {
@@ -1632,7 +1667,7 @@
      "ahora": "Publica guías con Calidad",
      "en_1h": "Estimación: revisa el SEO de los pines nuevos",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:26:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:45:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -1656,7 +1691,7 @@
        "texto": "Guía nueva publicada"
       }
      ],
-     "ahora_exacto": "Nueva lectura de métricas",
+     "ahora_exacto": "Revisando la página 404 propia",
      "siguiente_accion": "Parte de cobertura",
      "siguiente_hora": "",
      "hecho_ayer": [
@@ -1922,6 +1957,6 @@
   }
  ],
  "nota_tendencias": "Solo ideas en prueba o descartadas. Registro diario de lo que descubre el equipo de ideas.",
- "actualizado_hhmm": "19:42",
+ "actualizado_hhmm": "19:45",
  "nota_animacion": "Estados de la animación: trabajando (actividad registrada hace menos de 30 min), libre (entre 30 min y 2 h sin actividad), durmiendo (más de 2 h)."
 }
