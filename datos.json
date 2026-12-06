@@ -18,19 +18,10 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:09:00+01:00",
-     "acciones": [
-      {
-       "hora": "09:03",
-       "texto": "Reenvía órdenes y datos a los equipos"
-      },
-      {
-       "hora": "22:09",
-       "texto": "Publica pines de cocina y Navidad tras Calidad"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Reparte las prioridades del día",
      "historial": {
-      "22-00": "22:09 Publica pines de cocina y Navidad tras Calidad",
+      "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
@@ -60,24 +51,15 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T16:54:00+01:00",
-     "acciones": [
-      {
-       "hora": "08:50",
-       "texto": "Envía a los equipos el mandato de trabajo continuo"
-      },
-      {
-       "hora": "07:27",
-       "texto": "Decide cómo medir y consolidar cifras"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Vigila en continuo y por eventos",
      "historial": {
       "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
-      "06-08": "07:27 Decide cómo medir y registra una línea nueva",
-      "08-10": "08:50 Envía a los equipos el mandato de trabajo continuo",
+      "06-08": "",
+      "08-10": "",
       "10-12": ""
      },
      "ahora": "Coordina trabajo continuo",
@@ -139,19 +121,14 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T16:35:00+01:00",
-     "acciones": [
-      {
-       "hora": "06:12",
-       "texto": "Recibe pedido de reejecutar el ranking"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Entrega el ranking actualizado",
      "historial": {
       "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
-      "06-08": "06:12 Recibe pedido de reejecutar el ranking",
+      "06-08": "",
       "08-10": "",
       "10-12": ""
      },
@@ -207,19 +184,10 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:08:00+01:00",
-     "acciones": [
-      {
-       "hora": "22:23",
-       "texto": "Añade las novedades del día al panel"
-      },
-      {
-       "hora": "22:23",
-       "texto": "Mantiene todo privado salvo una plantilla"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Añade las novedades al panel",
      "historial": {
-      "22-00": "22:23 Añade las novedades del día; todo privado salvo una plantilla",
+      "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
@@ -265,24 +233,15 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:09:00+01:00",
-     "acciones": [
-      {
-       "hora": "23:32",
-       "texto": "Aplica avisos de Calidad a la versión protegida"
-      },
-      {
-       "hora": "23:32",
-       "texto": "Publica la versión protegida"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Añade el campo siguiente a las fichas",
      "historial": {
-      "22-00": "22:24 Refresca las fichas; 22:30 Publica el rediseño móvil; 23:15 Empieza el rediseño isométrico; 23:32 Publica la versión protegida",
+      "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
       "06-08": "",
-      "08-10": "08:36 Añade siguiente, ahora y en 1 h a las fichas",
+      "08-10": "",
       "10-12": ""
      },
      "ahora": "Publica versión protegida",
@@ -330,29 +289,16 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:07:00+01:00",
-     "acciones": [
-      {
-       "hora": "11:18",
-       "texto": "Rehace el archivo comprimido de un pack"
-      },
-      {
-       "hora": "11:19",
-       "texto": "Limpia metadatos de ocho PDF"
-      },
-      {
-       "hora": "11:20",
-       "texto": "Restaura títulos y recibe PASS"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Publica el cuaderno cuando haya hueco",
      "historial": {
-      "22-00": "22:45 Envía un borrador de producto a Calidad; 22:47 Aplica correcciones; 22:53 Pasa por Calidad un cuaderno de prompts; 22:55 Pasa por Calidad dos guías gratis; 23:14 Prepara una guía nueva; 23:16 Amplía el cuaderno",
+      "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
-      "06-08": "07:07 Envía cuaderno, guías y kit a Calidad; 07:16 Corrige el kit; 07:39 El cuaderno espera hueco de publicación",
-      "08-10": "09:32 Confirma qué archivos finales se suben; 09:33 Pasa portadas de dos productos por Calidad; 09:52 Envía el kit corregido a Calidad; 09:51 Corrige una cita en el kit; 09:53 Prepara auditoría de archivos publicados",
-      "10-12": "10:03 Renombra y resube archivos de un producto; 10:05 Sirve la versión revisada; 10:06 Regenera la versión imprimible; 10:37 Recibe criterio para ordenar la cola del día; 10:37 Valida un pack con Calidad; 10:49 Decide sustituir el archivo de un kit publicado; 10:50 Rehace una guía con correcciones de Calidad; 11:07 Edita dos fichas de producto en vivo; 11:08 Pasa las ediciones por revisión retroactiva; 11:18 Rehace el archivo comprimido de un pack; 11:19 Limpia metadatos de ocho PDF; 11:20 Restaura títulos y recibe PASS"
+      "06-08": "",
+      "08-10": "",
+      "10-12": ""
      },
      "ahora": "Limpia archivos de un pack",
      "en_1h": "Estimación: publica el cuaderno cuando haya hueco",
@@ -616,16 +562,7 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T16:37:00+01:00",
-     "acciones": [
-      {
-       "hora": "18:01",
-       "texto": "Actualiza su servicio"
-      },
-      {
-       "hora": "16:18",
-       "texto": "Pasa revisión de Calidad"
-      }
-     ],
+     "acciones": [],
      "siguiente": "",
      "historial": {
       "22-00": "",
@@ -666,16 +603,7 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:01:00+01:00",
-     "acciones": [
-      {
-       "hora": "09:03",
-       "texto": "Reintenta publicar: no hay navegador libre"
-      },
-      {
-       "hora": "08:56",
-       "texto": "Revisa etiquetas de una plantilla"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Reintenta publicar cuando haya navegador",
      "historial": {
       "22-00": "",
@@ -683,7 +611,7 @@
       "02-04": "",
       "04-06": "",
       "06-08": "",
-      "08-10": "08:56 Revisa etiquetas de una plantilla; 09:03 Reintenta publicar sin navegador libre",
+      "08-10": "",
       "10-12": ""
      },
      "ahora": "Espera un navegador libre",
@@ -787,24 +715,15 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:04:00+01:00",
-     "acciones": [
-      {
-       "hora": "09:19",
-       "texto": "Pasa una página SEO aprobada a publicar"
-      },
-      {
-       "hora": "09:18",
-       "texto": "Corrige una página SEO tras Calidad"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Sigue barriendo oportunidades",
      "historial": {
       "22-00": "",
-      "00-02": "00:22 Sin nada nuevo que merezca alerta",
+      "00-02": "",
       "02-04": "",
       "04-06": "",
       "06-08": "",
-      "08-10": "09:18 Corrige una página SEO tras Calidad; 09:19 Pasa una página SEO aprobada a publicar",
+      "08-10": "",
       "10-12": ""
      },
      "ahora": "Apoya páginas SEO nuevas",
@@ -908,12 +827,7 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:06:00+01:00",
-     "acciones": [
-      {
-       "hora": "18:01",
-       "texto": "Sin informe reciente"
-      }
-     ],
+     "acciones": [],
      "siguiente": "",
      "historial": {
       "22-00": "",
@@ -1039,29 +953,16 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:09:00+01:00",
-     "acciones": [
-      {
-       "hora": "11:18",
-       "texto": "Pide corregir metadatos de un pack"
-      },
-      {
-       "hora": "11:20",
-       "texto": "Da PASS al archivo corregido"
-      },
-      {
-       "hora": "11:24",
-       "texto": "Revisa un ajuste de accesibilidad móvil"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Revisa el siguiente pin y las piezas",
      "historial": {
-      "22-00": "22:28 PASS al diseño de la oficina con arreglos; 22:46 Revisa un borrador de producto; 22:47 Pide corregir Excel y diseño; 22:55 PASS a cuaderno y dos guías gratis; 23:32 PASS a la oficina protegida",
+      "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
-      "06-08": "07:07 Recibe cuaderno, guías y kit; 07:12 PASS a tres textos de pines; 07:16 Pide dos arreglos en el kit; 07:33 Pide retoques al pin de calendarios; 07:40 Detecta defecto en un pin publicado; 07:45 PASS al pin corregido; 07:57 Pide tres retoques al pin del hogar",
-      "08-10": "08:10 Pide corregir el pin de menús; 08:36 Pide corregir el pin de hostelería y da PASS a un pack; 09:19 Da PASS a una página SEO corregida; 09:22 Verifica un pin y una página nueva; 09:33 Da PASS a portadas de dos productos; 09:36 Da PASS al pin de calendarios; 09:38 Revisa un carrusel y una página SEO nueva; 09:52 Da PASS a un kit corregido; 09:50 Pide corregir una cita en un kit; 09:52 Audita archivos de productos publicados",
-      "10-12": "10:04 Detecta un archivo distinto del revisado; 10:05 Confirma el archivo corregido; 10:06 Revisa textos SEO de 31 páginas; 10:21 Pide corregir un pin por ambigüedad; 10:24 Da PASS al pin corregido; 10:22 Revisa textos SEO ya en vivo; 10:29 Revisa una página recién publicada; 10:38 Valida varias piezas de contenido; 10:48 Detecta un conflicto entre ficha y archivo de un kit; 10:50 Pide corregir una guía; 10:48 Pide corregir un pin; 11:02 Revisa un paquete de cinco guías web; 11:04 Da PASS a cuatro guías; 11:07 Revisa dos fichas editadas en vivo; 11:18 Pide corregir metadatos de un pack; 11:20 Da PASS al archivo corregido; 11:24 Revisa un ajuste de accesibilidad móvil"
+      "06-08": "",
+      "08-10": "",
+      "10-12": ""
      },
      "ahora": "Revisa pack y cambios web",
      "en_1h": "Estimación: revisa el siguiente pin y las piezas",
@@ -1423,25 +1324,16 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T16:57:00+01:00",
-     "acciones": [
-      {
-       "hora": "11:02",
-       "texto": "Recibe PASS del pin de Reyes"
-      },
-      {
-       "hora": "11:03",
-       "texto": "Lo publica y verifica"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Pasa el pin de menús por Calidad",
      "historial": {
-      "22-00": "22:06 Retira los pines antiguos; 22:09 Publica dos pines aprobados",
+      "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
-      "06-08": "07:12 Recibe PASS en tres textos; 07:28 Rehace la imagen del pin de calendarios; 07:40 Retira un pin con defecto; 07:45 Publica el pin de calendarios; 07:57 Aplica retoques al pin del hogar",
-      "08-10": "08:06 Empieza el siguiente pin; 08:16 Rehace la imagen del pin de menús; 08:36 Recibe correcciones del pin de hostelería; 09:17 Recibe PASS y notas de Calidad; 09:21 Publica un pin de Navidad aprobado; 09:21 Publica un pin de Navidad aprobado; 09:37 Recibe PASS del pin de calendarios y lo publica",
-      "10-12": "10:21 Recibe correcciones del pin de hostelería; 10:24 Recibe PASS y lo publica; 10:48 Recibe correcciones de Calidad en un pin; 10:54 Aplica el texto corregido al pin; 11:02 Recibe PASS del pin de Reyes; 11:03 Lo publica y verifica"
+      "06-08": "",
+      "08-10": "",
+      "10-12": ""
      },
      "ahora": "Publica pin de Reyes",
      "en_1h": "Estimación: pasa el pin de menús por Calidad",
@@ -1635,25 +1527,16 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T16:57:00+01:00",
-     "acciones": [
-      {
-       "hora": "11:02",
-       "texto": "Entrega un paquete de guías a Calidad"
-      },
-      {
-       "hora": "11:04",
-       "texto": "Recibe PASS de cuatro guías"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Revisa el SEO de los pines nuevos",
      "historial": {
-      "22-00": "22:54 Chequeo nocturno de la web: todo correcto",
+      "22-00": "",
       "00-02": "",
       "02-04": "",
       "04-06": "",
-      "06-08": "07:28 Envía un bloque de enlaces a Calidad y Negocio",
+      "06-08": "",
       "08-10": "",
-      "10-12": "11:02 Entrega un paquete de guías a Calidad; 11:04 Recibe PASS de cuatro guías"
+      "10-12": ""
      },
      "ahora": "Publica guías con Calidad",
      "en_1h": "Estimación: revisa el SEO de los pines nuevos",
@@ -1770,25 +1653,16 @@
      "ultimo_resultado": "",
      "informe_url": "",
      "actualizado": "2026-12-06T17:03:00+01:00",
-     "acciones": [
-      {
-       "hora": "11:18",
-       "texto": "Revisa un lote de ofertas sin hallazgos"
-      },
-      {
-       "hora": "11:08",
-       "texto": "Revisa un lote de ofertas sin hallazgos"
-      }
-     ],
+     "acciones": [],
      "siguiente": "Hace otra ronda de vigilancia",
      "historial": {
-      "22-00": "22:17 Rondas de vigilancia sin hallazgos; 23:54 Rondas de vigilancia sin hallazgos",
-      "00-02": "00:49 Rondas de vigilancia sin hallazgos; 01:43 Rondas de vigilancia sin hallazgos",
-      "02-04": "02:15 Rondas de vigilancia sin hallazgos; 02:37 Rondas de vigilancia sin hallazgos; 03:53 Rondas de vigilancia sin hallazgos",
+      "22-00": "",
+      "00-02": "",
+      "02-04": "",
       "04-06": "",
-      "06-08": "06:15 Verifica una fuente; 07:30 Rondas sin hallazgos; 07:41 Rondas sin hallazgos; 07:52 Rondas sin hallazgos",
-      "08-10": "08:13 Revisa un lote de ofertas sin hallazgos; 08:35 Revisa 13 ofertas nuevas sin hallazgos; 09:19 Revisa 12 ofertas nuevas sin hallazgos; 09:51 Revisa 16 ofertas nuevas sin hallazgos",
-      "10-12": "10:24 Revisa 9 ofertas nuevas sin hallazgos; 10:35 Revisa 7 ofertas nuevas sin hallazgos; 11:08 Revisa 11 ofertas nuevas sin hallazgos; 11:18 Revisa 9 ofertas nuevas sin hallazgos"
+      "06-08": "",
+      "08-10": "",
+      "10-12": ""
      },
      "ahora": "Vigila oportunidades periódicamente",
      "en_1h": "Estimación: hace otra ronda de vigilancia",
