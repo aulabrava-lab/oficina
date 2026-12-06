@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-06T17:23:00+01:00",
+ "actualizado": "2026-12-06T17:38:00+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -17,7 +17,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T17:22:00+01:00",
+     "actualizado": "2026-12-06T17:35:00+01:00",
      "acciones": [],
      "siguiente": "Reparte las prioridades del día",
      "historial": {
@@ -32,7 +32,7 @@
      "ahora": "Coordina los equipos esta noche",
      "en_1h": "Estimación: reparte las prioridades del día",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T17:22:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:35:00+01:00",
      "hecho_hoy": [],
      "ahora_exacto": "Coordina los equipos y reenvía sus estados a este panel",
      "siguiente_accion": "Reenviar los nuevos estados de los equipos",
@@ -50,7 +50,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T17:18:00+01:00",
+     "actualizado": "2026-12-06T17:34:00+01:00",
      "acciones": [],
      "siguiente": "Vigila en continuo y por eventos",
      "historial": {
@@ -65,7 +65,7 @@
      "ahora": "Coordina trabajo continuo",
      "en_1h": "Estimación: vigila en continuo y por eventos",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T17:18:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:34:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -113,14 +113,14 @@
     {
      "id": "evaluador",
      "nombre": "Evaluador",
-     "estado": "espera",
+     "estado": "trabajando",
      "tarea": "Reejecuta el ranking",
      "corta": "Reejecuta el ranking",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T16:35:00+01:00",
+     "actualizado": "2026-12-06T17:36:00+01:00",
      "acciones": [],
      "siguiente": "Entrega el ranking actualizado",
      "historial": {
@@ -134,8 +134,8 @@
      },
      "ahora": "Revisa pendientes y verifica publicaciones",
      "en_1h": "Estimación: entrega el ranking actualizado",
-     "en_bucle": false,
-     "ultimo_ciclo": "2026-12-06T16:35:00+01:00",
+     "en_bucle": true,
+     "ultimo_ciclo": "2026-12-06T17:36:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -171,7 +171,7 @@
        "texto": "Recibe pedido de reejecutar el ranking"
       }
      ],
-     "animacion": "libre"
+     "animacion": "trabajando"
     },
     {
      "id": "panel-notion",
@@ -183,7 +183,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T17:22:00+01:00",
+     "actualizado": "2026-12-06T17:34:00+01:00",
      "acciones": [],
      "siguiente": "Añade las novedades al panel",
      "historial": {
@@ -198,7 +198,7 @@
      "ahora": "Actualiza el panel privado",
      "en_1h": "Estimación: añade las novedades al panel",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T17:22:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:34:00+01:00",
      "hecho_hoy": [
       {
        "hora": "16:46",
@@ -232,7 +232,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T17:22:00+01:00",
+     "actualizado": "2026-12-06T17:36:00+01:00",
      "acciones": [],
      "siguiente": "Añade el campo siguiente a las fichas",
      "historial": {
@@ -247,7 +247,7 @@
      "ahora": "Publica versión protegida",
      "en_1h": "Estimación: añade el campo siguiente a las fichas",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T17:22:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:36:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -288,7 +288,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T17:21:00+01:00",
+     "actualizado": "2026-12-06T17:34:00+01:00",
      "acciones": [],
      "siguiente": "Publica el cuaderno cuando haya hueco",
      "historial": {
@@ -303,7 +303,7 @@
      "ahora": "Limpia archivos de un pack",
      "en_1h": "Estimación: publica el cuaderno cuando haya hueco",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T17:21:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:34:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -554,14 +554,14 @@
     {
      "id": "contestalo",
      "nombre": "Contéstalo",
-     "estado": "espera",
+     "estado": "trabajando",
      "tarea": "Mantiene su servicio al día",
      "corta": "Servicio al día",
      "fin_previsto": "",
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T16:37:00+01:00",
+     "actualizado": "2026-12-06T17:36:00+01:00",
      "acciones": [],
      "siguiente": "",
      "historial": {
@@ -575,8 +575,8 @@
      },
      "ahora": "Mantiene su servicio al día",
      "en_1h": "",
-     "en_bucle": false,
-     "ultimo_ciclo": "2026-12-06T16:37:00+01:00",
+     "en_bucle": true,
+     "ultimo_ciclo": "2026-12-06T17:36:00+01:00",
      "hecho_hoy": [
       {
        "hora": "16:46",
@@ -590,7 +590,7 @@
      "siguiente_accion": "Entregar el informe a Calidad",
      "siguiente_hora": "",
      "hecho_ayer": [],
-     "animacion": "libre"
+     "animacion": "trabajando"
     },
     {
      "id": "plantillas-notion",
@@ -826,7 +826,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T17:22:00+01:00",
+     "actualizado": "2026-12-06T17:28:00+01:00",
      "acciones": [],
      "siguiente": "",
      "historial": {
@@ -841,7 +841,7 @@
      "ahora": "Sin informe reciente",
      "en_1h": "",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T17:22:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:28:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -952,7 +952,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T17:21:00+01:00",
+     "actualizado": "2026-12-06T17:34:00+01:00",
      "acciones": [],
      "siguiente": "Revisa el siguiente pin y las piezas",
      "historial": {
@@ -967,7 +967,7 @@
      "ahora": "Revisa pack y cambios web",
      "en_1h": "Estimación: revisa el siguiente pin y las piezas",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T17:21:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:34:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -1323,7 +1323,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T16:57:00+01:00",
+     "actualizado": "2026-12-06T17:29:00+01:00",
      "acciones": [],
      "siguiente": "Pasa el pin de menús por Calidad",
      "historial": {
@@ -1338,7 +1338,7 @@
      "ahora": "Publica pin de Reyes",
      "en_1h": "Estimación: pasa el pin de menús por Calidad",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T16:57:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:29:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -1526,7 +1526,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T16:57:00+01:00",
+     "actualizado": "2026-12-06T17:23:00+01:00",
      "acciones": [],
      "siguiente": "Revisa el SEO de los pines nuevos",
      "historial": {
@@ -1541,7 +1541,7 @@
      "ahora": "Publica guías con Calidad",
      "en_1h": "Estimación: revisa el SEO de los pines nuevos",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T16:57:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:23:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -1652,7 +1652,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T17:14:00+01:00",
+     "actualizado": "2026-12-06T17:24:00+01:00",
      "acciones": [],
      "siguiente": "Hace otra ronda de vigilancia",
      "historial": {
@@ -1667,7 +1667,7 @@
      "ahora": "Vigila oportunidades periódicamente",
      "en_1h": "Estimación: hace otra ronda de vigilancia",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T17:14:00+01:00",
+     "ultimo_ciclo": "2026-12-06T17:24:00+01:00",
      "hecho_hoy": [],
      "ahora_exacto": "Activo (sin frase concreta recibida)",
      "siguiente_accion": "",
@@ -1831,6 +1831,6 @@
   }
  ],
  "nota_tendencias": "Solo ideas en prueba o descartadas. Registro diario de lo que descubre el equipo de ideas.",
- "actualizado_hhmm": "17:23",
+ "actualizado_hhmm": "17:38",
  "nota_animacion": "Estados de la animación: trabajando (actividad registrada hace menos de 30 min), libre (entre 30 min y 2 h sin actividad), durmiendo (más de 2 h)."
 }
