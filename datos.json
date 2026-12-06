@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-06T18:46:38+01:00",
+ "actualizado": "2026-12-06T18:52:40+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -17,7 +17,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T18:46:00+01:00",
+     "actualizado": "2026-12-06T18:52:00+01:00",
      "acciones": [],
      "siguiente": "Reparte las prioridades del día",
      "historial": {
@@ -32,7 +32,7 @@
      "ahora": "Coordina los equipos esta noche",
      "en_1h": "Estimación: reparte las prioridades del día",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T18:46:00+01:00",
+     "ultimo_ciclo": "2026-12-06T18:52:00+01:00",
      "hecho_hoy": [],
      "ahora_exacto": "Coordina los equipos y reenvía sus estados a este panel",
      "siguiente_accion": "Reenviar los nuevos estados de los equipos",
@@ -197,7 +197,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T18:45:00+01:00",
+     "actualizado": "2026-12-06T18:52:00+01:00",
      "acciones": [],
      "siguiente": "Añade las novedades al panel",
      "historial": {
@@ -212,7 +212,7 @@
      "ahora": "Actualiza el panel privado",
      "en_1h": "Estimación: añade las novedades al panel",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T18:45:00+01:00",
+     "ultimo_ciclo": "2026-12-06T18:52:00+01:00",
      "hecho_hoy": [
       {
        "hora": "16:46",
@@ -253,7 +253,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T18:46:00+01:00",
+     "actualizado": "2026-12-06T18:52:00+01:00",
      "acciones": [],
      "siguiente": "Añade el campo siguiente a las fichas",
      "historial": {
@@ -268,7 +268,7 @@
      "ahora": "Publica versión protegida",
      "en_1h": "Estimación: añade el campo siguiente a las fichas",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T18:46:00+01:00",
+     "ultimo_ciclo": "2026-12-06T18:52:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -882,7 +882,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T18:46:00+01:00",
+     "actualizado": "2026-12-06T18:52:00+01:00",
      "acciones": [],
      "siguiente": "",
      "historial": {
@@ -897,7 +897,7 @@
      "ahora": "Sin informe reciente",
      "en_1h": "",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T18:46:00+01:00",
+     "ultimo_ciclo": "2026-12-06T18:52:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -1743,7 +1743,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T18:39:00+01:00",
+     "actualizado": "2026-12-06T18:50:00+01:00",
      "acciones": [],
      "siguiente": "Hace otra ronda de vigilancia",
      "historial": {
@@ -1758,7 +1758,7 @@
      "ahora": "Vigila oportunidades periódicamente",
      "en_1h": "Estimación: hace otra ronda de vigilancia",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T18:39:00+01:00",
+     "ultimo_ciclo": "2026-12-06T18:50:00+01:00",
      "hecho_hoy": [],
      "ahora_exacto": "Activo (sin frase concreta recibida)",
      "siguiente_accion": "",
@@ -1922,6 +1922,6 @@
   }
  ],
  "nota_tendencias": "Solo ideas en prueba o descartadas. Registro diario de lo que descubre el equipo de ideas.",
- "actualizado_hhmm": "18:46",
+ "actualizado_hhmm": "18:52",
  "nota_animacion": "Estados de la animación: trabajando (actividad registrada hace menos de 30 min), libre (entre 30 min y 2 h sin actividad), durmiendo (más de 2 h)."
 }
