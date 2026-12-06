@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oficina Aulabrava: animación de equipos (trabajando, libre, durmiendo)</title>
+<meta name="description" content="Animación 2D de la oficina de equipos de Aulabrava. Los estados salen de datos.json con la hora del dato. No es tiempo real.">
+<meta name="robots" content="noindex">
+<style>
+:root{--nv:#0b1a33;--nv2:#13294d;--go:#e8b84a;--tx:#f4f6fb;--mu:#b9c4dc}
+*{box-sizing:border-box}body{margin:0;background:var(--nv);color:var(--tx);font:16px/1.5 system-ui,sans-serif}
+header,main,footer{max-width:1100px;margin:0 auto;padding:16px}
+h1{font-size:1.5rem;margin:8px 0;color:var(--go)}p{margin:6px 0;color:var(--mu)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.lg{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border-radius:22px;background:var(--nv2);border:1px solid #2a4170;color:var(--tx);font-size:.95rem}
+.lg i{width:12px;height:12px;border-radius:50%}
+.sim[hidden]{display:none}.sim{display:inline-block;padding:4px 10px;border:1px solid var(--go);color:var(--go);border-radius:6px;font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.room{background:linear-gradient(#13294d,#0e2040);border:1px solid #2a4170;border-radius:14px;padding:12px}
+.room h2{margin:0 0 8px;font-size:1.05rem;color:var(--go)}
+.team{display:flex;flex-direction:column;align-items:center;width:100px}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+button.tm{background:none;border:0;color:var(--tx);font:inherit;cursor:pointer;min-width:100px;min-height:44px;padding:4px;border-radius:10px}
+button.tm:focus-visible,button.tm:hover{outline:2px solid var(--go)}
+button.tm span{display:block;font-size:.9rem;line-height:1.2}
+button.tm small{display:block;color:var(--mu);font-size:.875rem}
+svg{width:92px;height:92px;display:block;margin:0 auto}
+#det{margin-top:16px;padding:14px;border:1px solid #2a4170;border-radius:12px;background:var(--nv2);min-height:60px}
+.skin{fill:#f0c9a0}.hair{fill:#2b1b0e}.desk{fill:#c99a55}.dk2{fill:#9b7438}.scr{fill:#3ec98f}.body{fill:var(--go)}
+.work .scr{animation:fl 1.2s steps(2) infinite}.work .arm{animation:ty .35s ease-in-out infinite alternate;transform-origin:30px 58px}
+.work .arm2{animation:ty .35s ease-in-out infinite alternate-reverse;transform-origin:62px 58px}
+.free .steam{animation:st 2s ease-in infinite}.free .hd{animation:sw 3s ease-in-out infinite;transform-origin:46px 52px}
+.free .scr{fill:#274468}.sleep .scr{fill:#1a2a45}.sleep .hd{transform:translate(0,12px) rotate(18deg);transform-origin:46px 52px}
+.sleep .zz{animation:zz 2.4s ease-in infinite}.sleep .zz2{animation-delay:1.2s}
+.sleep{opacity:.8}
+@keyframes fl{50%{opacity:.55}}@keyframes ty{to{transform:translateY(3px)}}@keyframes st{0%{opacity:0;transform:translateY(4px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-10px)}}
+@keyframes sw{50%{transform:rotate(-4deg)}}@keyframes zz{0%{opacity:0;transform:translate(0,6px)}30%{opacity:1}100%{opacity:0;transform:translate(10px,-14px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+footer p{font-size:.9rem}
+</style></head><body>
+<header><h1>La oficina de Aulabrava</h1>
+<p>Un dibujo de cómo está cada equipo según el último dato publicado. No es tiempo real: la página relee <b>datos.json</b> cada 60 segundos y Coordinación lo actualiza con un commit.</p>
+<div class="bar"><span class="lg" id="hora">Dato de las --:-- (hora de Madrid)</span>
+<span class="lg"><i style="background:#3ec98f"></i>Trabajando: actividad hace menos de 30 min</span>
+<span class="lg"><i style="background:#e8b84a"></i>Libre: entre 30 min y 2 h sin actividad</span>
+<span class="lg"><i style="background:#8aa0cc"></i>Durmiendo: más de 2 h</span></div>
+<span class="sim" id="aviso" hidden>Ejemplo: sin datos reales cargados</span></header>
+<main><div class="grid" id="g" aria-live="polite"></div>
+<div id="det" role="status">Toca un equipo para ver su estado y la hora de su dato.</div></main>
+<footer><p>Dibujo propio de Aulabrava, hecho con IA. Sin nombres reales: solo equipos. Sin registro: lo que escribes se queda en tu navegador. Visitas contadas de forma anónima (GoatCounter, sin cookies).</p></footer>
+<script data-goatcounter="https://aulabrava.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+const ES={trabajando:"Trabajando",libre:"Libre",durmiendo:"Durmiendo"};
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let D=null;
+function pj(i){const h=["#2b1b0e","#6b3f1d","#1c1c24","#a83a2a","#caa043"],s=["#f0c9a0","#e0a877","#c68a5c","#f6d7b8"];return[h[i%5],s[(i>>1)%4]]}
+function fig(st,i){const[h,s]=pj(i);
+return `<svg viewBox="0 0 92 92" class="${st==="trabajando"?"work":st==="libre"?"free":"sleep"}" role="img" aria-label="${ES[st]}">
+<rect x="8" y="64" width="76" height="8" rx="3" class="desk"/><rect x="12" y="72" width="6" height="14" class="dk2"/><rect x="74" y="72" width="6" height="14" class="dk2"/>
+<rect x="30" y="46" width="32" height="20" rx="8" class="body"/>
+<g class="hd"><circle cx="46" cy="34" r="12" fill="${s}"/><path d="M34 33a12 12 0 0 1 24 0z" fill="${h}"/>${st==="trabajando"?'<circle cx="42" cy="35" r="1.6" fill="#111"/><circle cx="50" cy="35" r="1.6" fill="#111"/>':st==="libre"?'<circle cx="42" cy="35" r="1.6" fill="#111"/><circle cx="50" cy="35" r="1.6" fill="#111"/><path d="M42 40q4 3 8 0" stroke="#111" fill="none" stroke-width="1.4"/>':'<path d="M40 35h5M48 35h5" stroke="#111" stroke-width="1.6"/>'}</g>
+<rect x="56" y="48" width="26" height="16" rx="2" fill="#0a1226"/><rect x="58" y="50" width="22" height="12" class="scr"/>
+${st==="trabajando"?'<rect class="arm" x="24" y="56" width="12" height="5" rx="2.5" fill="'+s+'"/><rect class="arm2" x="54" y="56" width="12" height="5" rx="2.5" fill="'+s+'"/>':''}
+${st==="libre"?'<rect x="14" y="52" width="9" height="12" rx="2" fill="#e8ecf5"/><path class="steam" d="M18 50q-3-4 0-7M21 50q-3-4 0-7" stroke="#cfd8ec" fill="none" stroke-width="1.5"/>':''}
+${st==="durmiendo"?'<text class="zz" x="60" y="30" fill="#cfd8ec" font-size="14" font-weight="700">z</text><text class="zz zz2" x="68" y="20" fill="#cfd8ec" font-size="12" font-weight="700">z</text>':''}
+</svg>`}
+function det(e){const st=e.animacion;document.getElementById("det").innerHTML=`<b>${esc(e.nombre)}</b>: ${ES[st]||"Sin dato"}. Estado interno: ${esc(e.estado||"sin dato")}. Dato de las ${esc(e.actualizado_hhmm||D.actualizado_hhmm||"--:--")} (hora de Madrid).`}
+function draw(){let n=0;const g=document.getElementById("g");g.innerHTML=D.departamentos.map(dp=>`<section class="room"><h2>${esc(dp.nombre)}</h2><div class="row">${dp.equipos.map(e=>{const st=ES[e.animacion]?e.animacion:"durmiendo";return `<button class="tm" data-id="${esc(e.id)}"><div class="team">${fig(st,n++)}</div><span>${esc(e.nombre)}</span><small>${ES[e.animacion]||"Sin dato"}</small></button>`}).join("")}</div></section>`).join("");
+g.querySelectorAll("button.tm").forEach(b=>b.onclick=()=>{const e=D.departamentos.flatMap(d=>d.equipos).find(x=>x.id===b.dataset.id);if(e)det(e)});
+edad()}
+function edad(){if(!D)return;let t="Dato de las "+(D.actualizado_hhmm||"--:--")+" (hora de Madrid)";const ms=Date.parse(D.actualizado);if(!isNaN(ms)){const m=Math.floor((Date.now()-ms)/60000);if(m>30)t+=", hace "+(m>=120?Math.floor(m/60)+" h "+(m%60)+" min":m+" min")}document.getElementById("hora").textContent=t}
+function load(){fetch("../datos.json?"+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{if(!d.departamentos)throw 0;const ch=!D||JSON.stringify(d)!==JSON.stringify(D);D=d;document.getElementById("aviso").hidden=true;if(ch)draw()}).catch(()=>{if(!D){document.getElementById("aviso").hidden=false;document.getElementById("g").innerHTML="<p>No se pudo cargar datos.json. Se reintenta en 60 segundos.</p>"}})}
+load();setInterval(load,60000);setInterval(edad,30000);
+</script></body></html>
