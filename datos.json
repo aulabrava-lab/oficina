@@ -1,6 +1,6 @@
 {
  "version": 3,
- "actualizado": "2026-12-06T19:27:32+01:00",
+ "actualizado": "2026-12-06T19:32:30+01:00",
  "departamentos": [
   {
    "id": "direccion",
@@ -17,7 +17,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:26:00+01:00",
+     "actualizado": "2026-12-06T19:31:00+01:00",
      "acciones": [],
      "siguiente": "Reparte las prioridades del día",
      "historial": {
@@ -32,7 +32,7 @@
      "ahora": "Coordina los equipos esta noche",
      "en_1h": "Estimación: reparte las prioridades del día",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:26:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:31:00+01:00",
      "hecho_hoy": [],
      "ahora_exacto": "Coordina los equipos y reenvía sus estados a este panel",
      "siguiente_accion": "Reenviar los nuevos estados de los equipos",
@@ -50,7 +50,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:27:00+01:00",
+     "actualizado": "2026-12-06T19:28:00+01:00",
      "acciones": [],
      "siguiente": "Vigila en continuo y por eventos",
      "historial": {
@@ -65,7 +65,7 @@
      "ahora": "Coordina trabajo continuo",
      "en_1h": "Estimación: vigila en continuo y por eventos",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:27:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:28:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -197,7 +197,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:26:00+01:00",
+     "actualizado": "2026-12-06T19:28:00+01:00",
      "acciones": [],
      "siguiente": "Añade las novedades al panel",
      "historial": {
@@ -212,7 +212,7 @@
      "ahora": "Actualiza el panel privado",
      "en_1h": "Estimación: añade las novedades al panel",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:26:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:28:00+01:00",
      "hecho_hoy": [
       {
        "hora": "16:46",
@@ -253,7 +253,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:27:00+01:00",
+     "actualizado": "2026-12-06T19:32:00+01:00",
      "acciones": [],
      "siguiente": "Añade el campo siguiente a las fichas",
      "historial": {
@@ -268,7 +268,7 @@
      "ahora": "Publica versión protegida",
      "en_1h": "Estimación: añade el campo siguiente a las fichas",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:27:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:32:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -582,7 +582,7 @@
     {
      "id": "contestalo",
      "nombre": "Contéstalo",
-     "estado": "trabajando",
+     "estado": "espera",
      "tarea": "Mantiene su servicio al día",
      "corta": "Servicio al día",
      "fin_previsto": "",
@@ -603,7 +603,7 @@
      },
      "ahora": "Mantiene su servicio al día",
      "en_1h": "",
-     "en_bucle": true,
+     "en_bucle": false,
      "ultimo_ciclo": "2026-12-06T18:59:00+01:00",
      "hecho_hoy": [
       {
@@ -632,7 +632,7 @@
      "siguiente_accion": "Entregar el informe a Calidad",
      "siguiente_hora": "",
      "hecho_ayer": [],
-     "animacion": "trabajando"
+     "animacion": "libre"
     },
     {
      "id": "plantillas-notion",
@@ -882,7 +882,7 @@
      "progreso": null,
      "ultimo_resultado": "",
      "informe_url": "",
-     "actualizado": "2026-12-06T19:26:00+01:00",
+     "actualizado": "2026-12-06T19:32:00+01:00",
      "acciones": [],
      "siguiente": "",
      "historial": {
@@ -897,7 +897,7 @@
      "ahora": "Sin informe reciente",
      "en_1h": "",
      "en_bucle": true,
-     "ultimo_ciclo": "2026-12-06T19:26:00+01:00",
+     "ultimo_ciclo": "2026-12-06T19:32:00+01:00",
      "hecho_hoy": [
       {
        "hora": "15:38",
@@ -1922,6 +1922,6 @@
   }
  ],
  "nota_tendencias": "Solo ideas en prueba o descartadas. Registro diario de lo que descubre el equipo de ideas.",
- "actualizado_hhmm": "19:27",
+ "actualizado_hhmm": "19:32",
  "nota_animacion": "Estados de la animación: trabajando (actividad registrada hace menos de 30 min), libre (entre 30 min y 2 h sin actividad), durmiendo (más de 2 h)."
 }
